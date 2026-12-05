@@ -1,1 +1,565 @@
-{ "updated": null, "stories": [] }
+{
+ "updated": "2026-12-05T06:39:14.998Z",
+ "stories": [
+  {
+   "id": "n1aucr42",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "Nvidia Delays SEC Filing Amid Internal Investigations",
+   "title_bn": "অভ্যন্তরীণ তদন্তের মুখে এসইসি ফাইলিং পেছাল এনভিডিয়া",
+   "source": "TechCrunch",
+   "date": "Dec 5, 2026",
+   "time": "7:29 AM",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
+   "publishedAt": 1796434148000,
+   "en": [
+    "Nvidia missed the routine deadline to file its quarterly 10-Q financial report with the SEC and requested more time.",
+    "The company stated it is actively investigating CEO Jensen Huang over his relationship with an alleged Chinese spy who formerly worked at Megaspeed.",
+    "Nvidia is also examining former sales head Ajay Puri regarding his relationship with a former sales leader at Super Micro Computer.",
+    "The internal inquiry covers potential violations of U.S. export control rules and addresses material weaknesses in financial reporting controls.",
+    "Nvidia expects to submit its 10-Q filing within a five-day extension by Wednesday, December 9."
+   ],
+   "bn": [
+    "এনভিডিয়া এসইসি-তে ত্রৈমাসিক ১০-কিউ আর্থিক প্রতিবেদন জমা দেওয়ার নিয়মিত সময়সীমা মিস করেছে এবং অতিরিক্ত সময়ের আবেদন জানিয়েছে।",
+    "কোম্পানি জানিয়েছে যে তারা মেগাস্পিডের সাবেক এক কর্মকর্তার সাথে সিইও জেনসেন হুয়াংয়ের সম্পর্কের বিষয়ে তদন্ত করছে, যাকে চীনা গুপ্তচর বলে সন্দেহ করা হচ্ছে।",
+    "সুপার মাইক্রো কম্পিউটারের সাবেক এক বিক্রয় কর্মকর্তার সাথে সম্পর্কের বিষয়ে এনভিডিয়া তাদের সাবেক বিক্রয় প্রধান অজয় পুরীকে নিয়েও তদন্ত করছে।",
+    "এই অভ্যন্তরীণ তদন্তে মার্কিন রফতানি নিয়ন্ত্রণ আইন লঙ্ঘন এবং আর্থিক রিপোর্টিং নিয়ন্ত্রণে গুরুতর দুর্বলতার বিষয়টি খতিয়ে দেখা হচ্ছে।",
+    "এনভিডিয়া পাঁচ দিনের বর্ধিত সময়ের মধ্যে বুধবার, ৯ ডিসেম্বরের ভেতর তাদের ১০-কিউ জমা দেওয়ার প্রত্যাশা করছে।"
+   ],
+   "addedAt": 1796452575562
+  },
+  {
+   "id": "naqcuxh",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "Apple TV Receives 15 Critics Choice Awards Nominations",
+   "title_bn": "ক্রিটিকস চয়েস অ্যাওয়ার্ডসে ১৫টি মনোনয়ন পেল অ্যাপল টিভি",
+   "source": "9to5Mac",
+   "date": "Dec 5, 2026",
+   "time": "7:29 AM",
+   "url": "https://9to5mac.com/2026/12/04/apple-tv-earns-15-critics-choice-awards-nominations-with-comedies-leading-the-way/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-tv-new-logo-large.jpg?quality=82&strip=all&w=1600",
+   "publishedAt": 1796434142000,
+   "en": [
+    "Apple TV earned 15 nominations for the upcoming 32nd Annual Critics Choice Awards.",
+    "The comedy shows Margo’s Got Money Troubles, Shrinking, and Widow’s Bay accounted for 10 of those nominations.",
+    "Earlier this year, Widow’s Bay became the most awarded freshman comedy in Emmy history with 14 wins.",
+    "Both Widow’s Bay and Margo’s Got Money Troubles were also recently named among the 10 best television programs of 2026 by the American Film Institute.",
+    "The Critics Choice Awards ceremony is scheduled to take place on Sunday, January 3, at the Barker Hangar in Santa Monica, California."
+   ],
+   "bn": [
+    "আসন্ন ৩২তম বার্ষিক ক্রিটিকস চয়েস অ্যাওয়ার্ডসে অ্যাপল টিভি ১৫টি মনোনয়ন লাভ করেছে।",
+    "মার্গোজ গট মানি ট্রাবল্স, শ্রিংকিং এবং উইডোজ বে নামের কমেডি শো তিনটি মিলিয়ে ১০টি মনোনয়ন পেয়েছে।",
+    "এই বছরের শুরুর দিকে উইডোজ বে ১৪টি পুরস্কার জিতে এমি পুরস্কারের ইতিহাসে সবচেয়ে বেশি পুরস্কৃত নতুন কমেডি শোয়ের রেকর্ড গড়েছিল।",
+    "আমেরিকান ফিল্ম ইনস্টিটিউট সম্প্রতি উইডোজ বে এবং মার্গোজ গট মানি ট্রাবল্স উভয়কেই ২০২৬ সালের সেরা ১০টি টেলিভিশন অনুষ্ঠানের তালিকায় স্থান দিয়েছে।",
+    "ক্রিটিকস চয়েস অ্যাওয়ার্ডস অনুষ্ঠানটি আগামী ৩ জানুয়ারি, রবিবার ক্যালিফোর্নিয়ার সান্তা মনিকার বার্কার হ্যাঙ্গারে অনুষ্ঠিত হওয়ার কথা রয়েছে।"
+   ],
+   "addedAt": 1796452575562
+  },
+  {
+   "id": "n1x5y2ye",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "OpenAI Annualized Revenue Reportedly Reaches $50 Billion",
+   "title_bn": "ওপেনএআই-এর বার্ষিক আয় ৫০ বিলিয়ন ডলারে পৌঁছেছে বলে প্রতিবেদন",
+   "source": "TechCrunch",
+   "date": "Dec 5, 2026",
+   "time": "6:14 AM",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+   "publishedAt": 1796429687000,
+   "en": [
+    "OpenAI reportedly reached approximately $50 billion in annualized revenue by the end of November.",
+    "This revenue total was largely unchanged from two months prior, falling short of quarterly projections.",
+    "Subscribers experienced a billing mistake at the launch of GPT-6.2 that improperly discounted usage on GPT-6.2 Astra and Sol models.",
+    "OpenAI Chief Financial Officer Sarah Friar highlighted an annualized run rate of $3 billion derived from ad revenue on Cyber Monday.",
+    "According to reports, OpenAI currently holds over $130 billion on its balance sheet."
+   ],
+   "bn": [
+    "প্রতিবেদন অনুযায়ী নভেম্বর মাসের শেষ নাগাদ ওপেনএআই-এর বার্ষিক আয়ের হার প্রায় ৫০ বিলিয়ন ডলারে পৌঁছেছে।",
+    "এই আয়ের পরিমাণ আগের দুই মাসের তুলনায় প্রায় অপরিবর্তিত ছিল, যা ত্রৈমাসিক পূর্বাভাস পূরণ করতে ব্যর্থ হয়েছে।",
+    "জিপিটি-৬.২ চালুর সময় একটি বিলিং ভুলের কারণে গ্রাহকরা জিপিটি-৬.২ অ্যাস্ট্রা এবং সোল মডেলে ভুলবশত ছাড় পেয়েছিলেন।",
+    "ওপেনএআই-এর প্রধান আর্থিক কর্মকর্তা সারাহ ফ্রিয়ার সাইবার মান্ডেতে বিজ্ঞাপন আয়ের ওপর ভিত্তি করে বার্ষিক ৩ বিলিয়ন ডলারের আয়ের গতির কথা তুলে ধরেন।",
+    "প্রতিবেদন অনুসারে ওপেনএআই-এর ব্যালেন্স শিটে বর্তমানে ১৩০ বিলিয়ন ডলারের বেশি তহবিল রয়েছে।"
+   ],
+   "addedAt": 1796452575562
+  },
+  {
+   "id": "n1thzw5f",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "Chamberlain Plans Updates to Terms of Service and Data Use",
+   "title_bn": "শর্তাবলী ও ডেটা ব্যবহারের নীতি হালনাগাদ করার পরিকল্পনা চেম্বারলেইনের",
+   "source": "The Verge",
+   "date": "Dec 5, 2026",
+   "time": "5:32 AM",
+   "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "publishedAt": 1796427155000,
+   "en": [
+    "Chamberlain Group is planning to overhaul its Terms of Service on January 6, 2027.",
+    "The company produces smart home equipment through its LiftMaster, MyQ, and Chamberlain brands.",
+    "The updated terms grant Chamberlain a perpetual, worldwide, and royalty-free license to access and use customer data, including video.",
+    "The document states the company may use customer video content to train artificial intelligence models.",
+    "Chamberlain also intends to launch a feature that uses machine learning to identify patterns in when household members arrive and leave home."
+   ],
+   "bn": [
+    "চেম্বারলেইন গ্রুপ ২০২৭ সালের ৬ জানুয়ারি তাদের সেবার শর্তাবলীতে বড় ধরনের পরিবর্তন আনতে যাচ্ছে।",
+    "প্রতিষ্ঠানটি তাদের লিফটমাস্টার, মাইকিউ এবং চেম্বারলেইন ব্র্যান্ডের মাধ্যমে স্মার্ট হোম ডিভাইস তৈরি করে থাকে।",
+    "হালনাগাদ শর্তাবলীতে চেম্বারলেইনকে ভিডিওসহ গ্রাহকদের যেকোনো ডেটা ব্যবহারের স্থায়ী, বিশ্বব্যাপী এবং রয়্যালটি-মুক্ত লাইসেন্স দেওয়া হচ্ছে।",
+    "নথিতে উল্লেখ করা হয়েছে যে কোম্পানিটি কৃত্রিম বুদ্ধিমত্তা মডেল প্রশিক্ষণের কাজে গ্রাহকদের ভিডিও সামগ্রী ব্যবহার করতে পারে।",
+    "পরিবারের সদস্যরা কখন বাড়ি আসছেন বা যাচ্ছেন তা মেশিন লার্নিংয়ের মাধ্যমে শনাক্ত করতে চেম্বারলেইন একটি নতুন ফিচার চালুরও পরিকল্পনা করেছে।"
+   ],
+   "addedAt": 1796452575563
+  },
+  {
+   "id": "nqzrx6c",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "Mariner 4's Hand-Colored First Close-Up of Mars",
+   "title_bn": "মেরিনার ৪-এর মঙ্গলের প্রথম হাতে আঁকা রঙিন ছবি",
+   "source": "Fstoppers",
+   "date": "Dec 5, 2026",
+   "time": "4:03 AM",
+   "url": "https://fstoppers.com/historical/jpl-engineers-turned-mariner-4s-first-close-mars-pastel-paint-numbers-1965-905343?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/11/mariner-4-mars-hand-colored-lead.jpg.webp?itok=g7Cg4FNe",
+   "publishedAt": 1796421782000,
+   "en": [
+    "Mariner 4 was the first spacecraft to capture close-up photographs of Mars.",
+    "As data arrived on July 15, 1965, JPL engineers hand-colored printed brightness readings using pastels rather than waiting for computers.",
+    "The finished hand-shaded panel was framed and presented to laboratory director Dr. William H. Pickering.",
+    "The spacecraft's camera utilized a small reflecting telescope and a slow-scan vidicon tube to digitize images into 6-bit numbers.",
+    "Mariner 4 took its first photograph of Mars from about 10,500 miles away before radioing the data back at 8⅓ bits per second."
+   ],
+   "bn": [
+    "মেরিনার ৪ ছিল প্রথম মহাকাশযান যা মঙ্গল গ্রহের খুব কাছ থেকে ছবি তোলে।",
+    "১৯৬৫ সালের ১৫ জুলাই ডেটা পৌঁছানোর সময় কম্পিউটারের অপেক্ষা না করে জেপিএল প্রকৌশলীরা প্রিন্ট করা ব্রাইটনেস রিডিংয়ে প্যাস্টেল দিয়ে হাতে রং করেন।",
+    "হাতে রং করা এই সমাপ্ত প্যানেলটি ফ্রেম বাঁধাই করে গবেষণাগারের পরিচালক ড. উইলিয়াম এইচ. পিকারিংকে উপহার দেওয়া হয়েছিল।",
+    "মহাকাশযানের ক্যামেরাটি একটি ছোট প্রতিফলক দূরবীক্ষণ এবং স্লো-স্ক্যান ভিডিকন টিউব ব্যবহার করে ছবিগুলোকে ৬-বিট সংখ্যায় রূপান্তর করত।",
+    "মেরিনার ৪ মঙ্গল গ্রহের প্রথম ছবিটি প্রায় ১০,৫০০ মাইল দূর থেকে তুলেছিল এবং পরে প্রতি সেকেন্ডে ৮⅓ বিট হারে ডেটা পৃথিবীতে পাঠায়।"
+   ],
+   "addedAt": 1796452622169
+  },
+  {
+   "id": "n166a3b0",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "Features of the Singcore S1 Pro Karaoke System",
+   "title_bn": "সিংকোর এস১ প্রো কারাওকে সিস্টেমের বৈশিষ্ট্য",
+   "source": "SoundGuys",
+   "date": "Dec 5, 2026",
+   "time": "3:20 AM",
+   "url": "https://www.soundguys.com/singcore-s1-pro-review-your-next-karaoke-night-gets-an-ai-twist-164939/",
+   "image": "https://www.soundguys.com/wp-content/uploads/2026/10/ULTIMEA-Singcore-S1-Pro-11-scaled.jpeg",
+   "publishedAt": 1796419222000,
+   "en": [
+    "The Singcore S1 Pro combines a speaker, a 10.1-inch touchscreen, and two wireless microphones into a single unit.",
+    "The touchscreen runs on the Android operating system, enabling users to download applications directly from Google Play.",
+    "The two included microphones communicate through a dedicated 5.8GHz connection with a claimed range of up to 30 meters.",
+    "The device is equipped with an 8MP camera for recording performances alongside 128GB of internal storage.",
+    "Singcore later announced that the final S1 Series would no longer include its previously advertised AI features and is currently unavailable."
+   ],
+   "bn": [
+    "সিংকোর এস১ প্রো একটি স্পিকার, ১০.১ ইঞ্চির টাচস্ক্রিন এবং দুটি ওয়্যারলেস মাইক্রোফোনকে একটি একক ইউনিটে যুক্ত করেছে।",
+    "টাচস্ক্রিনটি অ্যান্ড্রয়েড অপারেটিং সিস্টেমে চলে, যা ব্যবহারকারীদের গুগল প্লে থেকে সরাসরি অ্যাপ ডাউনলোড করার সুযোগ দেয়।",
+    "এর সাথে থাকা দুটি মাইক্রোফোন ডেডিকেটেড ৫.৮ গিগাহার্টজ সংযোগ ব্যবহার করে এবং সর্বোচ্চ ৩০ মিটার পর্যন্ত রেঞ্জ প্রদান করে বলে দাবি করা হয়েছে।",
+    "পারফরম্যান্স রেকর্ড করার জন্য ডিভাইসটিতে একটি ৮ মেগাপিক্সেল ক্যামেরা এবং ১২৮ জিবি অভ্যন্তরীণ স্টোরেজ রয়েছে।",
+    "সিংকোর পরে জানিয়েছে যে চূড়ান্ত এস১ সিরিজে পূর্বে ঘোষিত এআই ফিচারগুলো আর থাকবে না এবং এটি বর্তমানে ক্রয়ের জন্য অনুপলব্ধ।"
+   ],
+   "addedAt": 1796452622169
+  },
+  {
+   "id": "nvq8qpf",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "Challenges Facing the Digital Camera Industry",
+   "title_bn": "ডিজিটাল ক্যামেরা শিল্পে চলমান সংকট",
+   "source": "PetaPixel",
+   "date": "Dec 5, 2026",
+   "time": "2:18 AM",
+   "url": "https://petapixel.com/2026/12/04/dampened-demand-and-decreased-production-are-sore-spots-for-the-camera-industry/",
+   "image": "https://petapixel.com/assets/uploads/2026/12/camera-produciton-factory-fujifilm.jpg",
+   "publishedAt": 1796415509000,
+   "en": [
+    "Total digital camera shipments through the first 10 months reached 93.3% of the prior year's volume.",
+    "Total digital camera manufacturing in October dropped below 72% of the previous year's level.",
+    "Retail shortages have affected several camera models, including the Ricoh GR IV, OM System PEN, Sony FX5, and Fujifilm X100VI.",
+    "Industry constraints such as flash memory and chip production shortfalls are driving up production costs and squeezing profit margins.",
+    "Shipments to China declined sharply, with interchangeable-lens camera deliveries reaching only 73.5% of the prior year's volume through October."
+   ],
+   "bn": [
+    "প্রথম ১০ মাসে মোট ডিজিটাল ক্যামেরা চালান আগের বছরের পরিমাণের ৯৩.৩ শতাংশে পৌঁছেছে।",
+    "অক্টোবর মাসে ডিজিটাল ক্যামেরার মোট উৎপাদন আগের বছরের একই সময়ের তুলনায় ৭২ শতাংশের নিচে নেমে গেছে।",
+    "রিকো জিআর ৪, ওএম সিস্টেম পেন, সনি এফএক্স৫ এবং ফুজিফিল্ম এক্স১০০ভিআই সহ বেশ কয়েকটি ক্যামেরার বাজারে ঘাটতি দেখা গেছে।",
+    "ফ্ল্যাশ মেমরি এবং চিপ উৎপাদন ঘাটতির মতো শিল্পের প্রতিবন্ধকতাগুলো উৎপাদন খরচ বাড়িয়ে তুলছে এবং লাভের পরিমাণ কমিয়ে দিচ্ছে।",
+    "চীনে ক্যামেরা চালান নাটকীয়ভাবে হ্রাস পেয়েছে, যেখানে অক্টোবর পর্যন্ত লেন্স পরিবর্তনযোগ্য ক্যামেরা সরবরাহ আগের বছরের মাত্র ৭৩.৫ শতাংশে ঠেকেছে।"
+   ],
+   "addedAt": 1796452622169
+  },
+  {
+   "id": "nx81lua",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "Candido Collective Adapts Cinema Film for 35mm",
+   "title_bn": "ক্যান্ডিডো কালেক্টিভ ৩৫মিমি ক্যামেরায় সিনেমা ফিল্ম আনছে",
+   "source": "PetaPixel",
+   "date": "Dec 5, 2026",
+   "time": "1:03 AM",
+   "url": "https://petapixel.com/2026/12/04/cinema-film-for-your-35mm-camera-a-deep-dive-into-the-candido-collective/",
+   "image": "https://petapixel.com/assets/uploads/2026/12/The-Candido-Collective-Film-Makes-Kodak-Vision3-Affordable-and-Accessible.jpg",
+   "publishedAt": 1796411002000,
+   "en": [
+    "Harry Bell of The Candido Collective sought to offer quality film to photographers without exorbitant prices.",
+    "Candido entered the market at a retail price of $13.99, which was lower than Kodak Portra 400 and CineStill 800T.",
+    "Candido film is repurposed Kodak Vision3 motion picture film, which is widely utilized in major motion pictures.",
+    "Vision3 film is typically not manufactured in standard 36-exposure lengths for 135-format still cameras.",
+    "Candido takes the longer cinema film, removes the carbon-based Remjet layer, and reloads it into standard 35mm cassettes."
+   ],
+   "bn": [
+    "দ্য ক্যান্ডিডো কালেক্টিভের হ্যারি বেল অতিরিক্ত দাম ছাড়াই আলোকচিত্রীদের হাতে মানসম্পন্ন ফিল্ম পৌঁছে দিতে চেয়েছিলেন।",
+    "ক্যান্ডিডো বাজারে ১৩.৯৯ ডলার খুচরা মূল্যে বিক্রি শুরু করে, যা কোডাক পোর্ট্রা ৪০০ এবং সিনেস্টল ৮০০টি-এর চেয়ে কম ছিল।",
+    "ক্যান্ডিডো ফিল্ম মূলত কোডাক ভিশন৩ মোশন পিকচার ফিল্ম, যা বড় বড় চলচ্চিত্রে ব্যাপকভাবে ব্যবহৃত হয়।",
+    "১৩৫ ফরম্যাটের স্থিরচিত্র ক্যামেরার জন্য ভিশন৩ ফিল্ম সাধারণত আদর্শ ৩৬-এক্সপোজার মাপে তৈরি করা হয় না।",
+    "ক্যান্ডিডো দীর্ঘ সিনেমা ফিল্ম সংগ্রহ করে, তার কার্বন-ভিত্তিক রেমজেট স্তরটি সরিয়ে ফেলে এবং সাধারণ ৩৫মিমি ক্যাসেটে পুনরায় ভরে দেয়।"
+   ],
+   "addedAt": 1796452622169
+  },
+  {
+   "id": "n41uylm",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Gracie Abrams Launches Tour with Surprise Song Segment",
+   "title_bn": "সারপ্রাইজ গান নিয়ে ট্যুর শুরু করলেন Gracie Abrams",
+   "source": "Billboard",
+   "date": "Dec 5, 2026",
+   "time": "12:31 PM",
+   "url": "https://www.billboard.com/music/pop/gracie-abrams-taylor-swift-surprise-song-look-at-my-life-tour-1236396189/",
+   "image": "https://www.billboard.com/wp-content/uploads/2026/08/Gracie-Abrams-Getty-Hero-Billboard-1548.jpg?w=1024",
+   "publishedAt": 1796452274000,
+   "en": [
+    "Singer-songwriter Gracie Abrams opened her Look at My Life Tour at Denver's Ball Arena on Wednesday.",
+    "She introduced a rotating surprise song slot to the setlist and credited Taylor Swift for the idea.",
+    "For the opening night, Abrams performed the song \"21\" from her 2020 debut EP, Minor.",
+    "The concert leaned heavily on her third studio album, Daughter From Hell, while leaving out songs from Good Riddance.",
+    "Abrams previously opened for Swift on the Eras Tour, where she also joined in on acoustic surprise performances."
+   ],
+   "bn": [
+    "গায়িকা ও গীতিকার Gracie Abrams বুধবার ডেনভারের Ball Arena-তে তাঁর Look at My Life Tour শুরু করেছেন।",
+    "তিনি গানের তালিকায় একটি পরিবর্তনশীল সারপ্রাইজ গানের অংশ যুক্ত করেন এবং এই ধারণার জন্য Taylor Swift-কে কৃতিত্ব দেন।",
+    "উদ্বোধনী রাতে Abrams তাঁর ২০২০ সালের অভিষেক ইপি Minor থেকে \"21\" গানটি পরিবেশন করেন।",
+    "কনসার্টটিতে মূলত তাঁর তৃতীয় স্টুডিও অ্যালবাম Daughter From Hell-এর গান গাওয়া হয় এবং Good Riddance অ্যালবামের কোনো গান রাখা হয়নি।",
+    "Abrams এর আগে Swift-এর Eras Tour-এ উদ্বোধনী শিল্পী হিসেবে অংশ নিয়েছিলেন, যেখানে তিনিও অ্যাকোস্টিক সারপ্রাইজ পরিবেশনায় অংশ নেন।"
+   ],
+   "addedAt": 1796452666233
+  },
+  {
+   "id": "nnghkg2",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Donald Trump Pardons Reggaeton Artist Anuel AA",
+   "title_bn": "রেগেটন শিল্পী Anuel AA-কে ক্ষমা করলেন Donald Trump",
+   "source": "Rolling Stone",
+   "date": "Dec 5, 2026",
+   "time": "8:01 AM",
+   "url": "https://www.rollingstone.com/music/music-news/trump-pardons-anuel-aa-gun-possession-charge-1235670431/",
+   "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/Anuel-AA-Trump-Pardon.jpg?w=1600&h=900&crop=1",
+   "publishedAt": 1796436079000,
+   "en": [
+    "President Donald Trump has pardoned Puerto Rican artist Anuel AA for a 2016 gun possession conviction.",
+    "The charge had resulted in the musician serving 30 months in jail before his release in 2018.",
+    "Anuel publicly supported Trump during his second presidential campaign and appeared at a 2024 rally in Pennsylvania.",
+    "This action was among 63 pardons and commutations signed by Trump during the week.",
+    "The president also granted clemency to jazz singer Billie Holiday, boxer Joe Louis, and Chris Young."
+   ],
+   "bn": [
+    "প্রেসিডেন্ট Donald Trump পুয়ের্তো রিকোর শিল্পী Anuel AA-কে ২০১৬ সালের বেআইনি অস্ত্র রাখার অপরাধের দায় থেকে ক্ষমা করেছেন।",
+    "এই মামলায় সংগীতশিল্পীটিকে ৩০ মাস কারাগারে কাটাতে হয়েছিল এবং ২০১৮ সালে তিনি মুক্তি পান।",
+    "Anuel ট্রাম্পের দ্বিতীয় মেয়াদের নির্বাচনী প্রচারণায় প্রকাশ্যে সমর্থন জানান এবং ২০২৪ সালে পেনসিলভানিয়ার এক সমাবেশে অংশ নেন।",
+    "এই ক্ষমা প্রদানটি ট্রাম্পের স্বাক্ষরিত ৬৩টি মার্জনা ও দণ্ড হ্রাসের অন্তর্ভুক্ত ছিল।",
+    "প্রেসিডেন্ট জ্যাজ গায়িকা Billie Holiday, মুষ্টিযোদ্ধা Joe Louis এবং Chris Young-কেও মার্জনা প্রদান করেছেন।"
+   ],
+   "addedAt": 1796452666233
+  },
+  {
+   "id": "n1ixpom4",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Usher and Chris Brown Tour North American Stadiums",
+   "title_bn": "উত্তর আমেরিকাজুড়ে স্টেডিয়াম ট্যুর করছেন Usher ও Chris Brown",
+   "source": "Billboard",
+   "date": "Dec 5, 2026",
+   "time": "8:00 AM",
+   "url": "https://www.billboard.com/lists/usher-chris-brown-rb-tour-guests/",
+   "image": "https://www.billboard.com/wp-content/uploads/2026/06/Chris-Brown-Usher-2026-Credit-Justin-Ongeri-billboard-1800.jpg?w=1024",
+   "publishedAt": 1796436000000,
+   "en": [
+    "R&B artists Chris Brown and Usher teamed up for a major stadium tour across North America.",
+    "The tour began on June 26 in Denver and is scheduled to conclude in Tampa, Florida, on December 12.",
+    "Each concert has featured singing, dancing, acrobatics, and hits from both artists' discographies.",
+    "Usher compared their joint venture to Michael Jackson and Prince touring together at their peak.",
+    "The shows have featured surprise guest appearances from artists including Future, 50 Cent, and Mary J. Blige."
+   ],
+   "bn": [
+    "আরঅ্যান্ডবি শিল্পী Chris Brown এবং Usher উত্তর আমেরিকা জুড়ে একটি বড় স্টেডিয়াম ট্যুরের জন্য একসাথে যুক্ত হয়েছেন।",
+    "এই ট্যুরটি ২৬ জুন ডেনভারে শুরু হয়েছিল এবং ১২ ডিসেম্বর ফ্লোরিডার ট্যাম্পায় শেষ হওয়ার কথা রয়েছে।",
+    "প্রতিটি কনসার্টেই গান, নাচ, অ্যাক্রোব্যাটিক্স এবং উভয় শিল্পীর সঙ্গীত তালিকার জনপ্রিয় গানগুলো পরিবেশন করা হয়েছে।",
+    "Usher তাঁদের এই যৌথ আয়োজনকে নিজ নিজ জনপ্রিয়তার শীর্ষে থাকা Michael Jackson এবং Prince-এর একসঙ্গে ট্যুর করার সাথে তুলনা করেছেন।",
+    "এই শোগুলোতে Future, 50 Cent এবং Mary J. Blige সহ বেশ কয়েকজন বিশেষ অতিথি শিল্পী হিসেবে অংশ নিয়েছেন।"
+   ],
+   "addedAt": 1796452666233
+  },
+  {
+   "id": "nzgc8gf",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Billie Holiday Receives Posthumous Presidential Pardon",
+   "title_bn": "Billie Holiday-কে মরণোত্তর ক্ষমা প্রদান করলেন প্রেসিডেন্ট",
+   "source": "Rolling Stone",
+   "date": "Dec 5, 2026",
+   "time": "5:33 AM",
+   "url": "https://www.rollingstone.com/music/music-news/trump-pardons-billie-holiday-posthumously-1235670412/",
+   "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/billy-holiday-trump.jpg?w=1600&h=900&crop=1",
+   "publishedAt": 1796427231000,
+   "en": [
+    "President Donald Trump has issued a posthumous pardon for legendary jazz singer Billie Holiday.",
+    "The pardon addresses her 1947 narcotics possession conviction, which led to roughly a year in federal prison.",
+    "Holiday, who was born Eleanora Fagan, died in 1959 at the age of 44 from drug and alcohol complications.",
+    "She was widely regarded as a civil rights figure, famously known for her protest song \"Strange Fruit.\"",
+    "Her pardon was included among 63 clemency decisions announced by the White House this week."
+   ],
+   "bn": [
+    "প্রেসিডেন্ট Donald Trump কিংবদন্তি জ্যাজ গায়িকা Billie Holiday-কে মরণোত্তর ক্ষমা প্রদান করেছেন।",
+    "এই মার্জনাটি ১৯৪৭ সালের মাদক রাখার অপরাধের ক্ষেত্রে দেওয়া হয়েছে, যার জন্য তাঁকে ফেডারেল কারাগারে প্রায় এক বছর কাটাতে হয়েছিল।",
+    "Eleanora Fagan নামে জন্ম নেওয়া Holiday ১৯৫৯ সালে মাদক ও মদ্যপানের জটিলতায় ৪৪ বছর বয়সে মারা যান।",
+    "তিনি নাগরিক অধিকার আন্দোলনের একজন ব্যক্তিত্ব হিসেবে ব্যাপকভাবে পরিচিত ছিলেন এবং তাঁর প্রতিবাদী গান \"Strange Fruit\"-এর জন্য সমাদৃত ছিলেন।",
+    "তাঁর এই মার্জনাটি চলতি সপ্তাহে হোয়াইট হাউস ঘোষিত ৬৩টি ক্ষমা সংক্রান্ত সিদ্ধান্তের অন্তর্ভুক্ত ছিল।"
+   ],
+   "addedAt": 1796452666233
+  },
+  {
+   "id": "n1rowncb",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Concrete Land Wins Big at 2026 IDA Documentary Awards",
+   "title_bn": "২০২৬ সালের IDA Documentary Awards-এ Concrete Land-এর বড় জয়",
+   "source": "The Hollywood Reporter",
+   "date": "Dec 5, 2026",
+   "time": "12:20 PM",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/2026-ida-documentary-awards-winners-list-1236770037/",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/08/Concrete-Land-film-still-Asmahan-Bkerat-H-2026-1.jpg?w=968&h=545&crop=1",
+   "publishedAt": 1796451626000,
+   "en": [
+    "Asmahan Bkerat's Concrete Land topped the 2026 IDA Documentary Awards, winning best feature, writing, and sound design.",
+    "The film led this year's nominations with six total nods.",
+    "Nima Nassaj's Fruits of Despair won best short documentary, while Mehrdad Oskouei and Soraya Akhlaghi earned best director honors for A Fox Under a Pink Moon.",
+    "IDA members voted to decide the winners in the best feature and short categories.",
+    "The 42nd annual ceremony was hosted by Tabitha Jackson at The Ebell of Los Angeles."
+   ],
+   "bn": [
+    "আসমাহান বকেরাতের 'Concrete Land' সেরা পূর্ণদৈর্ঘ্য চলচ্চিত্র, চিত্রনাট্য ও শব্দ পরিকল্পনার পুরস্কার জিতে ২০২৬ সালের IDA Documentary Awards-এ শীর্ষস্থান অধিকার করেছে।",
+    "চলচ্চিত্রটি মোট ছয়টি মনোনয়ন পেয়ে এই বছরের তালিকায় শীর্ষে ছিল।",
+    "নিমা নাসাজের 'Fruits of Despair' সেরা স্বল্পদৈর্ঘ্য তথ্যচিত্র জিতেছে, আর মেহরদাদ ওসকোই ও সোরায়া আখলাঘি 'A Fox Under a Pink Moon'-এর জন্য সেরা পরিচালকের সম্মান পেয়েছেন।",
+    "সেরা পূর্ণদৈর্ঘ্য ও স্বল্পদৈর্ঘ্য বিভাগের বিজয়ীরা IDA সদস্যদের ভোটে নির্বাচিত হয়েছেন।",
+    "৪২তম বার্ষিক এই অনুষ্ঠানটি The Ebell of Los Angeles-এ অনুষ্ঠিত হয় এবং এটি সঞ্চালনা করেন তাবিথা জ্যাকসন।"
+   ],
+   "addedAt": 1796452727839
+  },
+  {
+   "id": "nh2h3ay",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Phoebe Bridgers Discusses Acting Debut and Theme Song for Primetime",
+   "title_bn": "Primetime-এ অভিনয়ে অভিষেক ও থিম গান নিয়ে Phoebe Bridgers-এর ভাবনা",
+   "source": "Variety",
+   "date": "Dec 5, 2026",
+   "time": "6:54 AM",
+   "url": "https://variety.com/2026/music/news/phoebe-bridgers-primetime-song-on-video-film-acting-debut-1236966342/",
+   "image": "https://variety.com/wp-content/uploads/2026/12/A24_PRIMETIME_017_3842f8-e1796429825941.jpg",
+   "publishedAt": 1796432099000,
+   "en": [
+    "Musician Phoebe Bridgers made her acting debut and performed the closing song On Video for the film Primetime.",
+    "Both opportunities came after director Lance Oppenheim approached her for the project.",
+    "The song On Video features a heavy rock sound and is being pushed for awards consideration.",
+    "Bridgers compared the tune to the band Korn, intending to reflect the movie's 2000s era.",
+    "In an interview with Variety, she discussed her initial hesitations about acting, her music, and themes of modern surveillance."
+   ],
+   "bn": [
+    "সঙ্গীতশিল্পী Phoebe Bridgers 'Primetime' চলচ্চিত্রে অভিনয়ে অভিষেক করেন এবং এর সমাপ্তি গান 'On Video' গেয়েছেন।",
+    "পরিচালক Lance Oppenheim তার কাছে প্রস্তাব নিয়ে আসার পর তিনি এই উভয় কাজের সাথে যুক্ত হন।",
+    "'On Video' গানটিতে একটি ভারী রক সুর রয়েছে এবং এটি পুরস্কার বিবেচনার জন্য উপস্থাপন করা হচ্ছে।",
+    "চলচ্চিত্রের ২০০০-এর দশকের আবহ তুলে ধরার জন্য Bridgers গানটিকে Korn ব্যান্ডের সাথে তুলনা করেছিলেন।",
+    "Variety-এর সাথে এক সাক্ষাৎকারে তিনি অভিনয়ে তার প্রাথমিক দ্বিধা, নিজের গান এবং আধুনিক নজরদারির বিষয়বস্তু নিয়ে কথা বলেন।"
+   ],
+   "addedAt": 1796452727839
+  },
+  {
+   "id": "nwi341p",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Amore Cine Joins Co-Production of Armín Marchesini Weihmuller's Hot Springs",
+   "title_bn": "Armín Marchesini Weihmuller-এর Hot Springs চলচ্চিত্রে সহ-প্রযোজক Amore Cine",
+   "source": "Variety",
+   "date": "Dec 5, 2026",
+   "time": "6:30 AM",
+   "url": "https://variety.com/2026/film/global/sanfic-standout-hot-springs-gema-films-amore-cine-1236966371/",
+   "image": "https://variety.com/wp-content/uploads/2026/11/Hot-Springs.jpeg",
+   "publishedAt": 1796430616000,
+   "en": [
+    "Spain-based Amore Cine has joined as a co-producer on Armín Marchesini Weihmuller's debut film Hot Springs.",
+    "The project was previously produced by Buenos Aires-based Gema Films and won several awards at Chile's Sanfic Industria.",
+    "The hybrid doc-fiction movie follows two elderly siblings over 80, Evangelina and Luis, during a vacation at a spa hotel.",
+    "The director confirmed that the lead characters are his real-life grandmother and her brother, who play themselves.",
+    "Gema Films financed the shoot primarily with its own resources due to cultural funding cuts in Argentina."
+   ],
+   "bn": [
+    "স্পেনভিত্তিক Amore Cine পরিচালক Armín Marchesini Weihmuller-এর প্রথম চলচ্চিত্র 'Hot Springs'-এর সহ-প্রযোজক হিসেবে যুক্ত হয়েছে।",
+    "প্রকল্পটি এর আগে বুয়েনস আইরেসভিত্তিক Gema Films প্রযোজনা করেছিল এবং চিলির Sanfic Industria-তে বেশ কয়েকটি পুরস্কার জিতেছিল।",
+    "তথ্যচিত্র ও কল্পকাহিনীর মিশ্রণে তৈরি এই চলচ্চিত্রে ৮০ বছরের বেশি বয়সী দুই ভাইবোন, Evangelina এবং Luis-এর একটি স্পা হোটেলের ছুটি কাটানোর গল্প তুলে ধরা হয়েছে।",
+    "পরিচালক নিশ্চিত করেছেন যে মূল চরিত্র দুটি তার বাস্তব জীবনের দাদি এবং তার ভাই, যারা নিজেরাই এই চলচ্চিত্রে অভিনয় করেছেন।",
+    "আর্জেন্টিনায় সাংস্কৃতিক অর্থায়ন কমানোর ফলে Gema Films মূলত তাদের নিজস্ব অর্থে চলচ্চিত্রটির চিত্রগ্রহণ সম্পন্ন করেছে।"
+   ],
+   "addedAt": 1796452727839
+  },
+  {
+   "id": "n1n1yv5z",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Level 5 Promises to Ease Streaming Rules for New Professor Layton Game",
+   "title_bn": "নতুন Professor Layton গেমের স্ট্রিমিং নিয়ম শিথিল করার প্রতিশ্রুতি Level 5-এর",
+   "source": "IGN",
+   "date": "Dec 5, 2026",
+   "time": "6:15 AM",
+   "url": "https://www.ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash",
+   "image": "https://assets-prd.ignimgs.com/2026/12/05/professorlaytonandthenewworldofsteam-gben-02-1796429714612.jpg",
+   "publishedAt": 1796429744000,
+   "en": [
+    "Game developer Level 5 faced backlash for imposing strict spoiler guidelines on Professor Layton and the New World of Steam.",
+    "The rules prohibited posting puzzle solutions anywhere and banned sharing gameplay footage beyond Chapter 1.",
+    "Level 5 argued that sharing solutions and late-game content would spoil the experience for other players.",
+    "Following complaints, Level 5 CEO Akihiro Hino stated on X that the streaming restrictions will be relaxed over time.",
+    "Content creators warned that the strict policies could harm sales and expressed fears over potential DMCA takedowns."
+   ],
+   "bn": [
+    "গেম নির্মাতা প্রতিষ্ঠান Level 5 তাদের 'Professor Layton and the New World of Steam' গেমের উপর কঠোর স্পয়লার নির্দেশিকা জারি করে সমালোচনার মুখে পড়েছে।",
+    "নিয়ম অনুযায়ী গেমের ধাঁধার সমাধান প্রকাশ করা এবং Chapter 1-এর পরের কোনো গেমপ্লে ফুটেজ শেয়ার করা নিষিদ্ধ করা হয়েছিল।",
+    "Level 5 দাবি করেছে যে সমাধান ও পরবর্তী অংশের বিষয়বস্তু প্রকাশ করলে তা অন্য খেলোয়াড়দের অভিজ্ঞতা নষ্ট করবে।",
+    "অভিযোগ ওঠার পর Level 5-এর প্রধান নির্বাহী Akihiro Hino X-এ জানান যে স্ট্রিমিংয়ের এই নিষেধাজ্ঞাগুলি সময়ের সাথে শিথিল করা হবে।",
+    "কনটেন্ট নির্মাতারা সতর্ক করেছেন যে এই কঠোর নীতি বিক্রিতে ক্ষতি করতে পারে এবং তারা সম্ভাব্য DMCA ব্যবস্থা নিয়ে উদ্বেগ প্রকাশ করেছেন।"
+   ],
+   "addedAt": 1796452727839
+  },
+  {
+   "id": "nvx6k5s",
+   "category": "Space & Travel",
+   "fallbackKind": "space",
+   "title_en": "MESSENGER Maps Mercury's Surface",
+   "title_bn": "বুধ গ্রহের মানচিত্র তৈরি করল মেসেঞ্জার",
+   "source": "NASA",
+   "date": "Dec 5, 2026",
+   "time": "11:05 AM",
+   "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
+   "publishedAt": 1796447100000,
+   "en": [
+    "A solar day on a planet is defined as the length of time from noon to noon.",
+    "While a solar day lasts 24 hours on Earth, it takes about 176 Earth days on Mercury.",
+    "Beginning in April 2011 during its first solar day in orbit, the MESSENGER spacecraft imaged nearly Mercury's entire surface.",
+    "The acquired data was used to create a global monochrome map and a color map centered along 75 degrees East longitude.",
+    "After spending over 4 years in orbit, the spacecraft was targeted to impact Mercury's surface on April 30, 2015."
+   ],
+   "bn": [
+    "একটি গ্রহে সৌর দিন বলতে দুপুর থেকে পরবর্তী দুপুর পর্যন্ত সময়ের দৈর্ঘ্যকে বোঝায়।",
+    "পৃথিবীতে একটি সৌর দিন ২৪ ঘণ্টা স্থায়ী হলেও বুধ গ্রহে তা প্রায় ১৭৬ পার্থিব দিনের সমান।",
+    "২০১১ সালের এপ্রিলে নিজের প্রথম সৌর দিনে কক্ষপথে থাকা মেসেঞ্জার মহাকাশযান বুধের প্রায় সম্পূর্ণ পৃষ্ঠের ছবি তোলে।",
+    "সংগৃহীত এই তথ্য ব্যবহার করে ৭৫ ডিগ্রি পূর্ব দ্রাঘিমাংশ বরাবর একটি বৈশ্বিক একরঙা মানচিত্র এবং একটি রঙিন মানচিত্র তৈরি করা হয়।",
+    "কক্ষপথে ৪ বছরেরও বেশি সময় কাটানোর পর মহাকাশযানটিকে ২০১৫ সালের ৩০ এপ্রিল বুধের পৃষ্ঠে আছড়ে ফেলার লক্ষ্য নির্ধারণ করা হয়।"
+   ],
+   "addedAt": 1796452753498
+  },
+  {
+   "id": "ncu9ku2",
+   "category": "Space & Travel",
+   "fallbackKind": "space",
+   "title_en": "Curiosity Rover's MARDI Camera",
+   "title_bn": "কিউরিওসিটি রোভারের মার্ডি ক্যামেরা",
+   "source": "NASA",
+   "date": "Dec 5, 2026",
+   "time": "6:20 AM",
+   "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1648&h=1200&fit=clip",
+   "publishedAt": 1796430006000,
+   "en": [
+    "The Mars Descent Imager (MARDI) is a small camera located on the underbelly of NASA's Curiosity rover.",
+    "Originally tasked with recording a movie of the landing descent, MARDI was not initially planned for surface operations.",
+    "The science and engineering teams eventually gained approval to utilize MARDI systematically on the Martian surface.",
+    "Teams discovered that the optimal time to take images is at twilight following a drive to avoid harsh shadows and dust scattering.",
+    "Starting around Sol 300, MARDI began capturing overlapping photos after every drive to form continuous sidewalk mosaics."
+   ],
+   "bn": [
+    "মার্স ডিসেন্ট ইমেজার (মার্ডি) হলো নাসার কিউরিওসিটি রোভারের নিচের অংশে থাকা একটি ছোট ক্যামেরা।",
+    "প্রাথমিকভাবে অবতরণের সময়ের ভিডিও ধারণের কাজে নিযুক্ত মার্ডিকে ভূপৃষ্ঠে ব্যবহারের কোনো পরিকল্পনা ছিল না।",
+    "বিজ্ঞান ও প্রকৌশল দল পরবর্তীতে মঙ্গলের পৃষ্ঠে মার্ডিকে নিয়মিতভাবে ব্যবহারের অনুমোদন লাভ করে।",
+    "গবেষক দলটি বুঝতে পারে যে তীব্র ছায়া ও ধূলিকণার বিচ্ছুরণ এড়াতে কোনো অভিযানের পর গোধূলিলগ্নে ছবি তোলাই সবচেয়ে ভালো সময়।",
+    "প্রায় সল ৩০০ থেকে শুরু করে একটি দীর্ঘ ও অবিচ্ছিন্ন মোজাইক তৈরির জন্য মার্ডি প্রতিটি অভিযানের পর একে অপরের ওপর পড়া ছবি তোলা শুরু করে।"
+   ],
+   "addedAt": 1796452753498
+  },
+  {
+   "id": "n10mi2gz",
+   "category": "Space & Travel",
+   "fallbackKind": "space",
+   "title_en": "Brad Bird's Sci-Fi Film 'Ray Gunn'",
+   "title_bn": "ব্র্যাড বার্ডের বৈজ্ঞানিক কল্পকাহিনিভিত্তিক চলচ্চিত্র 'রে গান'",
+   "source": "Space.com",
+   "date": "Dec 5, 2026",
+   "time": "4:00 AM",
+   "url": "https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview",
+   "image": "https://cdn.mos.cms.futurecdn.net/nDtDMd8qpzp2rHytHdPu4m-1920-80.png",
+   "publishedAt": 1796421600000,
+   "en": [
+    "Writer and director Brad Bird's animated movie 'Ray Gunn' spent over 30 years in development.",
+    "The film opened in theaters on December 4, 2026, and is set to stream exclusively on Netflix starting December 18.",
+    "The story centers on private detective Raymond Gunn, voiced by Sam Rockwell, investigating a murder mystery in Metropia.",
+    "Production designer Paul Felix joined the Skydance Animation project after earlier development at Warner Bros. was shelved.",
+    "Felix created an early fisheye painting of a mile-high skyscraper to establish the scale of the futuristic Art Deco city."
+   ],
+   "bn": [
+    "লেখক ও পরিচালক ব্র্যাড বার্ডের অ্যানিমেটেড চলচ্চিত্র 'রে গান' ৩০ বছরেরও বেশি সময় ধরে নির্মাণাধীন ছিল।",
+    "চলচ্চিত্রটি ২০২৬ সালের ৪ ডিসেম্বর প্রেক্ষাগৃহে মুক্তি পায় এবং ১৮ ডিসেম্বর থেকে নেটফ্লিক্সে বিশেষভাবে প্রচারিত হওয়ার কথা রয়েছে।",
+    "গল্পটি মেট্রোপিয়া শহরের একটি হত্যা রহস্য তদন্তকারী ব্যক্তিগত গোয়েন্দা রেমন্ড গানের ওপর আবর্তিত, যার কণ্ঠ দিয়েছেন স্যাম রকওয়েল।",
+    "ওয়ার্নার ব্রাদার্সের আগের পরিকল্পনা বাতিল হওয়ার পর প্রযোজনা নকশাকার পল ফেলিক্স স্কাইড্যান্স অ্যানিমেশনের এই প্রকল্পে যোগ দেন।",
+    "ভবিষ্যৎমুখী আর্ট ডেকো শহরের পরিধি নির্ধারণ করতে ফেলিক্স এক মাইল উঁচু আকাশচুম্বী ভবনের একটি ফিশআই চিত্র তৈরি করেছিলেন।"
+   ],
+   "addedAt": 1796452753498
+  },
+  {
+   "id": "n1vi2pdh",
+   "category": "Space & Travel",
+   "fallbackKind": "space",
+   "title_en": "Gemini 7 and the First Space Rendezvous",
+   "title_bn": "জেমিনি ৭ এবং প্রথম মহাকাশ মিলন",
+   "source": "Space.com",
+   "date": "Dec 5, 2026",
+   "time": "3:44 AM",
+   "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026",
+   "image": "https://cdn.mos.cms.futurecdn.net/yNtzTadoZyvBmqZNAduP3h-1920-80.jpg",
+   "publishedAt": 1796420697000,
+   "en": [
+    "NASA launched the crewed Gemini 7 spacecraft on December 4, 1965, carrying astronauts Jim Lovell and Frank Borman.",
+    "The mission was designed as a two-week flight in low-Earth orbit to conduct spacecraft tests and experiments.",
+    "Eleven days into the mission, Wally Schirra and Tom Stafford launched aboard the Gemini 6A spacecraft to join them.",
+    "Gemini 6A successfully performed the first-ever crewed orbital rendezvous by meeting up with Gemini 7.",
+    "The two spacecraft flew maneuvers together for nearly six hours and came as close as one foot apart."
+   ],
+   "bn": [
+    "নাসা ১৯৬৫ সালের ৪ ডিসেম্বর মহাকাশচারী জিম লাভেল এবং ফ্রাঙ্ক বোরম্যানকে নিয়ে জেমিনি ৭ মহাকাশযান উৎক্ষেপণ করে।",
+    "মহাকাশযানের পরীক্ষা-নিরীক্ষা চালাতে নিম্ন-পৃথিবী কক্ষপথে দুই সপ্তাহের অভিযানের জন্য এই মিশনটি পরিকল্পনা করা হয়েছিল।",
+    "মিশনের ১১ দিনের মাথায় ওয়ালি শিরা এবং টম স্ট্যাফোর্ড জেমিনি ৬এ মহাকাশযানে চড়ে তাদের সাথে যোগ দিতে যাত্রা করেন।",
+    "জেমিনি ৬এ জেমিনি ৭-এর সাথে দেখা করে ইতিহাসে প্রথমবারের মতো মানববাহী মহাকাশ মিলনের সফল মহড়া সম্পন্ন করে।",
+    "দুটি মহাকাশযান প্রায় ছয় ঘণ্টা ধরে একসাথে মহড়া চালায় এবং একে অপরের মাত্র এক ফুট কাছাকাছি পৌঁছায়।"
+   ],
+   "addedAt": 1796452753498
+  }
+ ]
+}
