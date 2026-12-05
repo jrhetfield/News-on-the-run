@@ -1,0 +1,10 @@
+# Static site: a single self-contained HTML file (Tailwind CDN + inline JS).
+# There is no package manager or framework, so no build command is needed.
+[build]
+  publish = "."
+
+# The page isn't named index.html, so serve it at the site root.
+[[redirects]]
+  from = "/"
+  to = "/news_on_the_run_liquid_glass_5_sentence_news_reader.html"
+  status = 200
