@@ -1,0 +1,2364 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="pearl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>News on the Run — 5-Sentence Personal News Reader</title>
+
+  <!-- iOS Standalone Web App Meta Tags -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="News on the Run" />
+  <meta id="meta-theme-color" name="theme-color" content="#eef4fb" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%230ea5e9'/%3E%3Cstop offset='55%25' stop-color='%236366f1'/%3E%3Cstop offset='100%25' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='180' height='180' rx='42' fill='url(%23g)'/%3E%3Ccircle cx='132' cy='48' r='11' fill='%23ffffff' opacity='0.92'/%3E%3Ctext x='86' y='118' font-family='Outfit,Inter,sans-serif' font-size='84' font-weight='700' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Outfit (Modern Display), Inter (English), Noto Sans Bengali (Bangla) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* ============================================================
+       LIQUID GLASS THEME TOKENS (5 COLOR THEMES)
+       ============================================================ */
+    :root,
+    html[data-theme="pearl"] {
+      --bg-base: #eef4fb;
+      --aurora-1: rgba(147, 197, 253, 0.56);
+      --aurora-2: rgba(196, 181, 253, 0.46);
+      --aurora-3: rgba(167, 243, 208, 0.42);
+      --glass-bg: rgba(255, 255, 255, 0.62);
+      --glass-sheet: rgba(255, 255, 255, 0.86);
+      --glass-border: rgba(255, 255, 255, 0.78);
+      --glass-shadow: 0 12px 36px rgba(15, 23, 42, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.90);
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #52627a;
+      --title-grad: linear-gradient(135deg, #0f172a 0%, #1d4ed8 55%, #6366f1 100%);
+      --title-soft: rgba(15, 23, 42, 0.58);
+      --pill-active-bg: rgba(15, 23, 42, 0.88);
+      --pill-active-text: #ffffff;
+      --hover-bg: rgba(15, 23, 42, 0.06);
+      --divider: rgba(15, 23, 42, 0.09);
+      --accent-dot: #2563eb;
+      --speak-bg: rgba(37, 99, 235, 0.12);
+      --speak-border: rgba(37, 99, 235, 0.36);
+      --backdrop-bg: rgba(15, 23, 42, 0.30);
+    }
+
+    html[data-theme="midnight"] {
+      --bg-base: #090e1a;
+      --aurora-1: rgba(56, 189, 248, 0.22);
+      --aurora-2: rgba(99, 102, 241, 0.28);
+      --aurora-3: rgba(168, 85, 247, 0.20);
+      --glass-bg: rgba(15, 23, 42, 0.60);
+      --glass-sheet: rgba(15, 23, 42, 0.88);
+      --glass-border: rgba(255, 255, 255, 0.14);
+      --glass-shadow: 0 16px 40px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --title-grad: linear-gradient(135deg, #ffffff 0%, #93c5fd 55%, #c4b5fd 100%);
+      --title-soft: rgba(248, 250, 252, 0.64);
+      --pill-active-bg: rgba(248, 250, 252, 0.92);
+      --pill-active-text: #0f172a;
+      --hover-bg: rgba(255, 255, 255, 0.08);
+      --divider: rgba(255, 255, 255, 0.12);
+      --accent-dot: #60a5fa;
+      --speak-bg: rgba(96, 165, 250, 0.16);
+      --speak-border: rgba(96, 165, 250, 0.44);
+      --backdrop-bg: rgba(2, 6, 23, 0.64);
+    }
+
+    html[data-theme="ocean"] {
+      --bg-base: #051923;
+      --aurora-1: rgba(6, 182, 212, 0.28);
+      --aurora-2: rgba(14, 116, 144, 0.34);
+      --aurora-3: rgba(45, 212, 191, 0.22);
+      --glass-bg: rgba(8, 47, 73, 0.54);
+      --glass-sheet: rgba(6, 36, 56, 0.88);
+      --glass-border: rgba(165, 243, 252, 0.18);
+      --glass-shadow: 0 16px 40px rgba(0, 0, 0, 0.40), inset 0 1px 0 rgba(207, 250, 254, 0.14);
+      --text-primary: #ecfeff;
+      --text-secondary: #bae6fd;
+      --text-muted: #7dd3fc;
+      --title-grad: linear-gradient(135deg, #ecfeff 0%, #67e8f9 55%, #5eead4 100%);
+      --title-soft: rgba(236, 254, 255, 0.66);
+      --pill-active-bg: rgba(34, 211, 238, 0.92);
+      --pill-active-text: #042f2e;
+      --hover-bg: rgba(207, 250, 254, 0.09);
+      --divider: rgba(165, 243, 252, 0.15);
+      --accent-dot: #22d3ee;
+      --speak-bg: rgba(34, 211, 238, 0.17);
+      --speak-border: rgba(34, 211, 238, 0.45);
+      --backdrop-bg: rgba(2, 18, 28, 0.65);
+    }
+
+    html[data-theme="sunset"] {
+      --bg-base: #fdf3ee;
+      --aurora-1: rgba(253, 186, 116, 0.52);
+      --aurora-2: rgba(253, 164, 175, 0.44);
+      --aurora-3: rgba(254, 215, 170, 0.48);
+      --glass-bg: rgba(255, 250, 246, 0.64);
+      --glass-sheet: rgba(255, 251, 248, 0.88);
+      --glass-border: rgba(255, 255, 255, 0.80);
+      --glass-shadow: 0 12px 36px rgba(124, 45, 18, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.92);
+      --text-primary: #29150e;
+      --text-secondary: #5c3a2e;
+      --text-muted: #7c5446;
+      --title-grad: linear-gradient(135deg, #431407 0%, #c2410c 55%, #e11d48 100%);
+      --title-soft: rgba(67, 20, 7, 0.58);
+      --pill-active-bg: rgba(154, 52, 18, 0.90);
+      --pill-active-text: #ffffff;
+      --hover-bg: rgba(154, 52, 18, 0.07);
+      --divider: rgba(124, 45, 18, 0.11);
+      --accent-dot: #ea580c;
+      --speak-bg: rgba(234, 88, 12, 0.12);
+      --speak-border: rgba(234, 88, 12, 0.36);
+      --backdrop-bg: rgba(41, 21, 14, 0.30);
+    }
+
+    html[data-theme="sage"] {
+      --bg-base: #eef6f1;
+      --aurora-1: rgba(110, 231, 183, 0.44);
+      --aurora-2: rgba(167, 243, 208, 0.50);
+      --aurora-3: rgba(186, 230, 253, 0.40);
+      --glass-bg: rgba(255, 255, 255, 0.62);
+      --glass-sheet: rgba(250, 254, 252, 0.88);
+      --glass-border: rgba(255, 255, 255, 0.80);
+      --glass-shadow: 0 12px 36px rgba(6, 78, 59, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.92);
+      --text-primary: #062c22;
+      --text-secondary: #1f4f42;
+      --text-muted: #3e6b5d;
+      --title-grad: linear-gradient(135deg, #064e3b 0%, #059669 55%, #0284c7 100%);
+      --title-soft: rgba(6, 44, 34, 0.58);
+      --pill-active-bg: rgba(6, 95, 70, 0.90);
+      --pill-active-text: #ffffff;
+      --hover-bg: rgba(6, 95, 70, 0.07);
+      --divider: rgba(6, 78, 59, 0.11);
+      --accent-dot: #059669;
+      --speak-bg: rgba(5, 150, 105, 0.12);
+      --speak-border: rgba(5, 150, 105, 0.36);
+      --backdrop-bg: rgba(6, 44, 34, 0.30);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      font-family: 'Inter', 'Noto Sans Bengali', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.45s ease, color 0.3s ease;
+      overflow-x: hidden;
+    }
+
+    html[lang="bn"] body {
+      font-family: 'Noto Sans Bengali', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    /* Modern Masthead Display Typography */
+    .brand-title {
+      font-family: 'Outfit', 'Noto Sans Bengali', sans-serif;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+    }
+
+    .brand-strong {
+      background: var(--title-grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .brand-soft {
+      color: var(--title-soft);
+      font-weight: 400;
+    }
+
+    /* Live Motion Pulse Dot */
+    .live-pulse {
+      position: relative;
+      display: inline-flex;
+      width: 9px;
+      height: 9px;
+      border-radius: 9999px;
+      background: var(--accent-dot);
+    }
+
+    .live-pulse::after {
+      content: '';
+      position: absolute;
+      inset: -3px;
+      border-radius: 9999px;
+      background: var(--accent-dot);
+      opacity: 0.45;
+      animation: pulseRing 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    @keyframes pulseRing {
+      0% { transform: scale(0.8); opacity: 0.55; }
+      70% { transform: scale(1.9); opacity: 0; }
+      100% { transform: scale(1.9); opacity: 0; }
+    }
+
+    /* Soft Drifting Aurora Background */
+    .aurora-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .aurora-blob {
+      position: absolute;
+      border-radius: 9999px;
+      filter: blur(88px);
+      opacity: 0.9;
+      will-change: transform;
+    }
+
+    .aurora-1 {
+      width: 56vw;
+      height: 56vw;
+      max-width: 680px;
+      max-height: 680px;
+      top: -16%;
+      left: -10%;
+      background: var(--aurora-1);
+      animation: driftA 20s ease-in-out infinite alternate;
+    }
+
+    .aurora-2 {
+      width: 52vw;
+      height: 52vw;
+      max-width: 640px;
+      max-height: 640px;
+      top: 18%;
+      right: -12%;
+      background: var(--aurora-2);
+      animation: driftB 24s ease-in-out infinite alternate;
+    }
+
+    .aurora-3 {
+      width: 50vw;
+      height: 50vw;
+      max-width: 620px;
+      max-height: 620px;
+      bottom: -18%;
+      left: 22%;
+      background: var(--aurora-3);
+      animation: driftC 22s ease-in-out infinite alternate;
+    }
+
+    @keyframes driftA {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(6%, 8%) scale(1.08); }
+    }
+
+    @keyframes driftB {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(-7%, 6%) scale(1.06); }
+    }
+
+    @keyframes driftC {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(5%, -7%) scale(1.1); }
+    }
+
+    /* Liquid Glass Surfaces */
+    .liquid-glass {
+      background: var(--glass-bg);
+      backdrop-filter: blur(22px) saturate(165%);
+      -webkit-backdrop-filter: blur(22px) saturate(165%);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--glass-shadow);
+    }
+
+    .liquid-sheet {
+      background: var(--glass-sheet);
+      backdrop-filter: blur(30px) saturate(180%);
+      -webkit-backdrop-filter: blur(30px) saturate(180%);
+      border: 1px solid var(--glass-border);
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    }
+
+    .liquid-card {
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .liquid-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .pill-active {
+      background: var(--pill-active-bg);
+      color: var(--pill-active-text);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    }
+
+    .hover-tint:hover {
+      background: var(--hover-bg);
+    }
+
+    .divider-line {
+      border-color: var(--divider);
+    }
+
+    /* Calm 16:9 Focus Image */
+    .story-media {
+      position: relative;
+      overflow: hidden;
+      background: rgba(148, 163, 184, 0.16);
+    }
+
+    .story-media::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 36%, rgba(15, 23, 42, 0.08) 100%);
+      pointer-events: none;
+    }
+
+    .story-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+
+    .liquid-card:hover .story-media img {
+      transform: scale(1.03);
+    }
+
+    /* Reading Sheet Modal */
+    .modal-backdrop {
+      background: var(--backdrop-bg);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      animation: fadeIn 0.2s ease;
+    }
+
+    .modal-panel {
+      animation: sheetUp 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes sheetUp {
+      from { opacity: 0; transform: translateY(14px) scale(0.985); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Sentence Read-Aloud Highlight */
+    .sentence-row {
+      padding: 10px 14px;
+      margin-left: -14px;
+      margin-right: -14px;
+      border-radius: 18px;
+      border: 1px solid transparent;
+      transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .sentence-row.speaking-active {
+      background: var(--speak-bg);
+      border-color: var(--speak-border);
+    }
+
+    /* Minimal Audio Wave Indicator */
+    .wave-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 13px;
+    }
+
+    .wave-bar {
+      width: 2.5px;
+      border-radius: 99px;
+      background: currentColor;
+      animation: wavePulse 0.9s ease-in-out infinite;
+    }
+
+    .wave-bar:nth-child(2) { animation-delay: 0.18s; }
+    .wave-bar:nth-child(3) { animation-delay: 0.36s; }
+
+    @keyframes wavePulse {
+      0%, 100% { height: 4px; }
+      50% { height: 13px; }
+    }
+
+    /* Spin Animation for Refresh Icon */
+    .spin-smooth {
+      animation: spinSlow 0.9s linear infinite;
+    }
+
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Soft Animated Aurora Layer -->
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="aurora-blob aurora-1"></div>
+    <div class="aurora-blob aurora-2"></div>
+    <div class="aurora-blob aurora-3"></div>
+  </div>
+
+  <!-- App Root -->
+  <div id="app" class="min-h-screen flex flex-col"></div>
+
+  <script>
+    const STORAGE_KEY = 'news_on_the_run_v1';
+
+    const THEMES = [
+      { id: 'pearl', label: 'Pearl', metaColor: '#eef4fb', swatch: 'linear-gradient(135deg, #ffffff 0%, #dbeafe 55%, #ede9fe 100%)' },
+      { id: 'midnight', label: 'Midnight', metaColor: '#090e1a', swatch: 'linear-gradient(135deg, #1e293b 0%, #312e81 60%, #0f172a 100%)' },
+      { id: 'ocean', label: 'Ocean', metaColor: '#051923', swatch: 'linear-gradient(135deg, #0e7490 0%, #22d3ee 55%, #083344 100%)' },
+      { id: 'sunset', label: 'Sunset', metaColor: '#fdf3ee', swatch: 'linear-gradient(135deg, #fed7aa 0%, #fda4af 55%, #ffedd5 100%)' },
+      { id: 'sage', label: 'Sage', metaColor: '#eef6f1', swatch: 'linear-gradient(135deg, #d1fae5 0%, #6ee7b7 55%, #ecfdf5 100%)' }
+    ];
+
+    const FILTERS = ['All', 'AI & Tech', 'Cameras & Gear', 'Music & Guitars', 'Cinema & Gaming', 'Space & Travel'];
+
+    const UI_TEXT = {
+      en: {
+        filters: {
+          All: 'All',
+          'AI & Tech': 'AI & Tech',
+          'Cameras & Gear': 'Cameras & Gear',
+          'Music & Guitars': 'Music & Guitars',
+          'Cinema & Gaming': 'Cinema & Gaming',
+          'Space & Travel': 'Space & Travel'
+        },
+        readTime: '1 min read',
+        readFull: 'Read full article',
+        listen: 'Listen',
+        stop: 'Stop',
+        prev: 'Previous',
+        next: 'Next Story',
+        langToggle: 'বাংলা',
+        langTitle: 'Switch to Bangla',
+        refreshTitle: 'Fetch fresh news',
+        fetching: 'Fetching fresh news...',
+        fetchedDone: 'Fresh stories added to your feed.',
+        newBadge: 'New',
+        ttsUnsupported: 'Read aloud is not supported in this browser.',
+        ttsBnFallback: 'No Bangla voice is installed on this device; attempting system speech.'
+      },
+      bn: {
+        filters: {
+          All: 'সব',
+          'AI & Tech': 'এআই ও টেক',
+          'Cameras & Gear': 'ক্যামেরা ও গিয়ার',
+          'Music & Guitars': 'মিউজিক ও গিটার',
+          'Cinema & Gaming': 'সিনেমা ও গেমিং',
+          'Space & Travel': 'মহাকাশ ও ভ্রমণ'
+        },
+        readTime: '১ মিনিট পড়া',
+        readFull: 'মূল খবর পড়ুন',
+        listen: 'শুনুন',
+        stop: 'থামুন',
+        prev: 'পূর্ববর্তী',
+        next: 'পরবর্তী খবর',
+        langToggle: 'EN',
+        langTitle: 'Switch to English',
+        refreshTitle: 'নতুন খবর আনুন',
+        fetching: 'নতুন খবর আনা হচ্ছে...',
+        fetchedDone: 'নতুন খবর আপনার ফিডে যুক্ত হয়েছে।',
+        newBadge: 'নতুন',
+        ttsUnsupported: 'এই ব্রাউজারে পড়ে শোনানোর সুবিধা পাওয়া যাচ্ছে না।',
+        ttsBnFallback: 'এই ডিভাইসে বাংলা ভয়েস নেই; সিস্টেম ভয়েস চেষ্টা করা হচ্ছে।'
+      }
+    };
+
+    /* ============================================================
+       30 INITIAL CURATED 5-SENTENCE BILINGUAL STORIES (DEC 2026)
+       ============================================================ */
+    const INITIAL_STORIES = [
+      // ==================== AI & TECH (6) ====================
+      {
+        id: 'tech-macbook',
+        category: 'AI & Tech',
+        fallbackKind: 'laptop',
+        title_en: 'Apple’s New MacBook Lineup Delivers Silent All-Day AI Performance',
+        title_bn: 'অ্যাপলের নতুন ম্যাকবুক লাইনআপে এল নিঃশব্দ ও সারাদিনের এআই পারফরম্যান্স',
+        source: '9to5Mac',
+        date: 'Dec 5, 2026',
+        time: '9:10 AM',
+        url: 'https://9to5mac.com/guides/macbook-pro/',
+        image: 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Apple’s latest MacBook Pro and MacBook Air models are winning praise for effortless, whisper-quiet daily speed.',
+          'Upgraded neural engines run local writing and photo tools smoothly without draining battery life.',
+          'Nano-texture display options cut harsh desk glare so reading and editing feel gentler on the eyes.',
+          'Users report easily crossing twenty hours of real-world browsing, music, and light studio work on one charge.',
+          'For creators and everyday readers alike, the new MacBooks set a calm benchmark for modern laptops.'
+        ],
+        bn: [
+          'অ্যাপলের নতুন ম্যাকবুক প্রো ও ম্যাকবুক এয়ার নিঃশব্দ ও দ্রুত দৈনন্দিন গতির জন্য দারুণ প্রশংসা পাচ্ছে।',
+          'উন্নত নিউরাল ইঞ্জিন ব্যাটারি দ্রুত শেষ না করেই লোকাল লেখা ও ছবি সম্পাদনার কাজ সহজে সামলাচ্ছে।',
+          'ন্যানো-টেক্সচার ডিসপ্লে চোখের ওপর বাড়তি আলোর ঝলক কমিয়ে পড়া ও কাজের অভিজ্ঞতা আরামদায়ক করেছে।',
+          'ব্যবহারকারীরা বলছেন, এক চার্জেই বিশ ঘণ্টার বেশি ব্রাউজিং, গান ও হালকা স্টুডিও কাজ করা যাচ্ছে।',
+          'নির্মাতা ও সাধারণ পাঠক—সবার জন্যই নতুন ম্যাকবুকগুলো আধুনিক ল্যাপটপের শান্ত মানদণ্ড তৈরি করেছে।'
+        ]
+      },
+      {
+        id: 'tech-youtubetv',
+        category: 'AI & Tech',
+        fallbackKind: 'tv',
+        title_en: 'YouTube TV Rolls Out Cleaner 4K Multiview and Smarter Live Highlights',
+        title_bn: 'আরও পরিচ্ছন্ন ৪কে মাল্টিভিউ ও স্মার্ট লাইভ হাইলাইটস আনল ইউটিউব টিভি',
+        source: 'The Verge',
+        date: 'Dec 5, 2026',
+        time: '8:50 AM',
+        url: 'https://www.theverge.com/youtube',
+        image: 'https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'YouTube TV has introduced a calmer living-room interface with sharper 4K streams and customizable multiview.',
+          'Viewers can now pair live sports, breaking world news, and music specials on a single uncluttered screen.',
+          'A quick catch-up summary lets latecomers watch key plays or headlines in two minutes before joining live.',
+          'Improved audio leveling prevents sudden volume spikes between quiet shows and loud commercial breaks.',
+          'The update makes streaming live television feel noticeably smoother on both smart TVs and tablets.'
+        ],
+        bn: [
+          'ইউটিউব টিভি আরও স্পষ্ট ৪কে স্ট্রিম ও কাস্টমাইজযোগ্য মাল্টিভিউসহ নতুন শান্ত ইন্টারফেস এনেছে।',
+          'দর্শকরা এখন একই পরিচ্ছন্ন স্ক্রিনে লাইভ খেলা, বিশ্ব সংবাদ ও সংগীত অনুষ্ঠান একসঙ্গে দেখতে পারছেন।',
+          'কুইক ক্যাচ-আপ সুবিধায় দেরিতে যোগ দিলেও দুই মিনিটেই মূল মুহূর্তগুলো দেখে লাইভে যুক্ত হওয়া যাচ্ছে।',
+          'উন্নত অডিও লেভেলিংয়ের কারণে শান্ত অনুষ্ঠান ও বিজ্ঞাপনের মাঝে হঠাৎ শব্দ বেড়ে যাওয়ার ঝামেলা কমেছে।',
+          'এই আপডেটে স্মার্ট টিভি ও ট্যাবলেটে লাইভ টিভি দেখার অভিজ্ঞতা অনেক বেশি মসৃণ হয়ে উঠেছে।'
+        ]
+      },
+      {
+        id: 'tech-laptops',
+        category: 'AI & Tech',
+        fallbackKind: 'laptop',
+        title_en: 'Thin OLED Windows Laptops Catch Up on Battery Life and Cool Acoustics',
+        title_bn: 'ব্যাটারি ব্যাকআপ ও শান্ত কুলিংয়ে বড় অগ্রগতি পাতলা ওলেড উইন্ডোজ ল্যাপটপের',
+        source: 'Ars Technica',
+        date: 'Dec 5, 2026',
+        time: '8:20 AM',
+        url: 'https://arstechnica.com/gadgets/',
+        image: 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'New ultrathin Windows laptops powered by next-generation ARM and efficient x86 chips are finally matching all-day stamina.',
+          'Crisp 120Hz OLED screens make small text and dark-mode reading look remarkably clean.',
+          'Redesigned vapor-chamber cooling keeps fans nearly silent during everyday web and office tasks.',
+          'Faster USB-C charging tops up half a battery during a brief coffee break.',
+          'Shoppers looking for a lightweight travel laptop now have more genuinely quiet choices than ever.'
+        ],
+        bn: [
+          'নতুন প্রজন্মের এআরএম ও সাশ্রয়ী এক্স৮৬ চিপচালিত পাতলা উইন্ডোজ ল্যাপটপগুলো এখন সারাদিন ব্যাটারি দিচ্ছে।',
+          'স্পষ্ট ১২০ হার্টজ ওলেড স্ক্রিনে ছোট লেখা ও ডার্ক-মোডে পড়া আগের চেয়ে অনেক বেশি পরিষ্কার দেখায়।',
+          'নতুন ভেপার-চেম্বার কুলিং সাধারণ ব্রাউজিং ও অফিসের কাজে ফ্যানকে প্রায় নিঃশব্দ রাখছে।',
+          'দ্রুত ইউএসবি-সি চার্জিংয়ের মাধ্যমে অল্প সময়ের বিরতিতেই অর্ধেক ব্যাটারি চার্জ হয়ে যাচ্ছে।',
+          'হালকা ভ্রমণ ল্যাপটপ খুঁজছেন যাঁরা, তাঁদের জন্য এখন অনেক বেশি শান্ত ও নির্ভরযোগ্য বিকল্প রয়েছে।'
+        ]
+      },
+      {
+        id: 'tech-ai-models',
+        category: 'AI & Tech',
+        fallbackKind: 'ai',
+        title_en: 'OpenAI, Anthropic, and Google Gemini Focus on Faster Everyday Clarity',
+        title_bn: 'প্রতিদিনের সহজ ও দ্রুত উত্তরে জোর দিচ্ছে ওপেনএআই, অ্যানথ্রপিক ও গুগল জেমিনি',
+        source: 'TechCrunch',
+        date: 'Dec 5, 2026',
+        time: '7:45 AM',
+        url: 'https://techcrunch.com/category/artificial-intelligence/',
+        image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Leading AI labs OpenAI, Anthropic, and Google have all released winter updates centered on speed and clear summaries.',
+          'Instead of long walls of text, Claude, Gemini, and ChatGPT now adapt cleanly to short, scannable formats.',
+          'Voice modes sound warmer and handle natural pauses without cutting the listener off mid-thought.',
+          'Stronger multilingual fluency has also improved Bangla reading, translation, and everyday note-taking.',
+          'The race in late 2026 is shifting from raw size toward calm, genuinely helpful daily assistants.'
+        ],
+        bn: [
+          'শীর্ষ এআই ল্যাব ওপেনএআই, অ্যানথ্রপিক ও গুগল গতি ও সহজ সারসংক্ষেপে জোর দিয়ে শীতকালীন আপডেট এনেছে।',
+          'লম্বা লেখার বদলে ক্লড, জেমিনি ও চ্যাটজিপিটি এখন ছোট ও সহজে পড়ার মতো ফরম্যাটে উত্তর দিচ্ছে।',
+          'ভয়েস মোডগুলো আরও স্বাভাবিক শোনাচ্ছে এবং কথা বলার মাঝে বিরতি দিলে হুট করে বাধা দিচ্ছে না।',
+          'বহুভাষিক দক্ষতা বাড়ায় বাংলা পড়া, অনুবাদ ও দৈনন্দিন নোট নেওয়া আগের চেয়ে অনেক নিখুঁত হয়েছে।',
+          '২০২৬ সালের শেষে এআই প্রতিযোগিতা বিশাল আকারের চেয়ে শান্ত ও কাজের সহকারী তৈরিতে ঝুঁকছে।'
+        ]
+      },
+      {
+        id: 'tech-ios-siri',
+        category: 'AI & Tech',
+        fallbackKind: 'phone',
+        title_en: 'Latest iOS Update Refines Siri AI and Uncluttered Focus Notifications',
+        title_bn: 'নতুন আইওএস আপডেটে আরও স্মার্ট সিরি এআই ও শান্ত ফোকাস নোটিফিকেশন',
+        source: 'MacRumors',
+        date: 'Dec 4, 2026',
+        time: '9:00 PM',
+        url: 'https://www.macrumors.com/',
+        image: 'https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Apple’s newest iOS update gives Siri AI deeper awareness across Messages, Calendar, and Safari.',
+          'A calm Focus digest gathers non-urgent alerts quietly so your lock screen stays peaceful.',
+          'On-device processing handles most personal requests privately without sending data to distant servers.',
+          'Improved battery scheduling also helps older iPhones last comfortably through long evenings.',
+          'Small, thoughtful refinements continue to make iOS feel steady and distraction-free.'
+        ],
+        bn: [
+          'অ্যাপলের নতুন আইওএস আপডেটে মেসেজ, ক্যালেন্ডার ও সাফারি জুড়ে সিরি এআই আরও বুদ্ধিমান হয়েছে।',
+          'শান্ত ফোকাস ডাইজেস্ট অপ্রয়োজনীয় নোটিফিকেশনগুলো গুছিয়ে রাখায় লক স্ক্রিন নিরিবিলি থাকছে।',
+          'অন-ডিভাইস প্রসেসিংয়ের ফলে বেশিরভাগ ব্যক্তিগত কাজ সরাসরি আইফোনেই নিরাপদে সম্পন্ন হচ্ছে।',
+          'উন্নত ব্যাটারি ব্যবস্থাপনায় পুরোনো আইফোনগুলোও সন্ধ্যা পর্যন্ত স্বচ্ছন্দে চার্জ ধরে রাখছে।',
+          'ছোট কিন্তু সুচিন্তিত এই পরিবর্তনগুলো আইওএস-কে আরও স্থির ও মনোযোগবান্ধব করে তুলেছে।'
+        ]
+      },
+      {
+        id: 'tech-nvidia-huawei',
+        category: 'AI & Tech',
+        fallbackKind: 'tech',
+        title_en: 'Nvidia, Amazon, and Huawei Push Next-Gen Chips and Smarter Ecosystems',
+        title_bn: 'নতুন প্রজন্মের চিপ ও স্মার্ট ইকোসিস্টেমে এগিয়ে চলেছে এনভিডিয়া, অ্যামাজন ও হুয়াওয়ে',
+        source: 'Wired',
+        date: 'Dec 4, 2026',
+        time: '6:30 PM',
+        url: 'https://www.wired.com/category/gear/',
+        image: 'https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Nvidia is shipping cooler, faster desktop GPUs alongside next-generation AI accelerators for global cloud centers.',
+          'Amazon’s custom AWS chips and upgraded Alexa hubs are making smart homes faster and more private.',
+          'Meanwhile, Huawei’s HarmonyOS phones and tablets are gaining momentum with seamless multi-screen sharing.',
+          'Pixel and Samsung Android flagships are also raising the bar with seven years of clean software support.',
+          'Healthy competition across every hardware tier is giving everyday tech buyers better choices.'
+        ],
+        bn: [
+          'এনভিডিয়া ডেটা সেন্টারের এআই চিপের পাশাপাশি আরও ঠান্ডা ও দ্রুতগতির ডেস্কটপ জিপিইউ সরবরাহ করছে।',
+          'অ্যামাজনের কাস্টম এডব্লিউএস চিপ ও নতুন অ্যালেক্সা হাব স্মার্ট হোমকে দ্রুততর ও নিরাপদ করছে।',
+          'অন্যদিকে হুয়াওয়ের হারমনিওএস ফোন ও ট্যাবলেট সহজ মাল্টি-স্ক্রিন শেয়ারিংয়ে জনপ্রিয়তা বাড়াচ্ছে।',
+          'পিক্সেল ও স্যামসাং ফ্ল্যাগশিপগুলোও সাত বছরের সফটওয়্যার আপডেট দিয়ে নতুন মানদণ্ড গড়ছে।',
+          'হার্ডওয়্যারের প্রতিটি স্তরে সুস্থ প্রতিযোগিতা সাধারণ ক্রেতাদের জন্য আরও ভালো বিকল্প আনছে।'
+        ]
+      },
+
+      // ==================== CAMERAS & GEAR (6) ====================
+      {
+        id: 'gear-sony',
+        category: 'Cameras & Gear',
+        fallbackKind: 'camera',
+        title_en: 'Sony Cameras Raise the Bar With Faster AI Autofocus and Compact Primes',
+        title_bn: 'দ্রুত এআই অটোফোকাস ও হালকা প্রাইম লেন্সে নতুন মানদণ্ড গড়ল সনি ক্যামেরা',
+        source: 'PetaPixel',
+        date: 'Dec 5, 2026',
+        time: '9:05 AM',
+        url: 'https://petapixel.com/',
+        image: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Sony’s latest Alpha mirrorless bodies pair lightning-fast AI eye tracking with remarkably clean low-light files.',
+          'Photographers can lock onto moving birds, portraits, and street scenes almost effortlessly in dim winter light.',
+          'New lightweight G Master prime lenses trim bag weight for all-day travel without sacrificing edge sharpness.',
+          'Improved in-body stabilization makes handheld dusk photography and smooth 4K video far easier.',
+          'Sony continues to lead for hybrid shooters who want speed, reliability, and compact glass.'
+        ],
+        bn: [
+          'সনির নতুন আলফা মিররলেস ক্যামেরায় দ্রুত এআই আই-ট্র্যাকিংয়ের সঙ্গে দারুণ লো-লাইট ছবির মান যুক্ত হয়েছে।',
+          'শীতের কম আলোতেও চলন্ত পাখি, পোর্ট্রেট ও স্ট্রিট ফটোগ্রাফিতে অনায়াসে ফোকাস ধরে রাখা যাচ্ছে।',
+          'নতুন হালকা জি মাস্টার প্রাইম লেন্স তীক্ষ্ণতা না কমিয়েই সারাদিনের ভ্রমণ ব্যাগের ওজন কমিয়েছে।',
+          'উন্নত ইন-বডি স্ট্যাবিলাইজেশনের ফলে হাতে ধরেই সন্ধ্যার ছবি ও মসৃণ ৪কে ভিডিও তোলা সহজ হয়েছে।',
+          'গতি, নির্ভরযোগ্যতা ও হালকা লেন্সের জন্য হাইব্রিড ফটোগ্রাফারদের শীর্ষ পছন্দে রয়েছে সনি।'
+        ]
+      },
+      {
+        id: 'gear-fujifilm',
+        category: 'Cameras & Gear',
+        fallbackKind: 'camera',
+        title_en: 'Fujifilm Cameras Win Over Street Shooters With Tactile Dials and Film Looks',
+        title_bn: 'ক্লাসিক ডায়াল ও ফিল্ম সিমুলেশনে স্ট্রিট ফটোগ্রাফারদের মন জয় করছে ফুজিফিল্ম',
+        source: 'DPReview',
+        date: 'Dec 5, 2026',
+        time: '8:35 AM',
+        url: 'https://www.dpreview.com/',
+        image: 'https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Fujifilm’s compact X-series cameras remain among the most sought-after gear for travel and everyday storytelling.',
+          'Dedicated film simulation dials let photographers get warm, nostalgic JPEGs straight out of the camera.',
+          'Many enthusiasts say shooting with physical shutter and aperture dials makes photography feel calm and intentional again.',
+          'Updated autofocus firmware has sharpened face tracking while preserving the classic rangefinder charm.',
+          'For anyone who loves making memories without hours of desk editing, Fujifilm hits a sweet spot.'
+        ],
+        bn: [
+          'ভ্রমণ ও প্রতিদিনের গল্প বলার জন্য ফুজিফিল্মের কমপ্যাক্ট এক্স-সিরিজ ক্যামেরা এখনো তুমুল জনপ্রিয়।',
+          'আলাদা ফিল্ম সিমুলেশন ডায়াল থাকায় এডিট ছাড়াই ক্যামেরা থেকে সরাসরি উষ্ণ ও নস্টালজিক ছবি পাওয়া যাচ্ছে।',
+          'ফটোগ্রাফাররা বলছেন, ফিজিক্যাল শাটার ও অ্যাপারচার ডায়াল ছবি তোলাকে আবারও শান্ত ও আনন্দময় করেছে।',
+          'নতুন ফার্মওয়্যার আপডেটে ক্লাসিক লুক অক্ষুণ্ণ রেখেই ফেস ট্র্যাকিং আরও নিখুঁত করা হয়েছে।',
+          'কম্পিউটারে ঘণ্টার পর ঘণ্টা এডিট না করে সুন্দর স্মৃতি ধরে রাখতে ফুজিফিল্মের জুড়ি নেই।'
+        ]
+      },
+      {
+        id: 'gear-hasselblad',
+        category: 'Cameras & Gear',
+        fallbackKind: 'camera',
+        title_en: 'Hasselblad Medium Format Cameras Celebrate Natural Color and Craftsmanship',
+        title_bn: 'স্বাভাবিক রঙ ও অনন্য কারুকার্যে মুগ্ধ করছে হ্যাসেলব্ল্যাড মিডিয়াম ফরম্যাট ক্যামেরা',
+        source: 'Fstoppers',
+        date: 'Dec 4, 2026',
+        time: '8:45 PM',
+        url: 'https://fstoppers.com/',
+        image: 'https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Hasselblad’s latest 100-megapixel medium format bodies continue to dazzle landscape and portrait artists.',
+          'Their Natural Color Solution renders subtle skin tones, mountain mist, and golden light with lifelike depth.',
+          'Machined aluminum ergonomics and a minimalist touch menu keep the shooting experience wonderfully uncluttered.',
+          'Leaf-shutter lenses allow flash sync at any speed while remaining remarkably quiet during intimate portraits.',
+          'Hasselblad proves that slower, deliberate photography still produces breathtaking visual art.'
+        ],
+        bn: [
+          'হ্যাসেলব্ল্যাডের নতুন ১০০-মেগাপিক্সেল মিডিয়াম ফরম্যাট ক্যামেরা ল্যান্ডস্কেপ ও পোর্ট্রেট শিল্পীদের মুগ্ধ করছে।',
+          'তাদের ন্যাচারাল কালার সলিউশন ত্বকের রঙ, পাহাড়ি কুয়াশা ও সোনালি আলো জীবন্ত গভীরতায় ফুটিয়ে তোলে।',
+          'নিখুঁত অ্যালুমিনিয়াম বডি ও পরিচ্ছন্ন মেনু ছবি তোলার পুরো অভিজ্ঞতাকে দারুণ সহজ করে রাখে।',
+          'লিফ-শাটার লেন্স যেকোনো গতিতে ফ্ল্যাশ সিঙ্ক করার পাশাপাশি নিঃশব্দে পোর্ট্রেট তুলতে সাহায্য করে।',
+          'ধীরস্থির ও যত্নশীল ফটোগ্রাফি যে এখনো অনন্য শিল্প সৃষ্টি করে, হ্যাসেলব্ল্যাড তারই প্রমাণ।'
+        ]
+      },
+      {
+        id: 'gear-earbuds',
+        category: 'Cameras & Gear',
+        fallbackKind: 'audio',
+        title_en: 'Next-Gen Airbuds and Earbuds Pair Adaptive Noise Canceling With All-Day Comfort',
+        title_bn: 'অ্যাডাপ্টিভ নয়েজ ক্যানসেলিং ও সারাদিনের আরাম নিয়ে এল নতুন এয়ারবাডস ও ইয়ারবাডস',
+        source: 'What Hi-Fi?',
+        date: 'Dec 5, 2026',
+        time: '8:10 AM',
+        url: 'https://www.whathifi.com/best-buys/headphones/best-wireless-earbuds',
+        image: 'https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'New flagship Airbuds and wireless earbuds from Apple, Sony, and Bose are focusing on featherweight comfort.',
+          'Adaptive noise canceling gently quiets traffic and cabin hum while keeping voices clear when someone speaks to you.',
+          'Upgraded lossless Bluetooth codecs bring richer bass and cleaner cymbals to daily commutes.',
+          'Compact charging cases now slip easily into any pocket and deliver over thirty hours of total playback.',
+          'For listening to news briefings or favorite albums on the go, modern earbuds have never sounded cleaner.'
+        ],
+        bn: [
+          'অ্যাপল, সনি ও বোসের নতুন ফ্ল্যাগশিপ এয়ারবাডস ও ওয়্যারলেস ইয়ারবাডস এখন হালকা আরামের ওপর জোর দিচ্ছে।',
+          'অ্যাডাপ্টিভ নয়েজ ক্যানসেলিং রাস্তার শব্দ কমিয়ে দেয়, আবার কেউ কথা বললে কণ্ঠস্বর স্পষ্ট শোনায়।',
+          'উন্নত লসলেস ব্লুটুথ কোডেক প্রতিদিনের যাতায়াতে আরও গভীর বেস ও পরিষ্কার সুর উপহার দিচ্ছে।',
+          'ছোট চার্জিং কেস সহজেই পকেটে এঁটে যায় এবং মোট ত্রিশ ঘণ্টার বেশি গান শোনার সুবিধা দেয়।',
+          'চলতে চলতে খবর বা প্রিয় অ্যালবাম শোনার জন্য আধুনিক ইয়ারবাডস আগের চেয়ে অনেক বেশি নিখুঁত।'
+        ]
+      },
+      {
+        id: 'gear-headsets',
+        category: 'Cameras & Gear',
+        fallbackKind: 'audio',
+        title_en: 'Spatial Over-Ear Headsets Blend Studio Warmth With Effortless Multipoint Switching',
+        title_bn: 'স্টুডিওর উষ্ণ শব্দ ও সহজ মাল্টিপয়েন্ট সংযোগে এগিয়ে নতুন ওভার-ইয়ার হেডসেট',
+        source: 'SoundGuys',
+        date: 'Dec 4, 2026',
+        time: '7:15 PM',
+        url: 'https://www.soundguys.com/',
+        image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Modern over-ear headsets are bridging the gap between audiophile listening and comfortable work-from-home calls.',
+          'Plush memory-foam earcups reduce clamping pressure so you can wear them through long flights or study sessions.',
+          'Seamless multipoint Bluetooth lets a single headset hop instantly from a MacBook meeting to an iPhone playlist.',
+          'USB-C direct audio modes also unlock crisp uncompressed playback for late-night movies and gaming.',
+          'A single well-tuned headset can now handle music, cinema, and quiet focus with ease.'
+        ],
+        bn: [
+          'আধুনিক ওভার-ইয়ার হেডসেটগুলো অডিওফাইল গান শোনা ও ঘরোয়া অফিস কলের ব্যবধান কমিয়ে এনেছে।',
+          'নরম মেমোরি-ফোম ইয়ারকাপ কানের চাপ কমায়, ফলে দীর্ঘ ফ্লাইট বা পড়াশোনায় পরতে দারুণ আরাম লাগে।',
+          'সহজ মাল্টিপয়েন্ট ব্লুটুথে একটি হেডসেটই ম্যাকবুক মিটিং থেকে মুহূর্তেই আইফোনের গানে চলে যায়।',
+          'ইউএসবি-সি ডাইরেক্ট অডিও মোড গভীর রাতে সিনেমা ও গেমিংয়ের জন্য আনকম্প্রেসড নিখুঁত শব্দ দেয়।',
+          'একটি ভালো মানের হেডসেট দিয়েই এখন গান, সিনেমা ও শান্ত মনোযোগ—সবই অনায়াসে সামলানো যায়।'
+        ]
+      },
+      {
+        id: 'gear-iems-monitors',
+        category: 'Cameras & Gear',
+        fallbackKind: 'audio',
+        title_en: 'Planar IEMs and Compact Studio Monitors Bring Honest Reference Sound Home',
+        title_bn: 'প্ল্যানার আইইএম ও কমপ্যাক্ট স্টুডিও মনিটরে ঘরেই মিলছে খাঁটি রেফারেন্স সাউন্ড',
+        source: 'Sound On Sound',
+        date: 'Dec 4, 2026',
+        time: '4:40 PM',
+        url: 'https://www.soundonsound.com/',
+        image: 'https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Affordable planar magnetic IEMs now reveal subtle acoustic guitar harmonics and vocal breath with remarkable ease.',
+          'Meanwhile, compact desktop studio monitors with built-in room calibration tame muddy bass in small bedrooms.',
+          'Listeners can enjoy balanced, fatigue-free sound even at gentle evening volumes.',
+          'Paired with a tiny USB-C DAC, both IEMs and monitors make hi-res lossless albums come alive.',
+          'True studio accuracy no longer requires an expensive, acoustically treated control room.'
+        ],
+        bn: [
+          'সাশ্রয়ী প্ল্যানার ম্যাগনেটিক আইইএমগুলো এখন অ্যাকুস্টিক গিটার ও কণ্ঠের সূক্ষ্ম কাজ সহজেই ফুটিয়ে তুলছে।',
+          'অন্যদিকে বিল্ট-ইন রুম ক্যালিব্রেশনসহ ছোট স্টুডিও মনিটরগুলো সাধারণ ঘরের বাড়তি প্রতিধ্বনি নিয়ন্ত্রণ করছে।',
+          'সন্ধ্যায় কম ভলিউমেও শ্রোতারা ক্লান্তিহীন ও ভারসাম্যপূর্ণ নিখুঁত শব্দ উপভোগ করতে পারছেন।',
+          'ছোট একটি ইউএসবি-সি ড্যাকের সঙ্গে যুক্ত করলে হাই-রেজ লসলেস অ্যালবামগুলো জীবন্ত হয়ে ওঠে।',
+          'খাঁটি স্টুডিও সাউন্ডের জন্য এখন আর ব্যয়বহুল ও বিশেষভাবে তৈরি ঘরের প্রয়োজন পড়ে না।'
+        ]
+      },
+
+      // ==================== MUSIC & GUITARS (6) ====================
+      {
+        id: 'music-fender',
+        category: 'Music & Guitars',
+        fallbackKind: 'guitar',
+        title_en: 'Fender’s New Vintage-Inspired Stratocasters and Telecasters Delight Players',
+        title_bn: 'ফেন্ডারের নতুন ভিনটেজ স্ট্র্যাটোকাস্টার ও টেলিকাস্টারে উচ্ছ্বসিত গিটারিস্টরা',
+        source: 'Guitar World',
+        date: 'Dec 5, 2026',
+        time: '9:00 AM',
+        url: 'https://www.guitarworld.com/',
+        image: 'https://images.unsplash.com/photo-1550985616-10810253b84d?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Fender has refreshed its flagship Stratocaster and Telecaster lines with rolled fingerboard edges and expressive vintage pickups.',
+          'Players praise the smooth satin neck finish that feels broken-in right out of the hardshell case.',
+          'Updated noiseless single-coils deliver classic glassy chime without annoying 60-cycle hum in home studios.',
+          'Classic sunburst, Olympic white, and surf green finishes pay warm tribute to 1960s guitar craftsmanship.',
+          'Whether recording blues at home or playing live, Fender’s latest guitars feel effortlessly inspiring.'
+        ],
+        bn: [
+          'ফেন্ডার তাদের জনপ্রিয় স্ট্র্যাটোকাস্টার ও টেলিকাস্টার সিরিজে মসৃণ ফ্রেটবোর্ড ও ভিনটেজ পিকআপ যুক্ত করেছে।',
+          'বক্স থেকে বের করার পরপরই আরামদায়ক স্যাটিন নেক ফিনিশের প্রশংসা করছেন গিটারিস্টরা।',
+          'উন্নত নয়েজলেস সিঙ্গেল-কয়েল পিকআপ হোম স্টুডিওর বিরক্তিকর হাম ছাড়াই ক্লাসিক ঝকঝকে টোন দিচ্ছে।',
+          'সানবার্স্ট, অলিম্পিক হোয়াইট ও সার্ফ গ্রিন রঙগুলো ষাটের দশকের গিটার ঐতিহ্যকে দারুণভাবে তুলে ধরেছে।',
+          'ঘরে ব্লুজ রেকর্ড করা হোক বা মঞ্চে বাজানো—ফেন্ডারের নতুন গিটারগুলো দারুণ অনুপ্রেরণা জোগাচ্ছে।'
+        ]
+      },
+      {
+        id: 'music-tone3000',
+        category: 'Music & Guitars',
+        fallbackKind: 'guitar',
+        title_en: 'Tone3000 Transforms Guitar Tone Sharing With Open Neural Amp Captures',
+        title_bn: 'ওপেন নিউরাল অ্যাম্প ক্যাপচারে গিটার টোন শেয়ারিং বদলে দিচ্ছে টোন৩০০০',
+        source: 'MusicRadar',
+        date: 'Dec 5, 2026',
+        time: '8:25 AM',
+        url: 'https://www.tone3000.com/',
+        image: 'https://images.unsplash.com/photo-1516924962500-2b4b3b99ea02?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Tone3000 has quickly become the go-to community hub for guitarists exploring open-source Neural Amp Modeler tones.',
+          'Players can browse, audition, and download thousands of lifelike captures of rare vintage tube amps and pedals.',
+          'Clean search filters make it simple to find warm Dumble cleans, classic Marshall crunch, or boutique fuzz in seconds.',
+          'Home musicians can now record album-grade guitar tracks through headphones late at night without waking the house.',
+          'Tone3000 proves that open AI audio modeling is making dream guitar rigs accessible to everyone.'
+        ],
+        bn: [
+          'ওপেন-সোর্স নিউরাল অ্যাম্প মডেলার টোন খোঁজার জন্য টোন৩০০০ দ্রুতই গিটারিস্টদের সেরা প্ল্যাটফর্ম হয়ে উঠেছে।',
+          'বাদকরা এখানে দুর্লভ ভিনটেজ টিউব অ্যাম্প ও পেডালের হাজার হাজার জীবন্ত ক্যাপচার শুনে ডাউনলোড করতে পারছেন।',
+          'সহজ সার্চ ফিল্টারের মাধ্যমে কয়েক সেকেন্ডেই উষ্ণ ক্লিন টোন বা ক্লাসিক রক ক্রাঞ্চ খুঁজে নেওয়া যাচ্ছে।',
+          'হোম মিউজিশিয়ানরা এখন গভীর রাতেও হেডফোনে অ্যালবাম-মানের গিটার ট্র্যাক রেকর্ড করতে পারছেন।',
+          'টোন৩০০০ প্রমাণ করছে যে ওপেন এআই অডিও মডেলিং স্বপ্নের গিটার রিগ সবার হাতের নাগালে এনে দিয়েছে।'
+        ]
+      },
+      {
+        id: 'music-mayer',
+        category: 'Music & Guitars',
+        fallbackKind: 'guitar',
+        title_en: 'John Mayer Shares Warm Acoustic Sessions and Expressive Guitar Craft',
+        title_bn: 'উষ্ণ অ্যাকুস্টিক সেশন ও আবেগময় গিটার বাদনে মুগ্ধ করছেন জন মেয়ার',
+        source: 'Rolling Stone',
+        date: 'Dec 4, 2026',
+        time: '8:15 PM',
+        url: 'https://www.rollingstone.com/music/',
+        image: 'https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'John Mayer has been captivating audiences with intimate solo acoustic shows and hints of new studio tracks.',
+          'Guitar fans continue to study his touch-sensitive phrasing, thumb-over chords, and glassy clean amp tones.',
+          'In recent conversations, Mayer emphasized leaving breathing room in arrangements so melodies can shine.',
+          'His live acoustic recordings remain a beloved reference for checking midrange warmth on good headphones.',
+          'Blending classic blues feel with modern songwriting, Mayer remains one of today’s most lyrical guitarists.'
+        ],
+        bn: [
+          'ঘনিষ্ঠ একক অ্যাকুস্টিক শো ও নতুন স্টুডিও গানের ইঙ্গিত দিয়ে দর্শকদের মুগ্ধ করে চলেছেন জন মেয়ার।',
+          'গিটারপ্রেমীরা এখনো তাঁর সূক্ষ্ম ফিঙ্গারস্টাইল, কর্ডের ব্যবহার ও স্বচ্ছ ক্লিন টোন গভীরভাবে অনুসরণ করছেন।',
+          'সাম্প্রতিক আলোচনায় তিনি বলেছেন, সুরকে স্পষ্টভাবে ফুটিয়ে তুলতে গানের মাঝে শান্ত বিরতি থাকা জরুরি।',
+          'ভালো হেডফোনে মিডরেঞ্জের উষ্ণতা পরখ করার জন্য তাঁর লাইভ অ্যাকুস্টিক রেকর্ডিং এখনো দারুণ জনপ্রিয়।',
+          'ক্লাসিক ব্লুজের অনুভূতি ও আধুনিক সুরের মেলবন্ধনে জন মেয়ার সময়ের অন্যতম সেরা গিটারিস্ট।'
+        ]
+      },
+      {
+        id: 'music-mj',
+        category: 'Music & Guitars',
+        fallbackKind: 'vinyl',
+        title_en: 'Michael Jackson’s Biopic Anticipation Sparks a Hi-Res Catalog Surge',
+        title_bn: 'বায়োপিক ঘিরে আগ্রহে হাই-রেজ অডিওতে আবারও ঝড় তুলেছে মাইকেল জ্যাকসনের গান',
+        source: 'Billboard',
+        date: 'Dec 4, 2026',
+        time: '6:50 PM',
+        url: 'https://www.billboard.com/',
+        image: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Growing excitement around the Michael Jackson biopic has pushed his classic albums back onto global charts.',
+          'Audiophiles are revisiting Thriller, Bad, and Off the Wall in lossless hi-res mixes to savor Quincy Jones’s production.',
+          'Every crisp snare hit, brass stab, and layered vocal harmony still sounds remarkably fresh today.',
+          'New listeners discovering his live concert performances are amazed by his precision and stage energy.',
+          'Decades later, Jackson’s studio artistry remains the gold standard for timeless pop music.'
+        ],
+        bn: [
+          'মাইকেল জ্যাকসনের বায়োপিক ঘিরে বাড়তে থাকা উৎসাহে তাঁর ক্লাসিক অ্যালবামগুলো আবারও বিশ্ব চার্টে ফিরেছে।',
+          'কুইন্সি জোন্সের নিখুঁত প্রোডাকশন উপভোগ করতে শ্রোতারা লসলেস হাই-রেজ মিক্সে থ্রিলার ও ব্যাড শুনছেন।',
+          'প্রতিটি ড্রাম বিট, ব্রাস সেকশন ও ভোকাল হারমনি আজও অবিশ্বাস্য রকম সতেজ ও জীবন্ত শোনায়।',
+          'তাঁর লাইভ কনসার্ট দেখে নতুন প্রজন্মের শ্রোতারা অসাধারণ নিখুঁততা ও মঞ্চশক্তিতে বিস্মিত হচ্ছেন।',
+          'কয়েক দশক পরও মাইকেল জ্যাকসনের স্টুডিও কাজ কালজয়ী পপ সংগীতের সর্বোচ্চ আদর্শ হয়ে রয়েছে।'
+        ]
+      },
+      {
+        id: 'music-beatles-60s70s',
+        category: 'Music & Guitars',
+        fallbackKind: 'vinyl',
+        title_en: 'The Beatles, Paul McCartney, and 60s–70s Classics Fuel a Vinyl Boom',
+        title_bn: 'দ্য বিটলস, পল ম্যাককার্টনি ও ৬০-৭০ দশকের ক্লাসিক গানে জমে উঠেছে ভিনাইল বাজার',
+        source: 'Mojo',
+        date: 'Dec 4, 2026',
+        time: '5:10 PM',
+        url: 'https://www.mojo4music.com/',
+        image: 'https://images.unsplash.com/photo-1603048588665-791ca8aea617?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Classic albums from the 1960s and 1970s are leading another record year for vinyl and hi-res streaming.',
+          'The Beatles’ restored archival mixes reveal extraordinary stereo warmth from their Abbey Road years.',
+          'Paul McCartney’s recent live shows continue to unite generations with joyful sing-alongs.',
+          'Listeners say the unhurried pacing and real analog instruments of 60s and 70s rock feel deeply grounding.',
+          'Timeless songwriting by legends like The Beatles, Pink Floyd, and Led Zeppelin never fades.'
+        ],
+        bn: [
+          'ষাট ও সত্তরের দশকের ক্লাসিক অ্যালবামগুলো ভিনাইল বিক্রি ও হাই-রেজ স্ট্রিমিংয়ে নতুন রেকর্ড গড়ছে।',
+          'দ্য বিটলসের পুনরুদ্ধার করা আর্কাইভ মিক্সে অ্যাবি রোড যুগের অসাধারণ স্টেরিও উষ্ণতা ধরা পড়েছে।',
+          'পল ম্যাককার্টনির সাম্প্রতিক লাইভ কনসার্টগুলো এখনো সব প্রজন্মের শ্রোতাদের এক সুরে মেলাচ্ছে।',
+          'শ্রোতাদের মতে, ৬০ ও ৭০-এর দশকের অ্যানালগ বাদ্যযন্ত্র ও ধীরস্থির গতি মনে গভীর প্রশান্তি আনে।',
+          'দ্য বিটলস, পিংক ফ্লয়েড ও লেড জেপেলিনের মতো কিংবদন্তিদের গান কখনোই পুরোনো হয় না।'
+        ]
+      },
+      {
+        id: 'music-streaming-zimmer',
+        category: 'Music & Guitars',
+        fallbackKind: 'guitar',
+        title_en: 'Spotify, Apple Music, Hans Zimmer, and Steve Vai Celebrate Pure Fidelity',
+        title_bn: 'খাঁটি অডিও মান উদ্‌যাপন করছে স্পটিফাই, অ্যাপল মিউজিক, হ্যান্স জিমার ও স্টিভ ভাই',
+        source: 'Darko Audio',
+        date: 'Dec 4, 2026',
+        time: '3:30 PM',
+        url: 'https://darko.audio/',
+        image: 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Both Apple Music and Spotify are giving dedicated listeners cleaner lossless streaming and calmer album views.',
+          'Hans Zimmer’s latest live orchestral recordings sound breathtaking in high-resolution Spatial Audio.',
+          'Guitar virtuoso Steve Vai continues to share masterclasses focused on expressive vibrato and melody.',
+          'Together, better streaming quality and masterful musicianship reward listeners who slow down for a full album.',
+          'It has never been easier to experience concert-hall emotion right from your favorite chair.'
+        ],
+        bn: [
+          'অ্যাপল মিউজিক ও স্পটিফাই—উভয়ই প্রকৃত শ্রোতাদের জন্য আরও পরিষ্কার লসলেস অডিও ও শান্ত অ্যালবাম ভিউ দিচ্ছে।',
+          'হাই-রেজ স্পেশাল অডিওতে হ্যান্স জিমারের নতুন লাইভ অর্কেস্ট্রা রেকর্ডিংগুলো অবিশ্বাস্য শোনাচ্ছে।',
+          'গিটারিস্ট স্টিভ ভাই আবেগময় ভাইব্র্যাটো ও সুরের সূক্ষ্মতা নিয়ে নতুন মাস্টারক্লাস শেয়ার করছেন।',
+          'উন্নত স্ট্রিমিং মান ও দক্ষ শিল্পীদের কাজ পুরো অ্যালবাম মন দিয়ে শোনার আনন্দ অনেক বাড়িয়ে দিয়েছে।',
+          'নিজের প্রিয় চেয়ারে বসেই কনসার্ট হলের গভীর আবেগ অনুভব করা এখন আগের চেয়ে অনেক সহজ।'
+        ]
+      },
+
+      // ==================== CINEMA & GAMING (6) ====================
+      {
+        id: 'cg-netflix',
+        category: 'Cinema & Gaming',
+        fallbackKind: 'cinema',
+        title_en: 'Netflix’s Winter Movie Slate Spotlights Quiet Thrillers and Auteur Dramas',
+        title_bn: 'শীতকালীন তালিকায় শান্ত থ্রিলার ও গুণী নির্মাতাদের ড্রামা নিয়ে আসছে নেটফ্লিক্স',
+        source: 'IndieWire',
+        date: 'Dec 5, 2026',
+        time: '8:55 AM',
+        url: 'https://www.indiewire.com/t/netflix/',
+        image: 'https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Netflix is closing out 2026 with a strong winter lineup of prestige dramas, mystery thrillers, and international gems.',
+          'Viewers are praising tighter two-hour runtimes and sharper Dolby Vision 4K cinematography on home TVs.',
+          'Several acclaimed festival winners are debuting straight on the platform alongside limited theatrical runs.',
+          'A cleaner home-row layout also makes it easier to find calm evening films without endless scrolling.',
+          'December’s slate gives movie lovers plenty of thoughtful stories to enjoy over a cozy weekend.'
+        ],
+        bn: [
+          '২০২৬ সালের শেষে নেটফ্লিক্স চমৎকার সব ড্রামা, রহস্য থ্রিলার ও আন্তর্জাতিক সিনেমা নিয়ে আসছে।',
+          'দর্শকরা আঁটসাঁট দুই ঘণ্টার দৈর্ঘ্য ও ঘরের টিভিতে স্পষ্ট ডলবি ভিশন ৪কে চিত্রগ্রহণের প্রশংসা করছেন।',
+          'চলচ্চিত্র উৎসবে প্রশংসিত বেশ কয়েকটি ছবি সীমিত হল মুক্তির পাশাপাশি সরাসরি নেটফ্লিক্সে আসছে।',
+          'পরিচ্ছন্ন হোম স্ক্রিনের কারণে দীর্ঘ সময় স্ক্রল না করেই সন্ধ্যার জন্য ভালো সিনেমা খুঁজে পাওয়া যাচ্ছে।',
+          'ডিসেম্বরের এই তালিকা আরামদায়ক সাপ্তাহিক ছুটিতে দেখার মতো অনেক সুচিন্তিত গল্প উপহার দিচ্ছে।'
+        ]
+      },
+      {
+        id: 'cg-gta6',
+        category: 'Cinema & Gaming',
+        fallbackKind: 'gaming',
+        title_en: 'GTA 6 Captivates Players With Living Vice City Streets and Classic Radio',
+        title_bn: 'জীবন্ত ভাইস সিটি ও ক্লাসিক রেডিও স্টেশনে গেমারদের মুগ্ধ করছে জিটিএ ৬',
+        source: 'IGN',
+        date: 'Dec 5, 2026',
+        time: '8:15 AM',
+        url: 'https://www.ign.com/',
+        image: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Grand Theft Auto VI continues to dominate gaming talk with its sun-drenched, bustling recreation of Vice City.',
+          'Dynamic coastal storms, lively beaches, and natural crowd behavior make every drive feel genuinely alive.',
+          'Rockstar’s upgraded engine delivers rich neon reflections while keeping frame rates steady on current consoles.',
+          'Curated in-car radio stations spanning 70s rock, 80s synth, and modern tracks elevate the road-trip mood.',
+          'GTA 6 is firmly cementing its place as the defining open-world release of the decade.'
+        ],
+        bn: [
+          'রৌদ্রোজ্জ্বল ও প্রাণবন্ত ভাইস সিটির নিখুঁত নির্মাণে গেমিং দুনিয়ার শীর্ষ আলোচনায় রয়েছে জিটিএ ৬।',
+          'পরিবর্তনশীল উপকূলীয় আবহাওয়া, ব্যস্ত সৈকত ও মানুষের স্বাভাবিক আচরণ প্রতিটি ড্রাইভকে জীবন্ত করে তোলে।',
+          'রকস্টারের উন্নত ইঞ্জিন চমৎকার নিয়ন আলোর প্রতিফলনের সঙ্গে কনসোলে স্থির ফ্রেম রেট নিশ্চিত করছে।',
+          'গাড়ির রেডিওতে ৭০-এর দশকের রক, ৮০-এর সিন্থ ও আধুনিক গানের সংগ্রহ গেমের আবহকে দারুণ জমিয়ে তুলেছে।',
+          'জিটিএ ৬ এই দশকের সবচেয়ে বড় ওপেন-ওয়ার্ল্ড গেম হিসেবে নিজের অবস্থান পাকা করে নিয়েছে।'
+        ]
+      },
+      {
+        id: 'cg-ps5',
+        category: 'Cinema & Gaming',
+        fallbackKind: 'gaming',
+        title_en: 'PS5 and PS5 Pro Shine With Silky 4K Ray-Tracing and Instant Loading',
+        title_bn: 'মসৃণ ৪কে রে-ট্রেসিং ও দ্রুত লোডিংয়ে উজ্জ্বল পিএস৫ ও পিএস৫ প্রো',
+        source: 'Eurogamer',
+        date: 'Dec 4, 2026',
+        time: '8:00 PM',
+        url: 'https://www.eurogamer.net/',
+        image: 'https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Sony’s PS5 and PS5 Pro are wrapping up the year with stunning visual patches across flagship story exclusives.',
+          'Smart upscaling lets big cinematic adventures hold smooth 60fps alongside crisp ray-traced lighting.',
+          'DualSense haptic feedback adds subtle tactile magic, from soft rainfall to gravel underfoot.',
+          'Near-instant SSD loading makes it easy to enjoy a quick twenty-minute session after work.',
+          'Modern living-room console gaming has rarely felt this polished and inviting.'
+        ],
+        bn: [
+          'সনির পিএস৫ ও পিএস৫ প্রো বছর শেষে বড় স্টোরি এক্সক্লুসিভ গেমগুলোতে দুর্দান্ত ভিজ্যুয়াল আপডেট দিচ্ছে।',
+          'স্মার্ট আপস্কেলিংয়ের ফলে বড় অ্যাডভেঞ্চার গেমগুলো ৪কে রে-ট্রেসিংসহ ৬০ এফপিএসে মসৃণ চলছে।',
+          'ডুয়ালসেন্স হ্যাপটিক ফিডব্যাক হালকা বৃষ্টি থেকে পাথুরে পথের অনুভূতি সরাসরি হাতে পৌঁছে দিচ্ছে।',
+          'অত্যন্ত দ্রুত এসএসডি লোডিংয়ের কারণে কাজের পর বিশ মিনিটের জন্য সহজেই গেম খেলা যাচ্ছে।',
+          'ঘরের টিভিতে কনসোল গেমিং এর আগে কখনো এতটা পরিশীলিত ও আরামদায়ক ছিল না।'
+        ]
+      },
+      {
+        id: 'cg-nolan',
+        category: 'Cinema & Gaming',
+        fallbackKind: 'cinema',
+        title_en: 'Christopher Nolan’s 70mm IMAX Epic Returns for Holiday Screenings',
+        title_bn: 'ছুটির মৌসুমে আবারও ৭০ মিমি আইম্যাক্স পর্দায় ফিরছে ক্রিস্টোফার নোলানের ছবি',
+        source: 'Variety',
+        date: 'Dec 4, 2026',
+        time: '6:15 PM',
+        url: 'https://variety.com/v/film/',
+        image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Christopher Nolan’s grand large-format epic The Odyssey is returning to 70mm IMAX theaters this December.',
+          'Filmed on custom analog cameras, it blends sweeping practical ocean sets with intimate human stakes.',
+          'Weekend shows are selling out fast, proving audiences still treasure true big-screen craftsmanship.',
+          'Natural lighting and a thunderous orchestral score give every scene timeless theatrical weight.',
+          'Nolan remains modern cinema’s most passionate champion of the shared theater experience.'
+        ],
+        bn: [
+          'ক্রিস্টোফার নোলানের মহাকাব্যিক ছবি দ্য ওডিসি এই ডিসেম্বরে আবারও ৭০ মিমি আইম্যাক্স হলে ফিরছে।',
+          'কাস্টম অ্যানালগ ক্যামেরায় ধারণ করা ছবিটি বিশাল বাস্তব সেট ও মানবিক আবেগের চমৎকার মেলবন্ধন।',
+          'সাপ্তাহিক ছুটির শো দ্রুত হাউসফুল হওয়া প্রমাণ করে দর্শকরা এখনো বড় পর্দার খাঁটি সিনেমা ভালোবাসেন।',
+          'বাস্তব আলো ও গম্ভীর অর্কেস্ট্রা আবহসংগীত প্রতিটি দৃশ্যে কালজয়ী নাটকীয়তা যোগ করেছে।',
+          'প্রেক্ষাগৃহে বসে সিনেমা দেখার অভিজ্ঞতাকে বাঁচিয়ে রাখতে নোলান এখনো সবচেয়ে বড় অনুপ্রেরণা।'
+        ]
+      },
+      {
+        id: 'cg-pattinson',
+        category: 'Cinema & Gaming',
+        fallbackKind: 'desert',
+        title_en: 'Robert Pattinson Balances Daring Indie Films With Major Sci-Fi Roles',
+        title_bn: 'সাহসী ইনডি ছবি ও বড় সায়েন্স ফিকশন চরিত্রে উজ্জ্বল রবার্ট প্যাটিনসন',
+        source: 'The Hollywood Reporter',
+        date: 'Dec 4, 2026',
+        time: '4:50 PM',
+        url: 'https://www.hollywoodreporter.com/c/movies/',
+        image: 'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Robert Pattinson is finishing an acclaimed year spanning visionary sci-fi spectacles and sharp indie dramas.',
+          'Critics admire how fearlessly he disappears into eccentric, unpredictable characters.',
+          'Fans are also eagerly awaiting his return as Bruce Wayne in Matt Reeves’s next Batman chapter.',
+          'Between major studio projects, he keeps championing original scripts from bold auteur directors.',
+          'Few actors move between art-house cinema and global blockbusters with Pattinson’s ease.'
+        ],
+        bn: [
+          'বড় সায়েন্স ফিকশন ও ধারালো ইনডি ড্রামা মিলিয়ে দারুণ প্রশংসিত একটি বছর শেষ করছেন রবার্ট প্যাটিনসন।',
+          'বৈচিত্র্যময় ও অপ্রত্যাশিত চরিত্রে নিজেকে পুরোপুরি মিশিয়ে দেওয়ার জন্য সমালোচকরা তাঁর প্রশংসা করছেন।',
+          'ম্যাট রিভসের পরবর্তী ব্যাটম্যান ছবিতে ব্রুস ওয়েইন হিসেবে তাঁর ফেরা নিয়ে ভক্তদের আগ্রহ তুঙ্গে।',
+          'বড় স্টুডিওর ছবির ফাঁকে তিনি নিয়মিতই সাহসী নির্মাতাদের মৌলিক গল্পে অভিনয় করে যাচ্ছেন।',
+          'আর্ট-হাউস ও মূলধারার বড় সিনেমার মাঝে এমন স্বচ্ছন্দ বিচরণ খুব কম অভিনেতারই দেখা যায়।'
+        ]
+      },
+      {
+        id: 'cg-masterpieces',
+        category: 'Cinema & Gaming',
+        fallbackKind: 'projector',
+        title_en: '4K Restorations Bring Classic World Cinema Masterpieces Back to Life',
+        title_bn: '৪কে রিস্টোরেশনে আবারও জীবন্ত হয়ে উঠছে বিশ্ব সিনেমার কালজয়ী মাস্টারপিসগুলো',
+        source: 'Empire',
+        date: 'Dec 4, 2026',
+        time: '2:45 PM',
+        url: 'https://www.empireonline.com/movies/',
+        image: 'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Film archives are releasing lovingly restored 4K editions of timeless Hollywood and international masterpieces.',
+          'Frame-by-frame negative scans preserve natural film grain and rich vintage color palettes.',
+          'Uncompressed soundtracks let audiences hear classic scores with concert-like clarity.',
+          'Younger cinephiles are packing weekend screenings of works by Kurosawa, Kubrick, and Satyajit Ray.',
+          'Thoughtful restoration keeps the greatest stories in cinema vibrant for every new generation.'
+        ],
+        bn: [
+          'ফিল্ম আর্কাইভগুলো হলিউড ও বিশ্ব সিনেমার কালজয়ী মাস্টারপিসগুলোর নতুন ৪কে সংস্করণ প্রকাশ করছে।',
+          'মূল নেগেটিভ ফ্রেম ধরে স্ক্যান করায় স্বাভাবিক ফিল্ম-গ্রেইন ও ভিনটেজ রঙ অক্ষুণ্ণ থাকছে।',
+          'আনকম্প্রেসড সাউন্ডট্র্যাকে দর্শকরা ক্লাসিক আবহসংগীতগুলো কনসার্টের মতো স্পষ্ট শুনতে পাচ্ছেন।',
+          'কুরোসাওয়া, কুব্রিক ও সত্যজিৎ রায়ের ছবি দেখতে তরুণ সিনেমাপ্রেমীরা হল ভরিয়ে তুলছেন।',
+          'যত্নশীল রিস্টোরেশন প্রতিটি নতুন প্রজন্মের কাছে সেরা সিনেমাগুলোকে জীবন্ত করে রাখছে।'
+        ]
+      },
+
+      // ==================== SPACE & TRAVEL (6) ====================
+      {
+        id: 'st-space',
+        category: 'Space & Travel',
+        fallbackKind: 'space',
+        title_en: 'Artemis Lunar Tests and Direct-to-Phone Satellites Mark a Big Month in Space',
+        title_bn: 'আর্টেমিস চন্দ্র পরীক্ষা ও ডাইরেক্ট-টু-ফোন স্যাটেলাইটে মহাকাশ বিজ্ঞানে বড় অগ্রগতি',
+        source: 'Space.com',
+        date: 'Dec 5, 2026',
+        time: '8:40 AM',
+        url: 'https://www.space.com/',
+        image: 'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'NASA and international partners are wrapping up key habitat and rover tests for upcoming Artemis Moon missions.',
+          'Meanwhile, SpaceX’s reusable Starship flights are paving the way for lower-cost deep-space science.',
+          'Closer to Earth, low-orbit satellite networks now beam emergency texts directly to everyday smartphones.',
+          'Mountain trekkers, sailors, and rural travelers can stay connected even far beyond cellular towers.',
+          'Space technology is simultaneously reaching for the Moon and quietly improving safety back home.'
+        ],
+        bn: [
+          'আসন্ন আর্টেমিস চন্দ্র অভিযানের জন্য নাসা ও অংশীদাররা আবাসস্থল ও রোভারের গুরুত্বপূর্ণ পরীক্ষা শেষ করছে।',
+          'অন্যদিকে স্পেসএক্সের পুনর্ব্যবহারযোগ্য স্টারশিপ কম খরচে গভীর মহাকাশ গবেষণার পথ খুলে দিচ্ছে।',
+          'পৃথিবীর কাছাকাছি লো-অরবিট স্যাটেলাইটগুলো এখন সরাসরি সাধারণ স্মার্টফোনে জরুরি মেসেজ পাঠাচ্ছে।',
+          'মোবাইল টাওয়ার না থাকলেও পাহাড়ি ট্রেকার, নাবিক ও গ্রামীণ ভ্রমণকারীরা সহজেই যুক্ত থাকতে পারছেন।',
+          'মহাকাশ প্রযুক্তি একই সঙ্গে চাঁদে পৌঁছানো এবং পৃথিবীতে মানুষের নিরাপত্তা বাড়ানোয় কাজ করছে।'
+        ]
+      },
+      {
+        id: 'st-bangladesh',
+        category: 'Space & Travel',
+        fallbackKind: 'bangladesh',
+        title_en: 'Sylhet Tea Gardens, Sundarbans Cruises, and Cox’s Bazar Trains Shine This Winter',
+        title_bn: 'শীতের ভ্রমণে জমে উঠেছে সিলেটের চা-বাগান, সুন্দরবন ক্রুজ ও কক্সবাজারের ট্রেন যাত্রা',
+        source: 'The Daily Star',
+        date: 'Dec 5, 2026',
+        time: '8:05 AM',
+        url: 'https://www.thedailystar.net/life-living/travel',
+        image: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Cool December mornings have kicked off peak winter tourism across Bangladesh’s most scenic retreats.',
+          'Boutique eco-resorts in Srimangal and Sylhet are welcoming weekend travelers for misty tea-garden walks.',
+          'Calm winter tides make Sundarbans river cruises ideal for spotting migratory birds and spotted deer.',
+          'Meanwhile, direct Dhaka-to-Cox’s Bazar trains have made family beach trips far more relaxed.',
+          'From emerald hills to tranquil mangroves, winter shows Bangladesh’s natural beauty at its finest.'
+        ],
+        bn: [
+          'ডিসেম্বরের মিষ্টি শীতের সকালে বাংলাদেশের সুন্দর পর্যটন কেন্দ্রগুলোতে ভ্রমণের সেরা মৌসুম জমে উঠেছে।',
+          'শ্রীমঙ্গল ও সিলেটের ইকো-রিসোর্টগুলোতে কুয়াশাচ্ছন্ন চা-বাগানে ঘুরতে পর্যটকদের দারুণ সাড়া মিলছে।',
+          'শান্ত জোয়ার-ভাটায় সুন্দরবনের নদীপথে ক্রুজ ও অতিথি পাখি দেখার জন্য এখনই সবচেয়ে উপযুক্ত সময়।',
+          'ঢাকা থেকে কক্সবাজারের সরাসরি ট্রেন যাত্রা পরিবারের সৈকত ভ্রমণকে অনেক বেশি আরামদায়ক করেছে।',
+          'সবুজ পাহাড় থেকে শান্ত ম্যানগ্রোভ—শীতকালে বাংলাদেশের প্রাকৃতিক সৌন্দর্য সবচেয়ে সুন্দর রূপে ধরা দেয়।'
+        ]
+      },
+      {
+        id: 'st-sikkim',
+        category: 'Space & Travel',
+        fallbackKind: 'sikkim',
+        title_en: 'Sikkim Welcomes Fresh December Snow Across Lachung and Tsomgo Lake',
+        title_bn: 'ডিসেম্বরের তাজা তুষারপাতে সেজে উঠেছে সিকিমের লাচুং ও ছাঙ্গু লেক অঞ্চল',
+        source: 'Sikkim Express',
+        date: 'Dec 5, 2026',
+        time: '7:20 AM',
+        url: 'https://www.sikkimexpress.com/',
+        image: 'https://images.unsplash.com/photo-1585409677983-0f6c41ca9c3b?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Early December snowfall has blanketed Lachung, Yumthang Valley, and Tsomgo Lake in crisp winter white.',
+          'Registered travel operators now process digital Protected Area Permits a day early for smooth mountain drives.',
+          'In Gangtok, the glass-cabin ropeway offers clear morning panoramas of Kanchenjunga.',
+          'Peaceful homestays in Pelling and Ravangla are serving warm local meals beneath starry skies.',
+          'Packing original photo IDs and warm layers makes a winter Sikkim journey effortless.'
+        ],
+        bn: [
+          'ডিসেম্বরের শুরুতেই তাজা তুষারে ঢেকে গেছে সিকিমের লাচুং, ইয়ুমথাং ভ্যালি ও ছাঙ্গু লেক।',
+          'পাহাড়ি পথে অপেক্ষা কমাতে অনুমোদিত অপারেটররা এখন একদিন আগেই ডিজিটাল পারমিট করে দিচ্ছেন।',
+          'গ্যাংটকের গ্লাস-কেবিন রোপওয়ে থেকে শীতের পরিষ্কার সকালে কাঞ্চনজঙ্ঘার চমৎকার দৃশ্য দেখা যাচ্ছে।',
+          'পেলিং ও রাভাংলার শান্ত হোমস্টেগুলোতে তারাভরা আকাশের নিচে উষ্ণ স্থানীয় খাবারের আনন্দ মিলছে।',
+          'মূল ফটো আইডি ও পর্যাপ্ত গরম কাপড় সঙ্গে রাখলে সিকিমের শীতকালীন ভ্রমণ হবে একদম স্বচ্ছন্দ।'
+        ]
+      },
+      {
+        id: 'st-darjeeling',
+        category: 'Space & Travel',
+        fallbackKind: 'darjeeling',
+        title_en: 'Darjeeling Heritage Toy Train and Tea Bungalows Glow in Winter Sun',
+        title_bn: 'শীতের মিষ্টি রোদে জমে উঠেছে দার্জিলিংয়ের টয় ট্রেন ও চা-বাগান বাংলো',
+        source: 'The Telegraph India',
+        date: 'Dec 4, 2026',
+        time: '7:40 PM',
+        url: 'https://www.telegraphindia.com/',
+        image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'The UNESCO-listed Darjeeling Himalayan Railway has added extra steam joyrides for the December holiday crowd.',
+          'Clear winter mornings reward Tiger Hill visitors with glowing golden sunrises over Kanchenjunga.',
+          'Quiet heritage tea estates around Kurseong and Makaibari are welcoming travelers seeking slow rest.',
+          'Sunny afternoons along Mall Road are perfect for independent bookshops and fresh first-flush tea.',
+          'Reserving morning toy-train seats a week ahead helps guarantee the best mountain window views.'
+        ],
+        bn: [
+          'ডিসেম্বরের ছুটির ভিড় সামলাতে দার্জিলিং হিমালয়ান রেলওয়ে বাড়তি স্টিম জয়রাইড চালু করেছে।',
+          'শীতের নির্মল ভোরে টাইগার হিল থেকে কাঞ্চনজঙ্ঘার ওপর সোনালি সূর্যোদয় দর্শনার্থীদের মুগ্ধ করছে।',
+          'কার্শিয়াং ও মাকাইবাড়ির ঐতিহ্যবাহী চা-বাগানগুলোতে নিরিবিলি বিশ্রামের জন্য পর্যটকদের ভিড় বাড়ছে।',
+          'মিষ্টি রোদের দুপুরে ম্যাল রোডের বইয়ের দোকান ঘুরে তাজা দার্জিলিং চা পানের আনন্দ অনন্য।',
+          'পাহাড়ের সেরা দৃশ্য উপভোগ করতে এক সপ্তাহ আগেই সকালের টয় ট্রেনের টিকিট বুক করা ভালো।'
+        ]
+      },
+      {
+        id: 'st-nepal',
+        category: 'Space & Travel',
+        fallbackKind: 'nepal',
+        title_en: 'Nepal Himalaya Trails and Pokhara Lakeside Enjoy Crystal-Clear Skies',
+        title_bn: 'স্বচ্ছ শীতের আকাশে নেপাল হিমালয়ের ট্রেইল ও পোখারা লেকসাইডে ভ্রমণের দারুণ সময়',
+        source: 'The Himalayan Times',
+        date: 'Dec 4, 2026',
+        time: '5:45 PM',
+        url: 'https://thehimalayantimes.com/',
+        image: 'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'December brings crisp blue skies and peaceful trails across Nepal’s Pokhara and Annapurna foothills.',
+          'Short scenic routes like Poon Hill and Nagarkot offer sweeping Himalayan views without extreme cold.',
+          'Ninety-minute flights from Dhaka and simple visa-on-arrival keep Nepal a favorite winter getaway.',
+          'Calm morning boat rides on Phewa Lake mirror the snow-capped Machhapuchhre peak beautifully.',
+          'Warm teahouse hospitality makes a winter week in Nepal deeply restorative.'
+        ],
+        bn: [
+          'ডিসেম্বরে নেপালের পোখারা ও অন্নপূর্ণা অঞ্চলে স্বচ্ছ নীল আকাশ ও শান্ত ভ্রমণ পরিবেশ বিরাজ করছে।',
+          'পুন হিল ও নাগরকোটের মতো সংক্ষিপ্ত পথে তীব্র ঠান্ডা ছাড়াই হিমালয়ের বিশাল দৃশ্য দেখা যাচ্ছে।',
+          'ঢাকা থেকে দেড় ঘণ্টার ফ্লাইট ও সহজ অন-অ্যারাইভাল ভিসা নেপালকে সবার প্রিয় গন্তব্য করে রেখেছে।',
+          'পোখারার শান্ত ফেওয়া লেকে সকালের নৌকা ভ্রমণে বরফঢাকা মাচ্ছাপুচ্ছ্রে শৃঙ্গের প্রতিচ্ছবি দেখা যায়।',
+          'আন্তরিক আতিথেয়তা ও নির্মল পাহাড়ি বাতাস নেপালের শীতকালীন ভ্রমণকে দারুণ সতেজ করে তোলে।'
+        ]
+      },
+      {
+        id: 'st-visa',
+        category: 'Space & Travel',
+        fallbackKind: 'visa',
+        title_en: 'Indian Visa Updates and Smooth Appointment Tips for Bangladeshi Travelers',
+        title_bn: 'বাংলাদেশি ভ্রমণকারীদের জন্য ভারতীয় ভিসা ও অ্যাপয়েন্টমেন্টের নতুন নির্দেশনা',
+        source: 'Prothom Alo English',
+        date: 'Dec 5, 2026',
+        time: '7:50 AM',
+        url: 'https://en.prothomalo.com/',
+        image: 'https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Indian Visa Application Centres in Bangladesh have released updated December slot guidance for travelers.',
+          'Medical, student, and urgent business visas remain prioritized while tourist slots open in scheduled batches.',
+          'Officials advise applicants to use only the official IVAC website and avoid unofficial middlemen.',
+          'Six months of passport validity, clear bank statements, and matching utility bills prevent processing delays.',
+          'Checking your approved air or land entry port early keeps cross-border winter plans stress-free.'
+        ],
+        bn: [
+          'বাংলাদেশের ভারতীয় ভিসা আবেদন কেন্দ্রগুলো (আইভ্যাক) ভ্রমণকারীদের জন্য ডিসেম্বরের নতুন স্লট নির্দেশনা দিয়েছে।',
+          'মেডিকেল, শিক্ষার্থী ও জরুরি ব্যবসায়িক ভিসায় অগ্রাধিকার রয়েছে এবং ধাপে ধাপে ট্যুরিস্ট স্লট ছাড়া হচ্ছে।',
+          'দালাল এড়িয়ে সরাসরি অফিশিয়াল আইভ্যাক পোর্টালে আবেদন করার পরামর্শ দিয়েছেন কর্মকর্তারা।',
+          'পাসপোর্টের ছয় মাসের মেয়াদ, স্পষ্ট ব্যাংক স্টেটমেন্ট ও সঠিক ইউটিলিটি বিল থাকলে বিলম্ব এড়ানো যায়।',
+          'আগেভাগে অনুমোদিত স্থল বা বিমানবন্দর যাচাই করে নিলে শীতের সীমান্ত ভ্রমণ সহজ হয়।'
+        ]
+      }
+    ];
+
+    /* ============================================================
+       RESERVE CURATED BILINGUAL STORIES (OFFLINE REFRESH FALLBACK)
+       ============================================================ */
+    const RESERVE_STORIES = [
+      {
+        id: 'res-tone-amp',
+        category: 'Music & Guitars',
+        fallbackKind: 'guitar',
+        title_en: 'Boutique Guitar Pedals Embrace Stereo Reverb and Simple Three-Knob Design',
+        title_bn: 'স্টেরিও রিভার্ব ও সহজ তিন-নব ডিজাইনে ঝুঁকছে বুটিক গিটার পেডাল নির্মাতারা',
+        source: 'Premier Guitar',
+        date: 'Dec 5, 2026',
+        time: '9:25 AM',
+        url: 'https://www.premierguitar.com/',
+        image: 'https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Boutique pedal makers are returning to simple three-knob layouts that let guitarists dial in great tone fast.',
+          'Warm spring and plate stereo reverbs add spacious depth without burying your guitar’s natural character.',
+          'Quiet analog dry-through circuits keep your core Fender or Gibson signal pure and responsive.',
+          'Players say spending less time scrolling tiny pedal menus leaves more joy for actual songwriting.',
+          'Simplicity and musical warmth are winning back pedalboards everywhere.'
+        ],
+        bn: [
+          'দ্রুত ভালো টোন সেট করার জন্য বুটিক পেডাল নির্মাতারা আবারও সহজ তিন-নব ডিজাইনে ফিরছেন।',
+          'উষ্ণ স্প্রিং ও প্লেট স্টেরিও রিভার্ব গিটারের স্বাভাবিক সুর নষ্ট না করেই চমৎকার গভীরতা যোগ করছে।',
+          'অ্যানালগ ড্রাই-থ্রু সার্কিট আপনার ফেন্ডার বা গিবসন গিটারের মূল টোনকে খাঁটি ও প্রাণবন্ত রাখছে।',
+          'বাদকরা বলছেন, ছোট মেনুতে সময় নষ্ট না করে সরাসরি গান লেখায় মন দেওয়া এখন অনেক সহজ।',
+          'সহজ ব্যবহার ও উষ্ণ সুরই এখন বিশ্বজুড়ে গিটারিস্টদের পেডালবোর্ড জয় করছে।'
+        ]
+      },
+      {
+        id: 'res-sony-lens',
+        category: 'Cameras & Gear',
+        fallbackKind: 'camera',
+        title_en: 'Compact 40mm Travel Lenses Become the Favorite Everyday Companion',
+        title_bn: 'ভ্রমণ ফটোগ্রাফারদের প্রতিদিনের প্রিয় সঙ্গী হয়ে উঠেছে কমপ্যাক্ট ৪০ মিমি লেন্স',
+        source: 'PetaPixel',
+        date: 'Dec 5, 2026',
+        time: '9:20 AM',
+        url: 'https://petapixel.com/',
+        image: 'https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Lightweight 40mm prime lenses for Sony and Fujifilm bodies are surging in popularity among everyday photographers.',
+          'Sitting neatly between 35mm and 50mm, the focal length frames street scenes and portraits naturally.',
+          'Because the lens weighs barely two hundred grams, people actually carry their real camera every day.',
+          'Fast f/2 apertures create soft background blur while staying sharp right into the corners.',
+          'Sometimes the best camera upgrade is simply a smaller lens that never stays home.'
+        ],
+        bn: [
+          'সনি ও ফুজিফিল্ম ক্যামেরার জন্য হালকা ৪০ মিমি প্রাইম লেন্স প্রতিদিনের ফটোগ্রাফারদের মাঝে তুমুল জনপ্রিয়।',
+          '৩৫ মিমি ও ৫০ মিমির মাঝামাঝি এই লেন্স স্ট্রিট ফটোগ্রাফি ও পোর্ট্রেট—দুটিই স্বাভাবিক ফ্রেমে ধরে।',
+          'মাত্র দুইশো গ্রামের কাছাকাছি ওজন হওয়ায় মানুষ এখন প্রতিদিনই আসল ক্যামেরা সঙ্গে নিয়ে বেরোচ্ছেন।',
+          'দ্রুত এফ/২ অ্যাপারচার ছবির তীক্ষ্ণতা বজায় রেখেই সুন্দর নরম ব্যাকগ্রাউন্ড ব্লার তৈরি করে।',
+          'কখনো কখনো ক্যামেরার সেরা আপগ্রেড হলো ছোট একটি লেন্স যা সবসময় সঙ্গে রাখা যায়।'
+        ]
+      },
+      {
+        id: 'res-ai-mac',
+        category: 'AI & Tech',
+        fallbackKind: 'laptop',
+        title_en: 'Local AI Assistants on MacBooks Keep Private Notes Off the Cloud',
+        title_bn: 'ম্যাকবুকের লোকাল এআই সহকারী ব্যক্তিগত নোট রাখছে ক্লাউডের বাইরে নিরাপদ',
+        source: '9to5Mac',
+        date: 'Dec 5, 2026',
+        time: '9:18 AM',
+        url: 'https://9to5mac.com/',
+        image: 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'More MacBook and Windows laptop owners are running lightweight local AI models right on their own machines.',
+          'Unified memory lets compact models summarize PDFs, translate Bangla, and draft emails completely offline.',
+          'Because nothing leaves the laptop, personal journals and financial files stay strictly private.',
+          'Responses appear almost instantly with zero monthly subscription fees or internet delays.',
+          'Private on-device AI is quickly becoming a favorite everyday tool for calm digital work.'
+        ],
+        bn: [
+          'অনেক ম্যাকবুক ও উইন্ডোজ ল্যাপটপ ব্যবহারকারী এখন নিজেদের ডিভাইসেই হালকা লোকাল এআই চালাচ্ছেন।',
+          'ইউনিফায়েড মেমোরির সাহায্যে অফলাইনেই পিডিএফ সারাংশ, বাংলা অনুবাদ ও ইমেইল খসড়া করা যাচ্ছে।',
+          'কোনো তথ্য ল্যাপটপের বাইরে না যাওয়ায় ব্যক্তিগত ডায়েরি ও আর্থিক নথি পুরোপুরি নিরাপদ থাকছে।',
+          'মাসিক সাবস্ক্রিপশন ফি বা ইন্টারনেটের অপেক্ষা ছাড়াই প্রায় তাৎক্ষণিক উত্তর পাওয়া যাচ্ছে।',
+          'ব্যক্তিগত অন-ডিভাইস এআই দ্রুতই শান্ত ও নিরাপদ ডিজিটাল কাজের প্রিয় মাধ্যম হয়ে উঠছে।'
+        ]
+      },
+      {
+        id: 'res-netflix-sci',
+        category: 'Cinema & Gaming',
+        fallbackKind: 'cinema',
+        title_en: 'Character-Driven Sci-Fi Films Lead Streaming Watchlists This December',
+        title_bn: 'ডিসেম্বরে স্ট্রিমিং ওয়াচলিস্টের শীর্ষে রয়েছে চরিত্রনির্ভর সায়েন্স ফিকশন সিনেমা',
+        source: 'Variety',
+        date: 'Dec 5, 2026',
+        time: '9:15 AM',
+        url: 'https://variety.com/v/film/',
+        image: 'https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Thoughtful, quiet sci-fi movies are topping winter streaming charts on Netflix and boutique platforms.',
+          'Audiences are gravitating toward stories about memory, space travel, and human connection over loud explosions.',
+          'Lush atmospheric scores and clean wide-screen visuals make them a treat on modern OLED TVs.',
+          'Viewers appreciate self-contained films that tell a complete emotional story in one sitting.',
+          'Smart, intimate science fiction is enjoying a true golden moment on home screens.'
+        ],
+        bn: [
+          'নেটফ্লিক্স ও অন্যান্য প্ল্যাটফর্মে এই শীতে সুচিন্তিত ও শান্ত সায়েন্স ফিকশন সিনেমাগুলো শীর্ষে রয়েছে।',
+          'বড় বিস্ফোরণের চেয়ে স্মৃতি, মহাকাশ যাত্রা ও মানবিক সম্পর্কের গল্প দর্শকদের বেশি টানছে।',
+          'মধুর আবহসংগীত ও স্পষ্ট ওয়াইড-স্ক্রিন দৃশ্য আধুনিক ওলেড টিভিতে দেখার অভিজ্ঞতা দারুণ করে তুলেছে।',
+          'এক বসায় সম্পূর্ণ ও আবেগঘন গল্প বলা স্বয়ংসম্পূর্ণ সিনেমাগুলো দর্শকরা বেশি পছন্দ করছেন।',
+          'বুদ্ধিদীপ্ত ও মানবিক সায়েন্স ফিকশন এখন ঘরের পর্দায় দারুণ এক সোনালি সময় পার করছে।'
+        ]
+      },
+      {
+        id: 'res-jwst-sky',
+        category: 'Space & Travel',
+        fallbackKind: 'space',
+        title_en: 'James Webb Telescope Captures Glowing Star Nursery in Stunning Detail',
+        title_bn: 'নতুন নক্ষত্র তৈরির অপূর্ব দৃশ্য নিখুঁতভাবে ধারণ করল জেমস ওয়েব টেলিস্কোপ',
+        source: 'NASA',
+        date: 'Dec 5, 2026',
+        time: '9:12 AM',
+        url: 'https://science.nasa.gov/mission/webb/',
+        image: 'https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'NASA has shared a breathtaking new James Webb Space Telescope image of a distant star-forming nebula.',
+          'Infrared instruments peered straight through thick cosmic dust to reveal newborn suns lighting up gas clouds.',
+          'Astronomers are using the data to trace how rocky planets like Earth begin to form.',
+          'The calm, luminous colors of the image have quickly become a favorite wallpaper for space fans.',
+          'Every new Webb release reminds us how vast and full of wonder the night sky truly is.'
+        ],
+        bn: [
+          'নাসা জেমস ওয়েব স্পেস টেলিস্কোপে তোলা দূরের একটি নক্ষত্র তৈরির নীহারিকার অপূর্ব ছবি প্রকাশ করেছে।',
+          'ইনফ্রারেড যন্ত্র ঘন মহাজাগতিক ধূলিকণা ভেদ করে নতুন জন্ম নেওয়া নক্ষত্রগুলোর আলো স্পষ্টভাবে ধরেছে।',
+          'পৃথিবীর মতো পাথুরে গ্রহ কীভাবে তৈরি হয়, তা বুঝতে বিজ্ঞানীরা এই তথ্য বিশ্লেষণ করছেন।',
+          'ছবিটির শান্ত ও উজ্জ্বল রঙ দ্রুতই মহাকাশপ্রেমীদের প্রিয় ওয়ালপেপারে পরিণত হয়েছে।',
+          'জেমস ওয়েবের প্রতিটি নতুন ছবি মনে করিয়ে দেয় রাতের আকাশ কতটা বিশাল ও বিস্ময়কর।'
+        ]
+      },
+      {
+        id: 'res-sajek',
+        category: 'Space & Travel',
+        fallbackKind: 'bangladesh',
+        title_en: 'Sajek Valley and Bandarban Cloud Mornings Draw Winter Road Trippers',
+        title_bn: 'মেঘের সকাল দেখতে শীতে সাজেক ভ্যালি ও বান্দরবানে বাড়ছে ভ্রমণকারীদের ভিড়',
+        source: 'Dhaka Tribune',
+        date: 'Dec 5, 2026',
+        time: '9:08 AM',
+        url: 'https://www.dhakatribune.com/',
+        image: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Crisp December mornings are filling Sajek Valley and Bandarban’s hilltops with floating white clouds.',
+          'Eco-cottages built from local bamboo offer quiet balconies for sipping hot tea at sunrise.',
+          'Travelers are choosing weekday trips to enjoy peaceful mountain roads and uncrowded viewpoints.',
+          'Local communities have introduced cleaner waste-management drives to keep the hills green.',
+          'Watching the clouds drift below your feet remains one of Bangladesh’s most magical winter moments.'
+        ],
+        bn: [
+          'ডিসেম্বরের নির্মল ভোরে সাজেক ভ্যালি ও বান্দরবানের পাহাড়চূড়া সাদা মেঘে ভরে উঠেছে।',
+          'স্থানীয় বাঁশে তৈরি ইকো-কটেজের নিরিবিলি বারান্দায় বসে সূর্যোদয়ের সময় গরম চা পানের আনন্দ অনন্য।',
+          'ভিড় এড়িয়ে শান্ত পাহাড়ি পথ উপভোগ করতে অনেকেই এখন সপ্তাহের কাজের দিনে ভ্রমণ বেছে নিচ্ছেন।',
+          'পাহাড়কে সবুজ ও পরিচ্ছন্ন রাখতে স্থানীয়রা নতুন বর্জ্য ব্যবস্থাপনা উদ্যোগ চালু করেছেন।',
+          'পায়ের নিচে মেঘের ভেসে যাওয়া দেখা এখনো বাংলাদেশের শীতের সবচেয়ে জাদুকরী অভিজ্ঞতা।'
+        ]
+      },
+      {
+        id: 'res-earbuds-anc',
+        category: 'Cameras & Gear',
+        fallbackKind: 'audio',
+        title_en: 'Open-Ear Clip Earbuds Offer Gentle Background Music While Staying Aware',
+        title_bn: 'চারপাশের শব্দ বুঝে শান্ত গান শোনার জন্য জনপ্রিয় হচ্ছে ওপেন-ইয়ার ক্লিপ ইয়ারবাডস',
+        source: 'What Hi-Fi?',
+        date: 'Dec 5, 2026',
+        time: '9:02 AM',
+        url: 'https://www.whathifi.com/',
+        image: 'https://images.unsplash.com/photo-1545127398-14699f92334b?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Open-ear clip-style earbuds have become a surprise hit for morning walks, cycling, and quiet office work.',
+          'Because nothing plugs into the ear canal, they feel weightless even after six hours of wear.',
+          'Directional sound drivers keep your podcasts and playlists clear while letting natural street sounds through.',
+          'Improved bass tuning gives acoustic tracks and spoken news a surprisingly full, warm presence.',
+          'For anyone who finds traditional in-ear tips tiring, open-ear designs are a refreshing alternative.'
+        ],
+        bn: [
+          'সকালের হাঁটা, সাইকেল চালানো ও অফিসের কাজের জন্য ওপেন-ইয়ার ক্লিপ ইয়ারবাডস দারুণ জনপ্রিয় হয়ে উঠেছে।',
+          'কানের ভেতরে চাপ না দেওয়ায় টানা ছয় ঘণ্টা পরে থাকলেও এগুলো প্রায় ওজনহীন অনুভূত হয়।',
+          'ডিরেকশনাল সাউন্ড ড্রাইভার চারপাশের স্বাভাবিক শব্দ শোনার পাশাপাশি পডকাস্ট ও গান স্পষ্ট রাখে।',
+          'উন্নত বেস টিউনিং অ্যাকুস্টিক গান ও খবরের অডিওতে চমৎকার উষ্ণতা যোগ করেছে।',
+          'যাঁদের সাধারণ ইন-ইয়ার টিপস পরতে ক্লান্ত লাগে, তাঁদের জন্য ওপেন-ইয়ার ডিজাইন দারুণ বিকল্প।'
+        ]
+      },
+      {
+        id: 'res-youtube-music',
+        category: 'AI & Tech',
+        fallbackKind: 'tv',
+        title_en: 'Smart TVs Adopt Calmer Ambient Home Screens With One-Tap Resume',
+        title_bn: 'এক ট্যাপে রিজিউম ও শান্ত হোম স্ক্রিন আনছে আধুনিক স্মার্ট টিভিগুলো',
+        source: 'The Verge',
+        date: 'Dec 5, 2026',
+        time: '8:58 AM',
+        url: 'https://www.theverge.com/',
+        image: 'https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=900&q=80',
+        en: [
+          'Google TV and Apple TV are rolling out quieter home screens that hide noisy auto-playing banners.',
+          'A single Continue Watching row brings YouTube TV, Netflix, and Apple TV+ together cleanly.',
+          'Voice search now understands natural requests like finding a calm ninety-minute documentary.',
+          'Night-mode audio boosts clear dialogue so you can watch late without turning the volume up.',
+          'Smart TVs are finally becoming as relaxed and uncluttered as modern mobile apps.'
+        ],
+        bn: [
+          'গুগল টিভি ও অ্যাপল টিভি বিরক্তিকর অটো-প্লে ব্যানার সরিয়ে আরও শান্ত হোম স্ক্রিন চালু করছে।',
+          'একটি কন্টিনিউ ওয়াচিং সারিতেই ইউটিউব টিভি, নেটফ্লিক্স ও অ্যাপল টিভি+ সুন্দরভাবে সাজানো থাকছে।',
+          'ভয়েস সার্চ এখন নব্বই মিনিটের শান্ত ডকুমেন্টারি খোঁজার মতো স্বাভাবিক অনুরোধ সহজেই বুঝতে পারছে।',
+          'নাইট-মোড অডিও সংলাপকে স্পষ্ট রাখে, ফলে রাতে কম ভলিউমেও আরামে সিনেমা দেখা যায়।',
+          'আধুনিক মোবাইল অ্যাপের মতো স্মার্ট টিভিগুলোও অবশেষে পরিচ্ছন্ন ও আরামদায়ক হয়ে উঠছে।'
+        ]
+      }
+    ];
+
+    /* ============================================================
+       CATEGORY-MATCHED STOCK PHOTOS FOR LIVE GEMINI STORIES
+       ============================================================ */
+    const CATEGORY_PHOTOS = {
+      'AI & Tech': [
+        'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80',
+        'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80',
+        'https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=900&q=80',
+        'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=80'
+      ],
+      'Cameras & Gear': [
+        'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80',
+        'https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=80',
+        'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80',
+        'https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=900&q=80'
+      ],
+      'Music & Guitars': [
+        'https://images.unsplash.com/photo-1550985616-10810253b84d?auto=format&fit=crop&w=900&q=80',
+        'https://images.unsplash.com/photo-1516924962500-2b4b3b99ea02?auto=format&fit=crop&w=900&q=80',
+        'https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=900&q=80',
+        'https://images.unsplash.com/photo-1603048588665-791ca8aea617?auto=format&fit=crop&w=900&q=80'
+      ],
+      'Cinema & Gaming': [
+        'https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=80',
+        'https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80',
+        'https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=900&q=80',
+        'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80'
+      ],
+      'Space & Travel': [
+        'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=900&q=80',
+        'https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80',
+        'https://images.unsplash.com/photo-1585409677983-0f6c41ca9c3b?auto=format&fit=crop&w=900&q=80',
+        'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80'
+      ]
+    };
+
+    const CATEGORY_FALLBACK_KIND = {
+      'AI & Tech': 'tech',
+      'Cameras & Gear': 'camera',
+      'Music & Guitars': 'guitar',
+      'Cinema & Gaming': 'cinema',
+      'Space & Travel': 'space'
+    };
+
+    /* ============================================================
+       SVG GRADIENT + MINIMALIST ICON FALLBACK (ZERO BROKEN IMAGES)
+       ============================================================ */
+    function buildFallbackSvg(kind) {
+      const palettes = {
+        tech: ['#0f172a', '#1d4ed8', '#38bdf8'],
+        laptop: ['#0f172a', '#334155', '#60a5fa'],
+        tv: ['#1e1b4b', '#4338ca', '#38bdf8'],
+        ai: ['#1e1b4b', '#6366f1', '#22d3ee'],
+        phone: ['#0f172a', '#334155', '#60a5fa'],
+        camera: ['#18181b', '#3f3f46', '#a1a1aa'],
+        audio: ['#1f1629', '#6d28d9', '#f472b6'],
+        guitar: ['#2a120a', '#c2410c', '#fbbf24'],
+        vinyl: ['#27160c', '#92400e', '#f59e0b'],
+        gaming: ['#0f172a', '#7c3aed', '#ec4899'],
+        cinema: ['#0c192c', '#1e3a8a', '#f59e0b'],
+        desert: ['#2c160f', '#9a3412', '#fdba74'],
+        projector: ['#111827', '#374151', '#d97706'],
+        space: ['#020617', '#1e1b4b', '#818cf8'],
+        sikkim: ['#0f172a', '#0284c7', '#e0f2fe'],
+        darjeeling: ['#064e3b', '#059669', '#d1fae5'],
+        visa: ['#1e293b', '#475569', '#94a3b8'],
+        nepal: ['#0f172a', '#0369a1', '#bae6fd'],
+        bangladesh: ['#06281e', '#047857', '#a7f3d0']
+      };
+      const [c1, c2, c3] = palettes[kind] || palettes.tech;
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 506"><defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="${c1}"/><stop offset="55%" stop-color="${c2}"/><stop offset="100%" stop-color="${c3}"/></linearGradient></defs><rect width="900" height="506" fill="url(#g)"/><circle cx="720" cy="120" r="170" fill="rgba(255,255,255,0.12)"/><circle cx="210" cy="420" r="210" fill="rgba(255,255,255,0.08)"/><circle cx="450" cy="253" r="46" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="3"/><circle cx="450" cy="253" r="14" fill="rgba(255,255,255,0.35)"/></svg>`;
+      return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+    }
+
+    window.handleStoryImgError = function (imgEl, kind) {
+      if (imgEl.dataset.fallbackApplied === '1') return;
+      imgEl.dataset.fallbackApplied = '1';
+      imgEl.src = buildFallbackSvg(kind);
+    };
+
+    /* ============================================================
+       STATE & PERSISTENCE
+       ============================================================ */
+    function loadState() {
+      const defaults = {
+        stories: [...INITIAL_STORIES],
+        filter: 'All',
+        activeStoryId: null,
+        readIds: [],
+        theme: 'pearl',
+        lang: 'en',
+        isSpeaking: false,
+        speakingIndex: -1,
+        ttsNote: '',
+        isRefreshing: false,
+        statusMessage: '',
+        reserveCursor: 0
+      };
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+        if (!saved) return defaults;
+        return {
+          ...defaults,
+          readIds: Array.isArray(saved.readIds) ? saved.readIds : [],
+          theme: THEMES.some((t) => t.id === saved.theme) ? saved.theme : 'pearl',
+          lang: saved.lang === 'bn' ? 'bn' : 'en'
+        };
+      } catch (_) {
+        return defaults;
+      }
+    }
+
+    let state = loadState();
+    let speechSessionId = 0;
+    let statusTimer = null;
+
+    function persistState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          readIds: state.readIds,
+          theme: state.theme,
+          lang: state.lang
+        }));
+      } catch (_) {}
+    }
+
+    function applyThemeAndLang() {
+      document.documentElement.setAttribute('data-theme', state.theme);
+      document.documentElement.setAttribute('lang', state.lang);
+      const themeObj = THEMES.find((t) => t.id === state.theme);
+      const metaTheme = document.getElementById('meta-theme-color');
+      if (themeObj && metaTheme) metaTheme.setAttribute('content', themeObj.metaColor);
+    }
+
+    function getVisibleStories() {
+      return state.filter === 'All'
+        ? state.stories
+        : state.stories.filter((story) => story.category === state.filter);
+    }
+
+    function markAsRead(id) {
+      if (!state.readIds.includes(id)) {
+        state.readIds = [...state.readIds, id];
+        persistState();
+      }
+    }
+
+    function showBriefStatus(message) {
+      if (statusTimer) clearTimeout(statusTimer);
+      state.statusMessage = message;
+      render();
+      statusTimer = setTimeout(() => {
+        state.statusMessage = '';
+        render();
+      }, 3200);
+    }
+
+    /* ============================================================
+       LIVE REFRESH VIA GEMINI API + SEAMLESS OFFLINE FALLBACK
+       ============================================================ */
+    async function fetchWithBackoff(url, options, maxRetries = 3) {
+      let delay = 1000;
+      for (let attempt = 0; attempt < maxRetries; attempt++) {
+        try {
+          const response = await fetch(url, options);
+          if (response.ok) return response;
+          if (response.status !== 429 && response.status < 500) {
+            throw new Error('Request failed');
+          }
+        } catch (err) {
+          if (attempt === maxRetries - 1) throw err;
+        }
+        await new Promise((resolve) => setTimeout(resolve, delay));
+        delay *= 2;
+      }
+      throw new Error('Exhausted retries');
+    }
+
+    function getFallbackWave() {
+      const batch = [];
+      const total = RESERVE_STORIES.length;
+      const pool = state.filter === 'All'
+        ? RESERVE_STORIES
+        : RESERVE_STORIES.filter((s) => s.category === state.filter);
+
+      const sourceList = pool.length >= 2 ? pool : RESERVE_STORIES;
+      const count = Math.min(4, sourceList.length);
+
+      for (let i = 0; i < count; i++) {
+        const item = sourceList[(state.reserveCursor + i) % sourceList.length];
+        batch.push({
+          ...item,
+          id: `${item.id}-${Date.now()}-${i}`,
+          isNew: true
+        });
+      }
+      state.reserveCursor = (state.reserveCursor + count) % Math.max(1, total);
+      return batch;
+    }
+
+    async function refreshFeed() {
+      if (state.isRefreshing) return;
+      state.isRefreshing = true;
+      state.statusMessage = UI_TEXT[state.lang].fetching;
+      render();
+
+      const targetCategory = state.filter === 'All'
+        ? 'a balanced mix across AI & Tech (OpenAI, Anthropic, Gemini, MacBook, Laptops, YouTube TV, iOS, Nvidia, Huawei), Cameras & Gear (Sony, Fujifilm, Hasselblad, Airbuds, Earbuds, Headsets, IEMs), Music & Guitars (Fender, Tone3000, John Mayer, Michael Jackson, The Beatles, 60s/70s music, Spotify, Apple Music), Cinema & Gaming (Netflix movies, Nolan, Pattinson, GTA 6, PS5), and Space & Travel (Space, Bangladesh tourism, Sikkim, Darjeeling, Nepal, Indian Visa)'
+        : `strictly the "${state.filter}" category matching the user's interests`;
+
+      const apiKey = '';
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+
+      const prompt = `Generate 4 fresh, calm, realistic news stories dated Dec 5, 2026 for ${targetCategory}.
+Rules:
+- Each story MUST have EXACTLY 5 short, clear, easy-to-read sentences in English ("en") and EXACTLY 5 fluent sentences in Bangla ("bn").
+- Category MUST be one of: "AI & Tech", "Cameras & Gear", "Music & Guitars", "Cinema & Gaming", "Space & Travel".
+- Include a real publication name ("source"), date ("Dec 5, 2026"), realistic morning time ("time"), and valid publication homepage URL ("url").`;
+
+      const payload = {
+        contents: [{ parts: [{ text: prompt }] }],
+        generationConfig: {
+          responseMimeType: 'application/json',
+          responseSchema: {
+            type: 'ARRAY',
+            items: {
+              type: 'OBJECT',
+              properties: {
+                title_en: { type: 'STRING' },
+                title_bn: { type: 'STRING' },
+                category: { type: 'STRING' },
+                source: { type: 'STRING' },
+                date: { type: 'STRING' },
+                time: { type: 'STRING' },
+                url: { type: 'STRING' },
+                en: { type: 'ARRAY', items: { type: 'STRING' } },
+                bn: { type: 'ARRAY', items: { type: 'STRING' } }
+              },
+              required: ['title_en', 'title_bn', 'category', 'source', 'date', 'time', 'url', 'en', 'bn']
+            }
+          }
+        }
+      };
+
+      let freshStories = [];
+      try {
+        const response = await fetchWithBackoff(apiUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        }, 2);
+        const result = await response.json();
+        const rawText = result?.candidates?.[0]?.content?.parts?.[0]?.text;
+        const parsed = rawText ? JSON.parse(rawText) : [];
+
+        if (Array.isArray(parsed) && parsed.length > 0) {
+          freshStories = parsed
+            .filter((item) => item && item.title_en && Array.isArray(item.en) && item.en.length === 5 && Array.isArray(item.bn) && item.bn.length === 5)
+            .map((item, idx) => {
+              const validCat = FILTERS.includes(item.category) && item.category !== 'All'
+                ? item.category
+                : (state.filter !== 'All' ? state.filter : 'AI & Tech');
+              const photos = CATEGORY_PHOTOS[validCat] || CATEGORY_PHOTOS['AI & Tech'];
+              return {
+                id: `live-${Date.now()}-${idx}`,
+                category: validCat,
+                fallbackKind: CATEGORY_FALLBACK_KIND[validCat] || 'tech',
+                title_en: item.title_en,
+                title_bn: item.title_bn || item.title_en,
+                source: item.source || 'News Desk',
+                date: item.date || 'Dec 5, 2026',
+                time: item.time || '9:30 AM',
+                url: /^https?:\/\//i.test(item.url || '') ? item.url : 'https://news.google.com/',
+                image: photos[idx % photos.length],
+                en: item.en.slice(0, 5),
+                bn: item.bn.slice(0, 5),
+                isNew: true
+              };
+            });
+        }
+      } catch (_) {
+        freshStories = [];
+      }
+
+      if (!freshStories.length) {
+        freshStories = getFallbackWave();
+      }
+
+      state.stories = [...freshStories, ...state.stories];
+      state.isRefreshing = false;
+      showBriefStatus(UI_TEXT[state.lang].fetchedDone);
+    }
+
+    /* ============================================================
+       READ ALOUD (WEB SPEECH API)
+       ============================================================ */
+    function stopSpeaking(shouldRender = true) {
+      speechSessionId += 1;
+      if ('speechSynthesis' in window) {
+        try { window.speechSynthesis.cancel(); } catch (_) {}
+      }
+      state.isSpeaking = false;
+      state.speakingIndex = -1;
+      state.ttsNote = '';
+      if (shouldRender) render();
+    }
+
+    function pickVoiceForLang(lang) {
+      if (!('speechSynthesis' in window)) return { voice: null, exact: false };
+      const voices = window.speechSynthesis.getVoices() || [];
+      if (!voices.length) return { voice: null, exact: false };
+
+      if (lang === 'bn') {
+        const bn =
+          voices.find((v) => /^bn[-_]BD/i.test(v.lang)) ||
+          voices.find((v) => /^bn[-_]IN/i.test(v.lang)) ||
+          voices.find((v) => /^bn/i.test(v.lang)) ||
+          voices.find((v) => /bengali|bangla/i.test(v.name));
+        return { voice: bn || null, exact: Boolean(bn) };
+      }
+      const en =
+        voices.find((v) => /^en[-_]US/i.test(v.lang) && /natural|samantha|google|aria|alex/i.test(v.name)) ||
+        voices.find((v) => /^en[-_]US/i.test(v.lang)) ||
+        voices.find((v) => /^en/i.test(v.lang));
+      return { voice: en || null, exact: Boolean(en) };
+    }
+
+    function updateSpeakingHighlight() {
+      document.querySelectorAll('[data-speak-index]').forEach((el) => {
+        const idx = Number(el.getAttribute('data-speak-index'));
+        el.classList.toggle('speaking-active', state.isSpeaking && idx === state.speakingIndex);
+      });
+    }
+
+    function startSpeakingActiveStory() {
+      const t = UI_TEXT[state.lang];
+      if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') {
+        state.ttsNote = t.ttsUnsupported;
+        render();
+        return;
+      }
+
+      const story = state.stories.find((s) => s.id === state.activeStoryId);
+      if (!story) return;
+
+      const headline = state.lang === 'bn' ? story.title_bn : story.title_en;
+      const sentences = state.lang === 'bn' ? story.bn : story.en;
+      const segments = [headline, ...sentences];
+
+      speechSessionId += 1;
+      const currentSession = speechSessionId;
+      try { window.speechSynthesis.cancel(); } catch (_) {}
+
+      const { voice, exact } = pickVoiceForLang(state.lang);
+      state.isSpeaking = true;
+      state.speakingIndex = 0;
+      state.ttsNote = state.lang === 'bn' && !exact ? t.ttsBnFallback : '';
+      render();
+
+      const speakSegment = (index) => {
+        if (currentSession !== speechSessionId) return;
+        if (index >= segments.length) {
+          state.isSpeaking = false;
+          state.speakingIndex = -1;
+          render();
+          return;
+        }
+        state.speakingIndex = index;
+        updateSpeakingHighlight();
+
+        const utterance = new SpeechSynthesisUtterance(segments[index]);
+        utterance.lang = state.lang === 'bn' ? 'bn-BD' : 'en-US';
+        utterance.rate = 0.96;
+        if (voice) utterance.voice = voice;
+
+        utterance.onend = () => {
+          if (currentSession === speechSessionId) speakSegment(index + 1);
+        };
+        utterance.onerror = () => {
+          if (currentSession === speechSessionId) {
+            state.isSpeaking = false;
+            state.speakingIndex = -1;
+            render();
+          }
+        };
+
+        try {
+          window.speechSynthesis.speak(utterance);
+        } catch (_) {
+          state.isSpeaking = false;
+          state.speakingIndex = -1;
+          state.ttsNote = t.ttsUnsupported;
+          render();
+        }
+      };
+
+      speakSegment(0);
+    }
+
+    /* ============================================================
+       NAVIGATION & RENDERING
+       ============================================================ */
+    function openStory(id) {
+      stopSpeaking(false);
+      state.activeStoryId = id;
+      markAsRead(id);
+      document.body.style.overflow = 'hidden';
+      render();
+    }
+
+    function closeStory() {
+      stopSpeaking(false);
+      state.activeStoryId = null;
+      document.body.style.overflow = '';
+      render();
+    }
+
+    function stepStory(direction) {
+      const list = getVisibleStories();
+      const idx = list.findIndex((s) => s.id === state.activeStoryId);
+      if (idx === -1) return;
+      const nextIdx = idx + direction;
+      if (nextIdx >= 0 && nextIdx < list.length) openStory(list[nextIdx].id);
+    }
+
+    function toggleLanguage() {
+      stopSpeaking(false);
+      state.lang = state.lang === 'en' ? 'bn' : 'en';
+      persistState();
+      render();
+    }
+
+    function setTheme(themeId) {
+      if (!THEMES.some((t) => t.id === themeId)) return;
+      state.theme = themeId;
+      persistState();
+      render();
+    }
+
+    function escapeHtml(text) {
+      return String(text)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function renderBrandMasthead() {
+      if (state.lang === 'bn') {
+        return `
+          <div class="inline-flex items-center gap-2.5 select-none">
+            <span class="live-pulse" aria-hidden="true"></span>
+            <span class="brand-title text-[22px] sm:text-[26px]">
+              <span class="brand-strong font-bold">নিউজ</span>
+              <span class="brand-soft">অন দ্য রান</span>
+            </span>
+          </div>
+        `;
+      }
+      return `
+        <div class="inline-flex items-center gap-2.5 select-none">
+          <span class="live-pulse" aria-hidden="true"></span>
+          <span class="brand-title text-[22px] sm:text-[26px]">
+            <span class="brand-strong font-extrabold">News</span>
+            <span class="brand-soft ml-1">on the Run</span>
+          </span>
+        </div>
+      `;
+    }
+
+    function renderHeader() {
+      const t = UI_TEXT[state.lang];
+      return `
+        <header class="sticky top-0 z-30 pt-4 sm:pt-5 pb-3 px-3 sm:px-6 flex flex-col items-center gap-3">
+          <!-- Top Bar: Modern Masthead + Controls -->
+          <div class="w-full max-w-5xl flex flex-wrap items-center justify-between gap-3 px-1">
+            ${renderBrandMasthead()}
+
+            <div class="liquid-glass rounded-full px-3 py-1.5 flex items-center gap-2">
+              <!-- Refresh Button -->
+              <button
+                type="button"
+                data-action="refresh"
+                ${state.isRefreshing ? 'disabled' : ''}
+                title="${escapeHtml(t.refreshTitle)}"
+                aria-label="${escapeHtml(t.refreshTitle)}"
+                class="w-9 h-9 rounded-full hover-tint flex items-center justify-center text-[var(--text-primary)] transition-opacity ${state.isRefreshing ? 'opacity-70 cursor-wait' : ''}"
+              >
+                <svg class="w-4 h-4 ${state.isRefreshing ? 'spin-smooth' : ''}" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h5M20 20v-5h-5" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M20.49 9A9 9 0 005.64 5.64L4 9m16 6l-1.64 3.36A9 9 0 013.51 15" />
+                </svg>
+              </button>
+
+              <!-- Bangla / EN Toggle -->
+              <button
+                type="button"
+                data-action="toggle-lang"
+                title="${escapeHtml(t.langTitle)}"
+                aria-label="${escapeHtml(t.langTitle)}"
+                class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium liquid-glass hover-tint text-[var(--text-primary)]"
+              >
+                ${escapeHtml(t.langToggle)}
+              </button>
+
+              <!-- 5 Liquid Glass Theme Swatches -->
+              <div class="flex items-center gap-1.5 pl-1 pr-1" role="radiogroup" aria-label="Theme color">
+                ${THEMES.map((theme) => {
+                  const active = state.theme === theme.id;
+                  return `
+                    <button
+                      type="button"
+                      role="radio"
+                      aria-checked="${active}"
+                      aria-label="${theme.label} theme"
+                      title="${theme.label}"
+                      data-action="set-theme"
+                      data-theme="${theme.id}"
+                      style="background: ${theme.swatch};"
+                      class="w-5 h-5 rounded-full border border-white/70 shadow-sm transition-transform duration-200 ${
+                        active ? 'scale-110 ring-2 ring-offset-2 ring-offset-transparent ring-[var(--text-primary)]' : 'opacity-80 hover:opacity-100 hover:scale-105'
+                      }"
+                    ></button>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Category Pill Bar -->
+          <nav aria-label="Categories" class="liquid-glass rounded-full px-2.5 sm:px-3.5 py-1.5 flex flex-wrap items-center justify-center gap-1 max-w-full">
+            ${FILTERS.map((f) => {
+              const active = state.filter === f;
+              return `
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected="${active}"
+                  data-action="filter"
+                  data-filter="${f}"
+                  class="px-3 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-200 ${
+                    active ? 'pill-active' : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover-tint'
+                  }"
+                >
+                  ${escapeHtml(t.filters[f])}
+                </button>
+              `;
+            }).join('')}
+          </nav>
+
+          <!-- Subtle Calm Status Pill -->
+          ${state.statusMessage
+            ? `<div class="liquid-glass rounded-full px-4 py-1.5 text-xs sm:text-sm font-medium text-[var(--text-secondary)] inline-flex items-center gap-2">
+                ${state.isRefreshing ? `<span class="live-pulse" aria-hidden="true"></span>` : ''}
+                <span>${escapeHtml(state.statusMessage)}</span>
+              </div>`
+            : ''
+          }
+        </header>
+      `;
+    }
+
+    function renderFeed() {
+      const stories = getVisibleStories();
+      const t = UI_TEXT[state.lang];
+      return `
+        <main class="flex-1 w-full max-w-5xl mx-auto px-4 sm:px-8 pt-3 sm:pt-5 pb-16">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-7">
+            ${stories.map((story) => {
+              const isRead = state.readIds.includes(story.id);
+              const headline = state.lang === 'bn' ? story.title_bn : story.title_en;
+              const catLabel = t.filters[story.category] || story.category;
+              return `
+                <article
+                  tabindex="0"
+                  role="button"
+                  data-action="open-story"
+                  data-id="${story.id}"
+                  aria-label="Read ${escapeHtml(headline)}"
+                  class="liquid-glass liquid-card rounded-[28px] overflow-hidden cursor-pointer flex flex-col justify-between text-left focus:outline-none focus:ring-2 focus:ring-sky-400/50 ${
+                    isRead ? 'opacity-65' : 'opacity-100'
+                  }"
+                >
+                  <div>
+                    <div class="story-media aspect-video w-full">
+                      <img
+                        src="${story.image}"
+                        alt="${escapeHtml(headline)}"
+                        loading="lazy"
+                        onerror="handleStoryImgError(this, '${story.fallbackKind}')"
+                      />
+                    </div>
+
+                    <div class="p-6 sm:p-7 pb-0">
+                      <div class="flex items-center justify-between gap-3 mb-2.5">
+                        <div class="inline-flex items-center gap-2">
+                          <span class="text-[13px] sm:text-[14px] font-medium tracking-wide text-[var(--text-muted)]">
+                            ${escapeHtml(catLabel)}
+                          </span>
+                          ${story.isNew
+                            ? `<span class="inline-flex items-center gap-1.5 liquid-glass rounded-full px-2.5 py-0.5 text-[11px] font-semibold text-[var(--text-primary)]">
+                                <span class="w-1.5 h-1.5 rounded-full" style="background: var(--accent-dot);"></span>
+                                ${escapeHtml(t.newBadge)}
+                              </span>`
+                            : ''
+                          }
+                        </div>
+
+                        ${isRead
+                          ? `<span class="inline-flex items-center text-[var(--text-muted)]" title="Read">
+                              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                              </svg>
+                            </span>`
+                          : ''
+                        }
+                      </div>
+
+                      <h2 class="text-[20px] sm:text-[22px] font-semibold leading-[1.35] tracking-tight text-[var(--text-primary)]">
+                        ${escapeHtml(headline)}
+                      </h2>
+                    </div>
+                  </div>
+
+                  <div class="mx-6 sm:mx-7 mt-5 mb-6 pt-4 border-t divider-line flex items-center justify-between gap-2 text-[13px] sm:text-[14px] text-[var(--text-muted)]">
+                    <span class="truncate">
+                      ${escapeHtml(story.source)} &middot; ${escapeHtml(story.date)} &middot; ${escapeHtml(story.time)}
+                    </span>
+                    <span class="shrink-0">${escapeHtml(t.readTime)}</span>
+                  </div>
+                </article>
+              `;
+            }).join('')}
+          </div>
+        </main>
+      `;
+    }
+
+    function renderReaderModal() {
+      if (!state.activeStoryId) return '';
+      const list = getVisibleStories();
+      const idx = list.findIndex((s) => s.id === state.activeStoryId);
+      const story = list[idx] || state.stories.find((s) => s.id === state.activeStoryId);
+      if (!story) return '';
+
+      const t = UI_TEXT[state.lang];
+      const isBn = state.lang === 'bn';
+      const headline = isBn ? story.title_bn : story.title_en;
+      const sentences = isBn ? story.bn : story.en;
+      const catLabel = t.filters[story.category] || story.category;
+      const hasPrev = idx > 0;
+      const hasNext = idx !== -1 && idx < list.length - 1;
+
+      const bodySizeClass = isBn
+        ? 'text-[23px] leading-[1.95]'
+        : 'text-[20px] sm:text-[22px] leading-[1.85]';
+
+      return `
+        <div
+          class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-3.5 sm:p-8 overflow-y-auto"
+          data-action="backdrop-close"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="reader-headline"
+        >
+          <div class="modal-panel liquid-sheet w-full max-w-[720px] max-h-[92vh] overflow-y-auto rounded-[32px] p-5 sm:p-10 my-auto">
+            <!-- Top Essential Controls -->
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+              <span class="liquid-glass rounded-full px-3.5 py-1 text-[13px] sm:text-[14px] font-medium text-[var(--text-secondary)]">
+                ${escapeHtml(catLabel)}
+              </span>
+
+              <div class="flex items-center gap-2">
+                <button
+                  type="button"
+                  data-action="toggle-speak"
+                  aria-label="${state.isSpeaking ? t.stop : t.listen}"
+                  class="liquid-glass hover-tint rounded-full px-4 py-2 text-sm font-medium inline-flex items-center gap-2 ${
+                    state.isSpeaking ? 'pill-active' : 'text-[var(--text-primary)]'
+                  }"
+                >
+                  ${state.isSpeaking
+                    ? `<span class="wave-bars" aria-hidden="true">
+                        <span class="wave-bar"></span>
+                        <span class="wave-bar"></span>
+                        <span class="wave-bar"></span>
+                      </span>
+                      <span>${escapeHtml(t.stop)}</span>`
+                    : `<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H3v6h3l5 4V5z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.54 8.46a5 5 0 010 7.07" />
+                      </svg>
+                      <span>${escapeHtml(t.listen)}</span>`
+                  }
+                </button>
+
+                <button
+                  type="button"
+                  data-action="toggle-lang"
+                  title="${escapeHtml(t.langTitle)}"
+                  aria-label="${escapeHtml(t.langTitle)}"
+                  class="liquid-glass hover-tint rounded-full px-3.5 py-2 text-sm font-medium text-[var(--text-primary)]"
+                >
+                  ${escapeHtml(t.langToggle)}
+                </button>
+
+                <button
+                  type="button"
+                  data-action="close-story"
+                  aria-label="Close story"
+                  class="w-10 h-10 rounded-full liquid-glass hover-tint flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+                >
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- 16:9 Focus Image -->
+            <div class="story-media aspect-video w-full rounded-[22px] mb-6 border border-white/25">
+              <img
+                src="${story.image}"
+                alt="${escapeHtml(headline)}"
+                onerror="handleStoryImgError(this, '${story.fallbackKind}')"
+              />
+            </div>
+
+            <div class="max-w-[650px] mx-auto">
+              <!-- Source Metadata & External Link -->
+              <div class="flex flex-wrap items-center justify-between gap-2.5 mb-3.5">
+                <p class="text-[13px] sm:text-[14px] font-medium tracking-wide text-[var(--text-muted)]">
+                  ${escapeHtml(story.source)} &middot; ${escapeHtml(story.date)} &middot; ${escapeHtml(story.time)}
+                </p>
+
+                <a
+                  href="${story.url}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="liquid-glass hover-tint rounded-full px-3.5 py-1.5 text-[13px] sm:text-[14px] font-medium text-[var(--text-primary)] inline-flex items-center gap-1"
+                >
+                  <span>${escapeHtml(t.readFull)}</span>
+                  <span aria-hidden="true">&#8599;</span>
+                </a>
+              </div>
+
+              <!-- Headline -->
+              <div data-speak-index="0" class="sentence-row mb-6 ${state.isSpeaking && state.speakingIndex === 0 ? 'speaking-active' : ''}">
+                <h1 id="reader-headline" class="text-[28px] sm:text-[32px] font-semibold leading-[1.3] tracking-tight text-[var(--text-primary)]">
+                  ${escapeHtml(headline)}
+                </h1>
+              </div>
+
+              ${state.ttsNote ? `<p class="mb-5 text-sm text-[var(--text-muted)]">${escapeHtml(state.ttsNote)}</p>` : ''}
+
+              <!-- Exactly 5 Large, Generously Spaced Sentences -->
+              <ol class="space-y-6">
+                ${sentences.map((sentence, i) => {
+                  const speakIdx = i + 1;
+                  const active = state.isSpeaking && state.speakingIndex === speakIdx;
+                  return `
+                    <li data-speak-index="${speakIdx}" class="sentence-row flex items-start gap-4 ${active ? 'speaking-active' : ''}">
+                      <span class="mt-3 w-2 h-2 rounded-full shrink-0" style="background: var(--accent-dot);" aria-hidden="true"></span>
+                      <p class="${bodySizeClass} text-[var(--text-primary)] font-normal">
+                        ${escapeHtml(sentence)}
+                      </p>
+                    </li>
+                  `;
+                }).join('')}
+              </ol>
+
+              <!-- Bottom Previous / Next Navigation -->
+              <div class="mt-10 pt-6 border-t divider-line flex items-center justify-between gap-4">
+                <button
+                  type="button"
+                  data-action="prev-story"
+                  ${hasPrev ? '' : 'disabled'}
+                  class="liquid-glass rounded-full px-5 py-2.5 text-sm sm:text-base font-medium transition-opacity ${
+                    hasPrev ? 'text-[var(--text-primary)] hover-tint cursor-pointer' : 'opacity-35 cursor-not-allowed text-[var(--text-muted)]'
+                  }"
+                >
+                  &larr; ${escapeHtml(t.prev)}
+                </button>
+
+                <button
+                  type="button"
+                  data-action="next-story"
+                  ${hasNext ? '' : 'disabled'}
+                  class="liquid-glass rounded-full px-5 py-2.5 text-sm sm:text-base font-medium transition-opacity ${
+                    hasNext ? 'text-[var(--text-primary)] hover-tint cursor-pointer' : 'opacity-35 cursor-not-allowed text-[var(--text-muted)]'
+                  }"
+                >
+                  ${escapeHtml(t.next)} &rarr;
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function render() {
+      applyThemeAndLang();
+      const app = document.getElementById('app');
+      if (!app) return;
+      app.innerHTML = `${renderHeader()}${renderFeed()}${renderReaderModal()}`;
+    }
+
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.getVoices();
+      window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+    }
+
+    document.addEventListener('click', (event) => {
+      if (event.target.getAttribute('data-action') === 'backdrop-close') {
+        closeStory();
+        return;
+      }
+      const target = event.target.closest('[data-action]');
+      if (!target) return;
+      const action = target.getAttribute('data-action');
+
+      if (action === 'filter') {
+        state.filter = target.getAttribute('data-filter') || 'All';
+        render();
+      } else if (action === 'refresh') {
+        refreshFeed();
+      } else if (action === 'set-theme') {
+        setTheme(target.getAttribute('data-theme'));
+      } else if (action === 'toggle-lang') {
+        toggleLanguage();
+      } else if (action === 'toggle-speak') {
+        if (state.isSpeaking) stopSpeaking(true);
+        else startSpeakingActiveStory();
+      } else if (action === 'open-story') {
+        const id = target.getAttribute('data-id');
+        if (id) openStory(id);
+      } else if (action === 'close-story') {
+        closeStory();
+      } else if (action === 'prev-story') {
+        stepStory(-1);
+      } else if (action === 'next-story') {
+        stepStory(1);
+      }
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (state.activeStoryId) {
+        if (event.key === 'Escape') closeStory();
+        else if (event.key === 'ArrowRight') stepStory(1);
+        else if (event.key === 'ArrowLeft') stepStory(-1);
+        return;
+      }
+      if (event.key === 'Enter' || event.key === ' ') {
+        const card = document.activeElement?.closest('[data-action="open-story"]');
+        if (card) {
+          event.preventDefault();
+          const id = card.getAttribute('data-id');
+          if (id) openStory(id);
+        }
+      }
+    });
+
+    window.addEventListener('beforeunload', () => stopSpeaking(false));
+
+    render();
+  </script>
+</body>
+</html>
