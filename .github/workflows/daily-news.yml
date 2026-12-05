@@ -1,0 +1,28 @@
+name: Daily news
+
+on:
+  schedule:
+    - cron: '30 0 * * *'   # 00:30 UTC = 6:30 AM in Dhaka, every day
+  workflow_dispatch:        # lets you press a "Run workflow" button to test
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build today's news
+        run: node scripts/fetch-news.mjs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Save news.json
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add news.json
+          git diff --staged --quiet || (git commit -m "Daily news update" && git push)
