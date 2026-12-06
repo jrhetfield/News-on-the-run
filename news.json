@@ -1,6 +1,538 @@
 {
- "updated": "2026-12-05T06:39:14.998Z",
+ "updated": "2026-12-06T08:03:24.902Z",
  "stories": [
+  {
+   "id": "nhqu8o3",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "Yo Messaging App Returns with New Features",
+   "title_bn": "নতুন সুবিধা নিয়ে ফিরল মেসেজিং অ্যাপ Yo",
+   "source": "The Verge",
+   "date": "Dec 6, 2026",
+   "time": "2:55 AM",
+   "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&strip=all&crop=0,0,100,100",
+   "publishedAt": 1796504157000,
+   "en": [
+    "The social app Yo, which initially launched in 2014 to let users send the word \"yo\" to friends, has returned.",
+    "During its original run, the app added some features but was forced to shut down after two years.",
+    "In 2026, the application has been relaunched with its minimal feature set.",
+    "The updated version includes modern additions such as widgets, Apple Watch support, and CarPlay integration.",
+    "It is also open-source and provides end-to-end encryption using the Signal Protocol."
+   ],
+   "bn": [
+    "২০১৪ সালে প্রথম চালু হওয়া সামাজিক যোগাযোগ অ্যাপ Yo, যা বন্ধুদের কেবল \"yo\" শব্দটি পাঠানোর সুযোগ দিত, আবার ফিরে এসেছে।",
+    "আগের সংস্করণে কিছু নতুন সুবিধা যুক্ত করা হলেও মাত্র দুই বছর পরই অ্যাপটি বন্ধ হয়ে গিয়েছিল।",
+    "২০২৬ সালে অ্যাপটি তার অতি সাধারণ বৈশিষ্ট্যগুলো নিয়ে পুনরায় চালু হয়েছে।",
+    "নতুন সংস্করণে উইজেট, Apple Watch এবং CarPlay ব্যবহারের মতো আধুনিক সুবিধা যুক্ত করা হয়েছে।",
+    "এটি ওপেন-সোর্স এবং এতে Signal Protocol-এর মাধ্যমে এন্ড-টু-এন্ড এনক্রিপশন দেওয়া হয়েছে।"
+   ],
+   "addedAt": 1796544004266
+  },
+  {
+   "id": "n1rsxn4j",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "Epic Games Introduces Fortnite Infinite",
+   "title_bn": "নতুন রূপ নিয়ে এলো Fortnite Infinite",
+   "source": "The Verge",
+   "date": "Dec 6, 2026",
+   "time": "2:33 AM",
+   "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&strip=all&crop=0,0,100,100",
+   "publishedAt": 1796502784000,
+   "en": [
+    "Epic Games is rebooting Fortnite with its next era called Fortnite Infinite.",
+    "Players who win a battle royale match can now carry their winning loadout into another live match.",
+    "Arriving in the new match triggers a shockwave announcing the player's presence and unlocks powerful new weapons.",
+    "Fortnite Infinite also introduces a limited-time first-person battle royale mode.",
+    "The update adds a Barrier Bay map featuring a giant wall and an Avengers-themed Thor battle pass."
+   ],
+   "bn": [
+    "Epic Games তাদের জনপ্রিয় গেম Fortnite-এর পরবর্তী যুগ হিসেবে Fortnite Infinite চালু করেছে।",
+    "এতে ব্যাটেল রয়্যাল ম্যাচ জিতলে খেলোয়াড়রা সেই ম্যাচের সমরাস্ত্র নিয়ে চলমান অন্য একটি ম্যাচে প্রবেশ করতে পারবেন।",
+    "নতুন ম্যাচে প্রবেশের সময় একটি শকওয়েভের মাধ্যমে উপস্থিতি ঘোষণা করা হবে এবং সেখানে শক্তিশালী নতুন অস্ত্র পাওয়া যাবে।",
+    "Fortnite Infinite-এ সীমিত সময়ের জন্য একটি নতুন ফার্স্ট-পারসন ব্যাটেল রয়্যাল মোডও অন্তর্ভুক্ত করা হয়েছে।",
+    "এছাড়া এই আপডেটে একটি বিশাল দেয়ালসহ নতুন Barrier Bay মানচিত্র এবং Thor-সংক্রান্ত ব্যাটল পাস যুক্ত করা হয়েছে।"
+   ],
+   "addedAt": 1796544004266
+  },
+  {
+   "id": "n1r7s7mm",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "Indie Developer Launches Streamlined Widget App",
+   "title_bn": "নতুন উইজেট অ্যাপ Streamlined উন্মোচন",
+   "source": "9to5Mac",
+   "date": "Dec 6, 2026",
+   "time": "2:30 AM",
+   "url": "https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Product-Spread-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
+   "publishedAt": 1796502600000,
+   "en": [
+    "An indie developer named Franco launched Streamlined to bring information-dense home screen widgets to Apple devices.",
+    "The app integrates directly with default system applications including Calendar, Reminders, and Health.",
+    "It features multiple widget options, including activity trackers, Met artwork displays, and multi-timezone clocks.",
+    "A Modular widget within the application lets users combine multiple data streams into a single compact widget.",
+    "Streamlined is available on the App Store for a $4.99 one-time purchase with no ads or tracking."
+   ],
+   "bn": [
+    "ফ্রাঙ্কো নামের এক ডেভেলপার Apple ডিভাইসের জন্য তথ্যবহুল হোম স্ক্রিন উইজেট সমৃদ্ধ Streamlined নামের একটি অ্যাপ তৈরি করেছেন।",
+    "এই অ্যাপটি Calendar, Reminders এবং Health-এর মতো ডিফল্ট সিস্টেম অ্যাপগুলোর সাথে সরাসরি যুক্ত হতে পারে।",
+    "এতে অ্যাক্টিভিটি ট্র্যাকার, Met শিল্পকর্মের প্রদর্শনী এবং বিভিন্ন টাইমজোন ঘড়িসহ একাধিক উইজেট সুবিধা রয়েছে।",
+    "অ্যাপের একটি মডুলার উইজেট ব্যবহারকারীদের একাধিক তথ্য একটি মাত্র ছোট উইজেটে যুক্ত করে দেখার সুযোগ দেয়।",
+    "Streamlined অ্যাপটি কোনো বিজ্ঞাপন বা ট্র্যাকিং ছাড়াই ৪.৯৯ ডলারে এককালীন ক্রয়ের জন্য App Store-এ পাওয়া যাচ্ছে।"
+   ],
+   "addedAt": 1796544004266
+  },
+  {
+   "id": "n1b9a99e",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "US Officials Report China Space-Based Weapon Test",
+   "title_bn": "মহাকাশভিত্তিক অস্ত্রের পরীক্ষা চালিয়েছে চীন, জানাল যুক্তরাষ্ট্র",
+   "source": "Ars Technica",
+   "date": "Dec 6, 2026",
+   "time": "2:24 AM",
+   "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
+   "publishedAt": 1796502272000,
+   "en": [
+    "US Pacific Command head Admiral Samuel Paparo confirmed that China carried out an unprecedented space-based missile defense test.",
+    "A Chinese satellite named Shiyan-33 reportedly fired a weapon from low-Earth orbit to intercept a ground-launched missile in mid-flight.",
+    "US officials stated that China attempted to obscure the test by conducting a simultaneous surface-to-air launch.",
+    "A spokesperson from the Chinese Foreign Ministry maintained that China opposes space weaponization and advocates for peaceful use.",
+    "The test comes as the United States develops its own space-based interceptors under the Golden Dome program."
+   ],
+   "bn": [
+    "মার্কিন প্যাসিফিক কমান্ডের প্রধান অ্যাডমিরাল স্যামুয়েল পাপারো নিশ্চিত করেছেন যে চীন মহাকাশভিত্তিক ক্ষেপণাস্ত্র প্রতিরক্ষার এক নজিরবিহীন পরীক্ষা চালিয়েছে।",
+    "প্রতিবেদন অনুযায়ী, Shiyan-33 নামের একটি চীনা উপগ্রহ নিম্ন-পৃথিবী কক্ষপথ থেকে ভূমি থেকে উৎক্ষেপিত ক্ষেপণাস্ত্র প্রতিহত করতে অস্ত্র নিক্ষেপ করেছিল।",
+    "মার্কিন কর্মকর্তারা জানান, চীন একই সময়ে ভূমি থেকে আকাশে উৎক্ষেপণ ঘটিয়ে এই পরীক্ষাটি আড়াল করার চেষ্টা করেছিল।",
+    "চীনের পররাষ্ট্র মন্ত্রণালয়ের এক মুখপাত্র বলেছেন, তাদের দেশ মহাকাশের সামরিকীকরণের বিরোধী এবং এর শান্তিপূর্ণ ব্যবহারে বিশ্বাসী।",
+    "যুক্তরাষ্ট্র তাদের Golden Dome কর্মসূচির আওতায় নিজস্ব মহাকাশভিত্তিক ইন্টারসেপ্টর তৈরির সময় এই পরীক্ষার বিষয়টি সামনে এলো।"
+   ],
+   "addedAt": 1796544004266
+  },
+  {
+   "id": "nwhjowv",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "Fstoppers Publishes 60 Comprehensive Gear Buying Guides",
+   "title_bn": "এফস্টপার্স প্রকাশ করেছে ৬০টি বিস্তারিত গিয়ার কেনার গাইড",
+   "source": "Fstoppers",
+   "date": "Dec 6, 2026",
+   "time": "8:15 AM",
+   "url": "https://fstoppers.com/gear/buying-guides-60-guides-492-picks-and-incredible-library-gear-advice-one-place-905773?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/buying-guides-announcement-lead.jpg.webp?itok=gTV9mGSJ",
+   "publishedAt": 1796523354000,
+   "en": [
+    "Fstoppers has introduced 60 gear buying guides that total about 300,000 words.",
+    "The collection makes 492 picks across more than 400 products and answers 291 questions.",
+    "All 60 guides are categorized into 10 sections and hosted on a single page.",
+    "Entries highlight a product's real weakness and state whether the item was reviewed hands-on.",
+    "The guides cover cameras, lenses, lighting, tripods, video gear, drones, accessories, and editing tools."
+   ],
+   "bn": [
+    "এফস্টপার্স মোট ৬০টি গিয়ার কেনার গাইড প্রকাশ করেছে, যাতে রয়েছে প্রায় ৩,০০,০০০ শব্দ।",
+    "এই সংকলনে ৪০০টিরও বেশি পণ্যের মধ্য থেকে ৪৯২টি পছন্দ বাছাই করা হয়েছে এবং ২৯১টি প্রশ্নের উত্তর দেওয়া হয়েছে।",
+    "সবকটি ৬০টি গাইড ১০টি বিভাগে সাজিয়ে একটি একক পাতায় রাখা হয়েছে।",
+    "প্রতিটি এন্ট্রিতে পণ্যের প্রকৃত দুর্বলতা উল্লেখ করা হয়েছে এবং এটি সরাসরি পরীক্ষা করা হয়েছে কিনা তাও জানানো হয়েছে।",
+    "গাইডগুলোতে ক্যামেরা, লেন্স, লাইটিং, ট্রাইপড, ভিডিও গিয়ার, ড্রোন, বিভিন্ন অ্যাকসেসরিজ ও এডিটিং টুল অন্তর্ভুক্ত রয়েছে।"
+   ],
+   "addedAt": 1796544038700
+  },
+  {
+   "id": "n1kuvutc",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "Upgrading Beyond the Basic Camera Kit Lens",
+   "title_bn": "ক্যামেরার সাধারণ কিট লেন্সের বিকল্প ও উন্নত লেন্স",
+   "source": "Fstoppers",
+   "date": "Dec 6, 2026",
+   "time": "4:03 AM",
+   "url": "https://fstoppers.com/gear/5-second-lenses-buy-after-your-kit-lens-budget-and-style-905344?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/11/second-lens-after-kit-lens-lead.jpg.webp?itok=zsfnei9N",
+   "publishedAt": 1796508182000,
+   "en": [
+    "Standard kit zoom lenses typically offer narrow apertures of f/5.6 or f/6.3 at the telephoto end.",
+    "Upgrading to an f/1.4 prime lens provides significantly more light and allows for much blurrier backgrounds.",
+    "The Viltrox AF 56mm f/1.4 serves as a budget portrait pick for Sony E, Fujifilm X, and Nikon Z bodies.",
+    "Sigma produces a 56mm f/1.4 lens for several mounts, while Nikon offers the wider Z DX 24mm f/1.7.",
+    "Ultra-wide zoom options start from $369 to deliver wider views than standard kit zooms can achieve."
+   ],
+   "bn": [
+    "সাধারণ কিট জুম লেন্সগুলোর টেলিফটো প্রান্তে সাধারণত f/5.6 বা f/6.3 এর মতো সরু অ্যাপারচার থাকে।",
+    "একটি f/1.4 প্রাইম লেন্সে আপগ্রেড করলে উল্লেখযোগ্যভাবে বেশি আলো পাওয়া যায় এবং ব্যাকগ্রাউন্ড অনেক বেশি ঘোলা করা সম্ভব হয়।",
+    "সোনি ই, ফুজিফিল্ম এক্স এবং নিকন জেড বডির জন্য ভিল্ট্রক্স এএফ ৫৬মিমি f/1.4 একটি সাশ্রয়ী প্রতিকৃতি লেন্স হিসেবে রয়েছে।",
+    "সিগমা কয়েকটি মাউন্টের জন্য একটি ৫৬মিমি f/1.4 লেন্স তৈরি করে, অন্যদিকে নিকন তুলনামূলক প্রশস্ত জেড ডিএক্স ২৪মিমি f/1.7 অফার করে।",
+    "স্ট্যান্ডার্ড কিট জুমের চেয়েও প্রশস্ত দৃশ্য ধারণ করতে আল্ট্রা-ওয়াইড জুমের বিকল্পগুলো শুরু হয় ৩৬৯ ডলার থেকে।"
+   ],
+   "addedAt": 1796544038700
+  },
+  {
+   "id": "n1q98ycg",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "BenQ Releases PD2732U Monitor for Creative Workflows",
+   "title_bn": "ক্রিয়েটিভ কাজের জন্য বেনকিউ নিয়ে এলো পিডি২৭৩২ইউ মনিটর",
+   "source": "PetaPixel",
+   "date": "Dec 5, 2026",
+   "time": "9:00 PM",
+   "url": "https://petapixel.com/2026/12/05/benq-creative-pro-pd2732u-review-pretty-good-for-photography-not-for-video-editing/",
+   "image": "https://petapixel.com/assets/uploads/2026/10/BenQ-PD2732U-27-4K-Professional-Monitor-PetaPixel-Cover.jpg",
+   "publishedAt": 1796482832000,
+   "en": [
+    "The BenQ Creative Pro PD2732U is a $700 27-inch 4K IPS monitor designed for photographers.",
+    "The display covers 99 percent of Adobe RGB and Display P3 alongside 100 percent of sRGB and Rec.709.",
+    "A brightness level of 400 nits and lack of local dimming make the panel ill-suited for HDR grading.",
+    "Connectivity options include Thunderbolt 4 with up to 90W power delivery, HDMI 2.0, DisplayPort 1.4, and a USB hub.",
+    "The monitor features built-in KVM switching, though BenQ does not bundle an HDMI or DisplayPort cable."
+   ],
+   "bn": [
+    "বেনকিউ ক্রিয়েটিভ প্রো পিডি২৭৩২ইউ হলো আলোকচিত্রীদের জন্য তৈরি ৭০০ ডলার মূল্যের একটি ২৭-ইঞ্চি ৪কে আইপিএস মনিটর।",
+    "ডিসপ্লেটি ১০০ শতাংশ এসআরজিবি এবং রেক.৭০৯ এর পাশাপাশি ৯৯ শতাংশ অ্যাডোবি আরজিবি এবং ডিসপ্লে পি৩ কভার করে।",
+    "৪০০ নিটস উজ্জ্বলতা এবং লোকাল ডিমিং না থাকার কারণে প্যানেলটি এইচডিআর গ্রেডিংয়ের জন্য উপযুক্ত নয়।",
+    "সংযোগ ব্যবস্থার মধ্যে রয়েছে ৯০ ওয়াট পর্যন্ত পাওয়ার ডেলিভারিসহ থান্ডারবোল্ট ৪, এইচডিএমআই ২.০, ডিসপ্লেপোর্ট ১.৪ এবং একটি ইউএসবি হাব।",
+    "মনিটরটিতে বিল্ট-ইন কেভিএম স্যুইচিং সুবিধা রয়েছে, তবে বেনকিউ এর সাথে কোনো এইচডিএমআই বা ডিসপ্লেপোর্ট কেবল দেয়নি।"
+   ],
+   "addedAt": 1796544038700
+  },
+  {
+   "id": "nr01mkf",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "Peak Design Bags Face Criticism Over Everyday Practicality",
+   "title_bn": "ব্যবহারিক সুবিধার দিক থেকে সমালোচনার মুখে পিক ডিজাইনের ব্যাগ",
+   "source": "PetaPixel",
+   "date": "Dec 5, 2026",
+   "time": "7:30 PM",
+   "url": "https://petapixel.com/2026/12/05/peak-design-is-asking-what-it-should-make-next-how-about-a-good-everyday-photo-bag/",
+   "image": "https://petapixel.com/assets/uploads/2026/12/Peak-Design-Is-Asking-What-It-Should-Make-Next-How-About-a-Good-Everyday-Bag.jpg",
+   "publishedAt": 1796477435000,
+   "en": [
+    "Peak Design recently turned to Reddit to ask its community what products it should create next.",
+    "The Everyday Messenger and Everyday Backpack are two of the most successful bags the company has produced.",
+    "A primary complaint about the Everyday Messenger is that it is heavy when empty while offering limited storage.",
+    "The Everyday Backpack features a cavernous trapezoidal interior design that can only be fully reached from the side.",
+    "Weight remains an issue for the backpacks, with the standard 20L version weighing 4.43 pounds."
+   ],
+   "bn": [
+    "পিক ডিজাইন সম্প্রতি রেডিটে তাদের কমিউনিটির কাছে জানতে চেয়েছে পরবর্তীতে তাদের কী পণ্য তৈরি করা উচিত।",
+    "এভরিডে মেসেঞ্জার এবং এভরিডে ব্যাকপ্যাক হলো প্রতিষ্ঠানটির তৈরি সবচেয়ে সফল দুটি ব্যাগ।",
+    "এভরিডে মেসেঞ্জার সম্পর্কে একটি প্রধান অভিযোগ হলো খালি অবস্থাতেই এটি বেশ ভারী এবং এতে জায়গা তুলনামূলক কম।",
+    "এভরিডে ব্যাকপ্যাকে রয়েছে একটি ফাঁপা ট্র্যাপিজয়েডাল অভ্যন্তরীণ নকশা, যা কেবল পাশ থেকেই পুরোপুরি ব্যবহার করা যায়।",
+    "ব্যাকপ্যাকগুলোর ক্ষেত্রে ওজন একটি বড় সমস্যা, যার প্রমাণ হিসেবে স্ট্যান্ডার্ড ২০ লিটার সংস্করণের ওজনই ৪.৪৩ পাউন্ড।"
+   ],
+   "addedAt": 1796544038700
+  },
+  {
+   "id": "nlrey0y",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Don Toliver Makes Musical Guest Debut on Saturday Night Live",
+   "title_bn": "স্যাটারডে নাইট লাইভ-এ সংগীতশিল্পী হিসেবে ডন টলিভারের অভিষেক",
+   "source": "Billboard",
+   "date": "Dec 6, 2026",
+   "time": "1:05 PM",
+   "url": "https://www.billboard.com/music/rb-hip-hop/don-toliver-snl-debut-performance-nitrous-1236396307/",
+   "image": "https://www.billboard.com/wp-content/uploads/2026/12/Don-Toliver-Perform-Getty-Hero-Billboard-1548.jpg?w=1024",
+   "publishedAt": 1796540754000,
+   "en": [
+    "Don Toliver made his musical guest debut on Saturday Night Live during the December 5 episode hosted by Amanda Seyfried.",
+    "His performance took place one day after the release of his sixth studio album, NITROUS.",
+    "During the show, the Houston rapper-singer performed the song \"VOGUE\" and returned later to perform \"E85.\"",
+    "The newly released album NITROUS features collaborations with artists such as SZA, Usher, Ye, Justin Timberlake, and Tame Impala.",
+    "The appearance capped a significant year for Toliver, who earned his first Billboard 200 No. 1 album with OCTANE and five 2027 Grammy nominations."
+   ],
+   "bn": [
+    "অ্যামান্ডা সেফ্রিড সঞ্চালিত ৫ ডিসেম্বরের পর্বে 'স্যাটারডে নাইট লাইভ'-এ সংগীতশিল্পী হিসেবে ডন টলিভারের অভিষেক হয়।",
+    "তার ষষ্ঠ স্টুডিও অ্যালবাম 'NITROUS' মুক্তির ঠিক একদিন পর তিনি এই পরিবেশনা উপস্থাপন করেন।",
+    "হিউস্টনের এই র‍্যাপার-গায়ক অনুষ্ঠান চলাকালীন 'VOGUE' গানটি গান এবং পরে 'E85' পরিবেশনের জন্য মঞ্চে ফেরেন।",
+    "নতুন মুক্তি পাওয়া 'NITROUS' অ্যালবামে SZA, Usher, Ye, Justin Timberlake এবং Tame Impala-এর মতো শিল্পীদের সাথে যৌথ গান রয়েছে।",
+    "এই পরিবেশনাটি টলিভারের একটি বড় বছরকে পূর্ণতা দেয়, যিনি 'OCTANE' অ্যালবামের মাধ্যমে প্রথমবারের মতো বিলবোর্ড ২০০-এর শীর্ষে পৌঁছান এবং ২০২৭ সালের গ্র্যামির পাঁচটি মনোনয়ন পান।"
+   ],
+   "addedAt": 1796544068924
+  },
+  {
+   "id": "n1bg18y2",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Amanda Seyfried Hosts Saturday Night Live with Musical Guest Don Toliver",
+   "title_bn": "স্যাটারডে নাইট লাইভ সঞ্চালনা করছেন অ্যামান্ডা সেফ্রিড, সংগীত পরিবেশনায় ডন টলিভার",
+   "source": "Billboard",
+   "date": "Dec 6, 2026",
+   "time": "7:00 AM",
+   "url": "https://www.billboard.com/culture/product-recommendations/watch-snl-2026-amanda-seyfried-don-toliver-live-online-free-1236394251/",
+   "image": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&h=512&crop=1",
+   "publishedAt": 1796518800000,
+   "en": [
+    "Saturday Night Live returned on December 5 with the seventh episode of its 52nd season.",
+    "Actress Amanda Seyfried hosted the episode, while rapper-singer Don Toliver served as the musical guest.",
+    "This broadcast marked the first time hosting for Seyfried and the first time performing on the show for Toliver.",
+    "The live sketch comedy show aired on NBC at 11:30 p.m. ET/PT and was also available to livestream on Peacock.",
+    "Cord-cutters could watch the episode online using streaming services with free trials like DirecTV, Fubo, and Hulu + Live TV."
+   ],
+   "bn": [
+    "৫ ডিসেম্বর 'স্যাটারডে নাইট লাইভ' তাদের ৫২তম মৌসুমের সপ্তম পর্ব নিয়ে ফিরে আসে।",
+    "এই পর্বে অভিনেত্রী অ্যামান্ডা সেফ্রিড সঞ্চালনা করেন এবং র‍্যাপার-গায়ক ডন টলিভার সংগীত পরিবেশন করেন।",
+    "এই সম্প্রচারের মাধ্যমে সেফ্রিডের সঞ্চালক হিসেবে এবং টলিভারের সংগীতশিল্পী হিসেবে এই অনুষ্ঠানে প্রথম অভিষেক হয়।",
+    "লাইভ কমেডি শোটি রাত ১১:৩০ টায় (ET/PT) এনবিসিতে সম্প্রচারিত হয় এবং পিককে লাইভস্ট্রিম করার সুযোগ ছিল।",
+    "ক্যাবল সংযোগ ছাড়া দর্শকরা DirecTV, Fubo এবং Hulu + Live TV-র মতো ফ্রি ট্রায়াল থাকা স্ট্রিমিং সার্ভিসের মাধ্যমে পর্বটি দেখতে পারতেন।"
+   ],
+   "addedAt": 1796544068924
+  },
+  {
+   "id": "ncc77wj",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Dunable Creates Guitars from Saint Vitus Bar Stage Wood",
+   "title_bn": "সেন্ট ভিটাস বারের মঞ্চের কাঠ দিয়ে গিটার তৈরি করল ডুনেবল",
+   "source": "Guitar World",
+   "date": "Dec 6, 2026",
+   "time": "2:00 AM",
+   "url": "https://www.guitarworld.com/gear/electric-guitars/dunable-saint-vitus-bar-the-music-zoo-stage-steps-guitars",
+   "image": "https://cdn.mos.cms.futurecdn.net/mwAy2xAp3W7MTrDRpFh63U-1920-80.jpg",
+   "publishedAt": 1796500800000,
+   "en": [
+    "Dunable and Music Zoo have partnered with New York underground metal venue Saint Vitus Bar to create a limited run of custom electric guitars.",
+    "The instruments feature pickguards crafted from the stage stairs of the venue's original location at 1120 Manhattan Avenue.",
+    "Legendary acts such as Nirvana, Megadeth, and Killing Joke had previously walked those stairs to perform at the bar.",
+    "After the original venue was closed in February 2024, co-founder Arty Shepherd collected the reclaimed wood and sent it to Dunable.",
+    "Six guitars were produced in total, with four models priced at $4,499 available exclusively from The Music Zoo."
+   ],
+   "bn": [
+    "নিউ ইয়র্কের আন্ডারগ্রাউন্ড মেটাল ভেন্যু সেন্ট ভিটাস বারের সাথে যৌথভাবে সীমিত সংস্করণের কাস্টম ইলেকট্রিক গিটার তৈরি করেছে ডুনেবল এবং মিউজিক জু।",
+    "এই বাদ্যযন্ত্রগুলোর পিকগার্ড তৈরি করা হয়েছে ১১২০ ম্যানহাটন অ্যাভিনিউতে অবস্থিত ভেন্যুটির মূল মঞ্চের সিঁড়ির কাঠ দিয়ে।",
+    "অতীতে নির্বাণ, মেগাডেথ এবং কিলিং জোকের মতো কিংবদন্তি ব্যান্ডগুলো ওই সিঁড়ি বেয়ে মঞ্চে গিয়ে গান পরিবেশন করেছিল।",
+    "২০২৪ সালের ফেব্রুয়ারিতে মূল ভেন্যুটি বন্ধ হয়ে যাওয়ার পর, এর সহ-প্রতিষ্ঠাতা আরটি শেফার্ড পুরনো কাঠগুলো সংগ্রহ করে ডুনেবলের কাছে পাঠান।",
+    "সব মিলিয়ে মোট ছয়টি গিটার তৈরি করা হয়েছিল, যার মধ্যে চারটি মডেল দ্য মিউজিক জু থেকে প্রতিটি ৪,৪৯৯ ডলারে বিক্রির জন্য রাখা হয়েছে।"
+   ],
+   "addedAt": 1796544068925
+  },
+  {
+   "id": "n1xfm0az",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Angus Young Reflects on Forming AC/DC and Sharing Guitars",
+   "title_bn": "এসি/ডিসি গঠন এবং গিটার ভাগাভাগি নিয়ে অ্যাঙ্গাস ইয়াংয়ের স্মৃতিচারণ",
+   "source": "Guitar World",
+   "date": "Dec 6, 2026",
+   "time": "2:00 AM",
+   "url": "https://www.guitarworld.com/artists/guitarists/angus-young-on-the-challenges-of-growing-up-and-forming-acdc-with-his-brother",
+   "image": "https://cdn.mos.cms.futurecdn.net/aYe3vthG4iH3wgTUNNesBh-1920-80.jpg",
+   "publishedAt": 1796500800000,
+   "en": [
+    "Brothers Malcolm and Angus Young formed the rock band AC/DC together in 1973 with a shared musical vision.",
+    "Angus described their childhood and working relationship as having normal sibling differences before they unified their craft.",
+    "In the band's early touring days, the brothers only had enough money to afford a single spare guitar between them.",
+    "To suit both of their playing styles, they modified a blonde Telecaster with a bridge humbucker and a neck Gretsch pickup.",
+    "If either broke a guitar string during a show, Angus used the humbucker while Malcolm switched to the Gretsch pickup."
+   ],
+   "bn": [
+    "১৯৭৩ সালে একই সাঙ্গীতিক ভাবনা নিয়ে ম্যালকম এবং অ্যাঙ্গাস ইয়াং দুই ভাই মিলে 'এসি/ডিসি' রক ব্যান্ড গঠন করেন।",
+    "অ্যাঙ্গাস জানান যে নিজেদের কাজ ঐক্যবদ্ধ করার আগে শৈশবে এবং পারস্পরিক সম্পর্কে ভাইদের সাধারণ মতভেদ ছিল।",
+    "ব্যান্ডের শুরুর দিকের সফরে দুই ভাইয়ের কাছে অতিরিক্ত মাত্র একটি গিটার কেনার মতো অর্থ ছিল।",
+    "তাদের উভয়ের বাজানোর ধরণের সাথে মানিয়ে নিতে তারা একটি ব্লন্ড টেলিকাস্টারে ব্রিজ হামবাকার এবং নেক গ্রেটশ পিকআপ যুক্ত করে রূপান্তর করেন।",
+    "অনুষ্ঠানের সময় কারও গিটারের তার ছিঁড়ে গেলে অ্যাঙ্গাস হামবাকার এবং ম্যালকম গ্রেটশ পিকআপ ব্যবহার করে সেটি বাজাতেন।"
+   ],
+   "addedAt": 1796544068925
+  },
+  {
+   "id": "naxmthd",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Mortal Kombat Co-Creator Shuts Down Reboot Rumors",
+   "title_bn": "মর্টাল কমব্যাট রিবুট করার গুঞ্জন নাকচ করলেন সহ-স্রষ্টা",
+   "source": "IGN",
+   "date": "Dec 6, 2026",
+   "time": "12:06 PM",
+   "url": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
+   "image": "https://assets-prd.ignimgs.com/2026/12/06/mortal-kombat-reboot-1796536993563.png",
+   "publishedAt": 1796537185000,
+   "en": [
+    "Mortal Kombat co-creator Ed Boon refuted rumors that the next game in the series will be another reboot.",
+    "In a social media post, Boon confirmed that the upcoming installment will serve as a continuation rather than a reset.",
+    "NetherRealm Studios previously launched Mortal Kombat 1 in 2023 as a franchise refresh.",
+    "The 2023 release has reached about 9.5 million copies sold, continuing to expand its player base.",
+    "There is currently no official release window or announcement date set for the next franchise installment."
+   ],
+   "bn": [
+    "মর্টাল কমব্যাট-এর সহ-স্রষ্টা Ed Boon এই সিরিজের পরবর্তী গেমটি আবার রিবুট হওয়ার গুঞ্জন উড়িয়ে দিয়েছেন।",
+    "সামাজিক যোগাযোগ মাধ্যমে এক পোস্টে Boon নিশ্চিত করেছেন যে আসন্ন কিস্তিটি নতুনভাবে শুরুর বদলে ধারাবাহিকতা রক্ষা করবে।",
+    "এর আগে ২০২৩ সালে ফ্র্যাঞ্চাইজির নতুন সূচনা হিসেবে Mortal Kombat 1 প্রকাশ করেছিল ডেভেলপার NetherRealm Studios।",
+    "২০২৩ সালের এই সংস্করণটির বিক্রির সংখ্যা প্রায় ৯৫ লাখে পৌঁছেছে এবং এখনও প্রচুর মানুষ এটি খেলছেন।",
+    "এই ফ্র্যাঞ্চাইজির পরবর্তী কিস্তির কোনো আনুষ্ঠানিক ঘোষণা বা মুক্তির নির্দিষ্ট সময় এখনো জানানো হয়নি।"
+   ],
+   "addedAt": 1796544097047
+  },
+  {
+   "id": "n17kgeiq",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Road House 2 Sets March 2027 Release on Prime Video",
+   "title_bn": "মার্চ ২০২৭-এ প্রাইম ভিডিওতে আসছে রোড হাউস ২",
+   "source": "IGN",
+   "date": "Dec 6, 2026",
+   "time": "6:31 AM",
+   "url": "https://www.ign.com/articles/road-house-2-release-date-set-for-march-2027-with-shirtless-jake-gyllenhaal-poster-ahead-of-first-trailer",
+   "image": "https://assets-prd.ignimgs.com/2026/12/06/road-house-2-release-date-1796516510589.png",
+   "publishedAt": 1796517119000,
+   "en": [
+    "Prime Video announced that Road House 2 will premiere on March 31, 2027.",
+    "The announcement was made at CCXP alongside the reveal of a new poster featuring star Jake Gyllenhaal.",
+    "The sequel follows the 2024 remake, which drew more than 50 million viewers in its first two weekends.",
+    "Ilya Naishuller took over directing duties after Doug Liman chose not to return for the sequel.",
+    "The story moves to locations such as Alaska and the Mediterranean as Gyllenhaal's character enters an underground fighting tournament."
+   ],
+   "bn": [
+    "Prime Video ঘোষণা করেছে যে Road House 2 আগামী ৩১ মার্চ ২০২৭ তারিখে মুক্তি পাবে।",
+    "CCXP অনুষ্ঠানে অভিনেতা Jake Gyllenhaal-এর একটি নতুন পোস্টার প্রকাশের পাশাপাশি এই তথ্য জানানো হয়।",
+    "এই সিক্যুয়েলটি ২০২৪ সালের রিমেকের পরবর্তী গল্প নিয়ে তৈরি, যা প্রথম দুই সপ্তাহান্তেই পাঁচ কোটির বেশি দর্শক পেয়েছিল।",
+    "Doug Liman দ্বিতীয় কিস্তিতে ফিরে না আসায় ছবিটির পরিচালনার দায়িত্ব নিয়েছেন Ilya Naishuller।",
+    "গল্পে Gyllenhaal-এর চরিত্র একটি আন্ডারগ্রাউন্ড লড়াইয়ের প্রতিযোগিতায় জড়িয়ে পড়লে পটভূমি আলাস্কা ও ভূমধ্যসাগরের মতো স্থানে স্থানান্তরিত হয়।"
+   ],
+   "addedAt": 1796544097048
+  },
+  {
+   "id": "n3c3xf2",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Winners Announced for 42nd Annual IDA Documentary Awards",
+   "title_bn": "৪২তম বার্ষিক আইডিএ ডকুমেন্টারি অ্যাওয়ার্ডসের বিজয়ীদের তালিকা প্রকাশ",
+   "source": "Variety",
+   "date": "Dec 6, 2026",
+   "time": "6:02 AM",
+   "url": "https://variety.com/2026/film/news/2026-international-documentary-association-award-winners-1236966750/",
+   "image": "https://variety.com/wp-content/uploads/2026/11/Concrete-Land-family.jpg",
+   "publishedAt": 1796515334000,
+   "en": [
+    "The International Documentary Association held its 42nd Annual IDA Documentary Awards at The Ebell in Los Angeles.",
+    "Asmahan Bkerat's Concrete Land won the award for best feature documentary.",
+    "The best short documentary award went to Fruits of Despair, directed by Nima Nassaj.",
+    "Mehrdad Oskouei and Soraya Akhlaghi won best director for A Fox Under a Pink Moon.",
+    "The competition saw 650 total entries across all categories, with nominees representing 32 different countries."
+   ],
+   "bn": [
+    "লস অ্যাঞ্জেলেসের The Ebell-এ International Documentary Association তাদের ৪২তম বার্ষিক ডকুমেন্টারি পুরস্কার বিতরণী অনুষ্ঠানের আয়োজন করে।",
+    "সেরা ফিচার ডকুমেন্টারি বিভাগে পুরস্কার জিতেছে Asmahan Bkerat পরিচালিত Concrete Land।",
+    "Nima Nassaj পরিচালিত Fruits of Despair ছবিটি সেরা স্বল্পদৈর্ঘ্য ডকুমেন্টারির খেতাব অর্জন করেছে।",
+    "A Fox Under a Pink Moon চলচ্চিত্রের জন্য Mehrdad Oskouei এবং Soraya Akhlaghi যৌথভাবে সেরা পরিচালকের পুরস্কার পেয়েছেন।",
+    "পুরস্কারের সব বিভাগ মিলিয়ে মোট ৬৫০টি কাজ জমা পড়েছিল, যার মধ্যে ৩২টি দেশের চলচ্চিত্র মনোনীত হয়।"
+   ],
+   "addedAt": 1796544097048
+  },
+  {
+   "id": "n1dzx1j4",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Jesse Eisenberg Discusses Celebrity Authenticity and New Film",
+   "title_bn": "তারকাখ্যাতি ও নতুন চলচ্চিত্র নিয়ে খোলামেলা কথা বললেন জেসি আইজেনবার্গ",
+   "source": "Variety",
+   "date": "Dec 6, 2026",
+   "time": "4:35 AM",
+   "url": "https://variety.com/2026/film/news/jesse-eisenberg-utter-blowhard-actor-famous-wrong-reasons-1236966732/",
+   "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2307585787.jpg",
+   "publishedAt": 1796510103000,
+   "en": [
+    "In a video interview with The New York Times, Jesse Eisenberg discussed his past experiences acting alongside famous people.",
+    "He recalled working on a movie with an unnamed actor whom he described as a complete blowhard who exists on a moral high horse.",
+    "Eisenberg expressed concern over public perception, noting that his biggest fear is becoming like that person.",
+    "The conversation comes as Eisenberg promotes his third directorial feature, The Debut, which stars Julianne Moore.",
+    "The Debut earned five Critics Choice Awards nominations along with an Independent Spirit Awards nod for best screenplay."
+   ],
+   "bn": [
+    "The New York Times-এর সাথে একটি ভিডিও সাক্ষাৎকারে Jesse Eisenberg বিখ্যাত তারকাদের সাথে অভিনয়ের অভিজ্ঞতা নিয়ে কথা বলেছেন।",
+    "তিনি অতীতে এমন এক পরিচয়হীন সহ-অভিনেতার সাথে কাজের স্মৃতিচারণ করেন, যাকে তিনি নীতিবাগিশ এবং চরম দাম্ভিক বলে বর্ণনা করেছেন।",
+    "জনসাধারণের তারকাদের মূল্যায়নের ধরন নিয়ে উদ্বেগ প্রকাশ করে Eisenberg জানান যে, সেই ব্যক্তির মতো হয়ে ওঠাই তার সবচেয়ে বড় ভয়।",
+    "Julianne Moore অভিনীত নিজের পরিচালিত তৃতীয় চলচ্চিত্র The Debut-এর প্রচারের অংশ হিসেবে তিনি এই আলোচনা করেন।",
+    "The Debut ছবিটি পাঁচটি Critics Choice Awards মনোনয়নের পাশাপাশি সেরা চিত্রনাট্যের জন্য Spirit Awards মনোনয়ন অর্জন করেছে।"
+   ],
+   "addedAt": 1796544097048
+  },
+  {
+   "id": "n6ghtjt",
+   "category": "Space & Travel",
+   "fallbackKind": "space",
+   "title_en": "Parker Solar Probe Captures Sounds of the Solar Wind",
+   "title_bn": "সৌর বাতাসের শব্দ ধারণ করল পার্কার সোলার প্রোব",
+   "source": "NASA",
+   "date": "Dec 6, 2026",
+   "time": "11:05 AM",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip",
+   "publishedAt": 1796533500000,
+   "en": [
+    "A stream of fast-moving particles blows outward from the Sun to form the solar wind.",
+    "Although space transmits sound poorly, data on particle impacts and variable fields from NASA's Parker Solar Probe have been translated into sound.",
+    "The video's audio includes plasma oscillations, whistler mode waves, and dispersive chirping waves.",
+    "A time-lapse visual track shows the view beside the probe's sun shield, where Earth, Jupiter, Mercury, and Venus appear in succession.",
+    "The solar wind near Mercury is surprisingly different from that near Earth, and studies are underway to understand these differences."
+   ],
+   "bn": [
+    "সৌর বাতাস তৈরি করতে সূর্য থেকে দ্রুতগতির কণার একটি প্রবাহ বাইরের দিকে প্রবাহিত হয়।",
+    "মহাকাশে শব্দ ভালোভাবে চলাচল করতে না পারলেও, নাসার Parker Solar Probe থেকে প্রাপ্ত কণার আঘাত এবং পরিবর্তনশীল ক্ষেত্রের তথ্যকে শব্দে রূপান্তর করা হয়েছে।",
+    "ভিডিওটির অডিওতে প্লাজমা দোলন, হুইসলার মোড তরঙ্গ এবং ডিসপারসিভ চির্পিং তরঙ্গ অন্তর্ভুক্ত রয়েছে।",
+    "একটি টাইম-ল্যাপস দৃশ্যে মহাকাশযানের সান শিল্ডের পাশের দৃশ্য দেখা যায়, যেখানে পর্যায়ক্রমে পৃথিবী, বৃহস্পতি, বুধ এবং শুক্র গ্রহ দৃশ্যমান হয়।",
+    "বুধ গ্রহের কাছের সৌর বাতাস পৃথিবীর কাছের সৌর বাতাসের চেয়ে আশ্চর্যজনকভাবে আলাদা, এবং এই পার্থক্যগুলো বোঝার জন্য গবেষণা চলছে।"
+   ],
+   "addedAt": 1796544203401
+  },
+  {
+   "id": "n1f691g0",
+   "category": "Space & Travel",
+   "fallbackKind": "space",
+   "title_en": "SpaceX Launches Classified Reconnaissance Satellites for NRO",
+   "title_bn": "এনআরওর জন্য গোপন নজরদারি উপগ্রহ উৎক্ষেপণ করল স্পেসএক্স",
+   "source": "Space.com",
+   "date": "Dec 6, 2026",
+   "time": "8:37 AM",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+   "image": "https://cdn.mos.cms.futurecdn.net/mFhi4MCprH67dY3kWmDxzL-1920-80.jpg",
+   "publishedAt": 1796524677000,
+   "en": [
+    "SpaceX launched the NROL-132 mission carrying classified satellites for the U.S. National Reconnaissance Office on December 5.",
+    "A Falcon 9 rocket lifted off from Vandenberg Space Force Base in California to place the reconnaissance satellites into low Earth orbit.",
+    "The rocket's first stage completed its 21st flight and landed on the droneship \"Of Course I Still Love You\" in the Pacific Ocean.",
+    "The mission is part of the agency's proliferated architecture network developed by SpaceX and Northrop Grumman to expand surveillance capabilities.",
+    "The National Reconnaissance Office has not disclosed the number of satellites aboard the launch or details regarding their onboard technologies."
+   ],
+   "bn": [
+    "৫ ডিসেম্বর স্পেসএক্স মার্কিন National Reconnaissance Office-এর জন্য গোপন উপগ্রহ বহনকারী NROL-132 মিশন উৎক্ষেপণ করেছে।",
+    "নজরদারি উপগ্রহগুলোকে পৃথিবীর নিম্ন কক্ষপথে পৌঁছে দিতে ক্যালিফোর্নিয়ার Vandenberg Space Force Base থেকে একটি Falcon 9 রকেট উড্ডয়ন করে।",
+    "রকেটের প্রথম পর্যায়টি তার ২১তম ফ্লাইট সম্পন্ন করে প্রশান্ত মহাসাগরে \"Of Course I Still Love You\" ড্রোনশিপে অবতরণ করে।",
+    "এই মিশনটি নজরদারি ক্ষমতা বাড়াতে SpaceX এবং Northrop Grumman দ্বারা নির্মিত সংস্থার প্রলিফারেটেড আর্কিটেকচার নেটওয়ার্কের অংশ।",
+    "National Reconnaissance Office এই উৎক্ষেপণে থাকা উপগ্রহের সংখ্যা বা এগুলোর প্রযুক্তির বিস্তারিত প্রকাশ করেনি।"
+   ],
+   "addedAt": 1796544203401
+  },
+  {
+   "id": "n1vz4bro",
+   "category": "Space & Travel",
+   "fallbackKind": "space",
+   "title_en": "Remembering Orion's First Uncrewed Test Flight in 2014",
+   "title_bn": "২০১৪ সালে ওরায়নের প্রথম ক্রুবিহীন পরীক্ষামূলক ফ্লাইটের স্মৃতি",
+   "source": "Space.com",
+   "date": "Dec 5, 2026",
+   "time": "9:50 PM",
+   "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
+   "image": "https://cdn.mos.cms.futurecdn.net/hKcVb3g4zwyUkFRWXnz8ZL-1920-80.jpg",
+   "publishedAt": 1796485833000,
+   "en": [
+    "NASA's Orion space capsule launched on its first uncrewed test flight from Cape Canaveral on December 5, 2014.",
+    "The spacecraft lifted off aboard a Delta IV Heavy rocket and splashed down in the Pacific Ocean four and a half hours later.",
+    "The mission allowed NASA to test Orion's critical components, including its heat shield, parachutes, and on-board computers.",
+    "Orion later completed an uncrewed flight around the moon on the Artemis I mission using the Space Launch System rocket.",
+    "On April 10, 2026, four crew members on Artemis II traveled farther into space than any previous crew during a 10-day mission."
+   ],
+   "bn": [
+    "২০১৪ সালের ৫ ডিসেম্বর কেপ ক্যানাভেরাল থেকে নাসার Orion মহাকাশ ক্যাপসুল তার প্রথম ক্রুবিহীন পরীক্ষামূলক ফ্লাইটে উৎক্ষেপণ করা হয়।",
+    "মহাকাশযানটি একটি Delta IV Heavy রকেটে চড়ে উড্ডয়ন করে এবং সাড়ে চার ঘণ্টা পর প্রশান্ত মহাসাগরে অবতরণ করে।",
+    "এই মিশনটি নাসাকে ওরায়নের তাপ ঢাল, প্যারাসুট এবং অন-বোর্ড কম্পিউটারসহ গুরুত্বপূর্ণ উপাদানগুলো পরীক্ষা করার সুযোগ দেয়।",
+    "পরবর্তীতে Orion মহাকাশযানটি Space Launch System রকেটের মাধ্যমে Artemis I মিশনে চাঁদের চারপাশে একটি ক্রুবিহীন যাত্রা সম্পন্ন করে।",
+    "২০২৬ সালের ১০ এপ্রিল Artemis II মিশনের চারজন ক্রু সদস্য একটি ১০ দিনের মিশনে পূর্ববর্তী যেকোনো ক্রুর চেয়ে মহাকাশের আরও গভীরে ভ্রমণ করেন।"
+   ],
+   "addedAt": 1796544203401
+  },
   {
    "id": "n1aucr42",
    "category": "AI & Tech",
