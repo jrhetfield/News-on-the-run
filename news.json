@@ -1,6 +1,342 @@
 {
- "updated": "2026-12-13T13:52:58.876Z",
+ "updated": "2026-12-14T14:52:26.480Z",
  "stories": [
+  {
+   "id": "n18kwamb",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "John Ternus Discusses Siri AI and Apple Strategy",
+   "title_bn": "Siri AI এবং অ্যাপলের কৌশল নিয়ে জন টার্নাসের বক্তব্য",
+   "source": "9to5Mac",
+   "date": "Dec 14, 2026",
+   "time": "8:41 PM",
+   "url": "https://9to5mac.com/2026/12/14/john-ternus-highlights-two-things-he-uses-siri-ai-for/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-apple-park-rainbow.jpg?quality=82&strip=all&w=1600",
+   "publishedAt": 1797259292000,
+   "en": [
+    "Apple executive John Ternus appeared on the German OMR Podcast to discuss the company's role in AI.",
+    "He stated that Apple focuses on using AI to build products and features that people love.",
+    "Ternus shared that he personally uses Siri AI multiple times a day to search for photos and messages on his phone.",
+    "He also relies on visual intelligence, recently using it to turn on a hotel room coffee machine.",
+    "In addition, Ternus confirmed that he uses AI tools from outside Apple and wants Apple devices to support all forms of AI."
+   ],
+   "bn": [
+    "অ্যাপলের জন টার্নাস কৃত্রিম বুদ্ধিমত্তায় কোম্পানির ভূমিকা নিয়ে আলোচনা করতে জার্মান OMR পডকাস্টে অংশ নিয়েছিলেন।",
+    "তিনি বলেন যে অ্যাপল এমন ফিচার ও পণ্য তৈরিতে এআই ব্যবহারে মনোযোগ দেয় যা মানুষ পছন্দ করে।",
+    "টার্নাস জানান যে তিনি ফোনে ছবি ও বার্তা খুঁজতে দিনে বহুবার Siri AI ব্যবহার করেন।",
+    "তিনি ভিজ্যুয়াল ইন্টেলিজেন্সও ব্যবহার করেন, যা দিয়ে সম্প্রতি হোটেলের কফি মেশিন চালু করেছিলেন।",
+    "এছাড়া টার্নাস নিশ্চিত করেন যে তিনি অ্যাপলের বাইরের এআই টুলও ব্যবহার করেন এবং অ্যাপল ডিভাইসগুলোকে সব ধরনের এআইয়ের জন্য সেরা করতে চান।"
+   ],
+   "addedAt": 1797259502251
+  },
+  {
+   "id": "nc0igq8",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "Holiday Deals Discount Beats Headphones and Speakers",
+   "title_bn": "Beats হেডফোন ও স্পিকারে ছুটির মৌসুমের মূল্যছাড়",
+   "source": "9to5Mac",
+   "date": "Dec 14, 2026",
+   "time": "8:34 PM",
+   "url": "https://9to5mac.com/2026/12/14/holiday-beats-sale-up-to-50-off-studio-pro-beats-360-pill-more/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/06/beats-pill-launch0005.jpg?quality=82&strip=all&w=1600",
+   "publishedAt": 1797258897000,
+   "en": [
+    "A holiday Beats sale is offering discounts across several headphone and speaker models.",
+    "The new Beats 360 ANC headphones are available at a return to their all-time low price with a 100 dollar discount.",
+    "Beats Studio Pro headphones are featured with a 50 percent price cut during the promotion.",
+    "The latest Beats Pill Bluetooth speaker includes built-in Find My tracking and is currently discounted by 50 dollars.",
+    "Workout earbuds like the heart-rate sensing Powerbeats Pro 2 are also available at a 70 dollar markdown."
+   ],
+   "bn": [
+    "ছুটির মৌসুম উপলক্ষে আয়োজিত Beats সেল বিভিন্ন হেডফোন ও স্পিকার মডেলে ছাড় দিচ্ছে।",
+    "নতুন Beats 360 ANC হেডফোন ১০০ ডলার ছাড়ে তাদের সর্বনিম্ন মূল্যে ফিরে এসেছে।",
+    "এই অফারে Beats Studio Pro হেডফোনে ৫০ শতাংশ মূল্যছাড় দেওয়া হচ্ছে।",
+    "বিল্ট-ইন Find My ট্র্যাকিং সুবিধাযুক্ত লেটেস্ট Beats Pill ব্লুটুথ স্পিকারে বর্তমানে ৫০ ডলার ছাড় রয়েছে।",
+    "হার্ট-রেট সেন্সিং ক্ষমতাসম্পন্ন Powerbeats Pro 2 এর মতো ওয়ার্কআউট বাডগুলোতেও ৭০ ডলার ছাড় মিলছে।"
+   ],
+   "addedAt": 1797259502251
+  },
+  {
+   "id": "n1v5qvxl",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "Spirit Airlines Workers Oppose Data Sale to Google",
+   "title_bn": "Google-এর কাছে ডেটা বিক্রির বিরোধিতা করছেন Spirit Airlines-এর কর্মীরা",
+   "source": "Ars Technica",
+   "date": "Dec 14, 2026",
+   "time": "6:00 PM",
+   "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
+   "publishedAt": 1797249659000,
+   "en": [
+    "Google offered 10 million dollars to purchase the corporate data of bankrupt Spirit Airlines to train AI models.",
+    "The corporate data includes workplace emails, messages, and employee personnel records.",
+    "Transport workers, including pilots and flight attendants, opposed the sale prior to scheduled court approval.",
+    "Employees argued that selling the data would expose confidential health, payroll, and incident records without their consent.",
+    "Pilots also warned that air travel safety could be threatened if incident reports are no longer kept confidential."
+   ],
+   "bn": [
+    "এআই মডেল প্রশিক্ষণের জন্য দেউলিয়া ঘোষিত Spirit Airlines-এর করপোরেট ডেটা কিনতে ১০ মিলিয়ন ডলার প্রস্তাব করেছে Google।",
+    "এই করপোরেট তথ্যের মধ্যে কর্মক্ষেত্রের ইমেইল, বার্তা এবং কর্মীদের ব্যক্তিগত নথি অন্তর্ভুক্ত রয়েছে।",
+    "পাইলট ও ফ্লাইট অ্যাটেনডেন্টসহ পরিবহন কর্মীরা আদালতের অনুমোদনের আগেই এই বিক্রির বিরোধিতা করেন।",
+    "কর্মীরা যুক্তি দেন যে এই ডেটা বিক্রি করলে তাদের সম্মতি ছাড়াই স্বাস্থ্য, বেতন ও ঘটনার গোপনীয় তথ্য উন্মুক্ত হয়ে পড়বে।",
+    "পাইলটরা আরও সতর্ক করেছেন যে ঘটনার প্রতিবেদন গোপন না থাকলে বিমান ভ্রমণের নিরাপত্তা হুমকির মুখে পড়তে পারে।"
+   ],
+   "addedAt": 1797259502251
+  },
+  {
+   "id": "n1q0gjef",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "Notable Video Game Releases of 2026",
+   "title_bn": "২০২৬ সালের উল্লেখযোগ্য কিছু ভিডিও গেম",
+   "source": "The Verge",
+   "date": "Dec 14, 2026",
+   "time": "6:00 PM",
+   "url": "https://www.theverge.com/entertainment/1048609/best-games-2026",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VIDEO-GAMES.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "publishedAt": 1797249600000,
+   "en": [
+    "Grand Theft Auto VI became the most anticipated video game release of 2026.",
+    "The gaming industry continued releasing new titles despite rising hardware costs and struggles with live-service games.",
+    "House House developed Big Walk, a cooperative puzzle game centered on proximity voice chat.",
+    "A notable section of Big Walk removes voice chat, forcing players to communicate by pointing and jumping.",
+    "Remedy made bold creative choices with its Control sequel, Resonant, which features a new Manhattan setting and a different combat style."
+   ],
+   "bn": [
+    "Grand Theft Auto VI ছিল ২০২৬ সালের সবচেয়ে প্রতীক্ষিত ভিডিও গেমের মুক্তি।",
+    "হার্ডওয়্যারের বাড়তি দাম এবং লাইভ-সার্ভিস গেমের সংকট সত্ত্বেও গেমিং শিল্পে নতুন গেম প্রকাশিত হয়েছিল।",
+    "House House তৈরি করেছে Big Walk, যা প্রক্সিমিটি ভয়েস চ্যাটের ওপর ভিত্তি করে তৈরি একটি সমবায়ভিত্তিক ধাঁধার গেম।",
+    "Big Walk গেমের একটি স্মরণীয় অংশে ভয়েস চ্যাট সরিয়ে দেওয়া হয়, ফলে খেলোয়াড়দের লাফিয়ে ও ইশারা করে যোগাযোগ করতে হয়।",
+    "Remedy তাদের Control সিক্যুয়েল Resonant-এ সাহসী পরিবর্তন এনেছে, যেখানে ম্যানহাটনের নতুন পরিবেশ ও ভিন্ন লড়াইয়ের ধরন যুক্ত রয়েছে।"
+   ],
+   "addedAt": 1797259502251
+  },
+  {
+   "id": "n1hmtr5x",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Billboard Podcast Reflects on Music in 2026",
+   "title_bn": "২০২৬ সালের সঙ্গীত নিয়ে বিলবোর্ডের পডকাস্ট",
+   "source": "Billboard",
+   "date": "Dec 14, 2026",
+   "time": "8:41 PM",
+   "url": "https://www.billboard.com/video/biggest-music-business-stories-2026-on-the-record/",
+   "image": "https://www.billboard.com/wp-content/uploads/2026/12/OTRNews_2026_horizontal_thumb.png?w=1024",
+   "publishedAt": 1797259303000,
+   "en": [
+    "Kristin Robinson hosted a bonus episode of the Billboard On The Record podcast.",
+    "The episode looked back at the biggest music industry stories of 2026.",
+    "The year was marked by consolidation, live music events, and a flood of AI music on streaming platforms.",
+    "Robinson brought on colleagues specializing in legal matters, live music, finance, and record labels.",
+    "She also began a conversation with Rachel Scharf about the year's top legal music story."
+   ],
+   "bn": [
+    "বিলবোর্ড অন দ্য রেকর্ড পডকাস্টের একটি বিশেষ পর্ব সঞ্চালনা করেছেন ক্রিস্টিন রবিনসন।",
+    "এই পর্বে ২০২৬ সালের সঙ্গীত শিল্পের সবচেয়ে বড় খবরগুলো নিয়ে আলোচনা করা হয়েছে।",
+    "বছরটিতে বিভিন্ন প্রতিষ্ঠানের একত্রীকরণ, সরাসরি সঙ্গীতানুষ্ঠান এবং স্ট্রিমিংয়ে এআই সঙ্গীতের ব্যাপক প্রবেশ দেখা গেছে।",
+    "রবিনসন আইন, লাইভ সঙ্গীত, অর্থ এবং রেকর্ড লেবেল বিষয়ক বিশেষজ্ঞ সহকর্মীদের অনুষ্ঠানে এনেছেন।",
+    "তিনি বছরের সেরা আইনি সঙ্গীত সংক্রান্ত ঘটনা নিয়ে র‍্যাচেল শার্ফের সাথেও আলোচনা শুরু করেন।"
+   ],
+   "addedAt": 1797259789105
+  },
+  {
+   "id": "nju2vzz",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Kansas City Chiefs Mark Travis Kelce's 13th Milestone Season",
+   "title_bn": "ট্রেভিস কেলসির ১৩তম মাইলফলক উদযাপন করল কানসাস সিটি চিফস",
+   "source": "Billboard",
+   "date": "Dec 14, 2026",
+   "time": "8:09 PM",
+   "url": "https://www.billboard.com/music/music-news/chiefs-celebrate-travis-kelce-13-season-record-swift-bday-1236405828/",
+   "image": "https://www.billboard.com/wp-content/uploads/2026/12/deen-castronovo-journey-music-midtown-2013-billboard-1800.jpg?w=237&h=147&crop=1",
+   "publishedAt": 1797257351000,
+   "en": [
+    "The Kansas City Chiefs lost to the Cincinnati Bengals by a score of 30-20 on Sunday.",
+    "Despite the defeat, tight end Travis Kelce recorded seven catches for 100 yards.",
+    "The Chiefs shared a post congratulating Kelce on his 13th straight season with at least 50 receptions.",
+    "The social media message made a nod to number 13, which is the favorite number of Kelce's wife, Taylor Swift.",
+    "Swift shared a throwback photo on her Instagram Story thanking fans for their birthday wishes."
+   ],
+   "bn": [
+    "রবিবার সিনসিনাটি বেঙ্গলসের কাছে ৩০-২০ স্কোরে পরাজিত হয়েছে কানসাস সিটি চিফস।",
+    "হার সত্ত্বেও দলটির টাইট এন্ড ট্রেভিস কেলসি ১০০ গজ পাড়ি দিয়ে সাতটি ক্যাচ ধরেন।",
+    "টানা ১৩টি মৌসুমে কমপক্ষে ৫০টি ক্যাচ ধরার মাইলফলক অর্জনের জন্য কেলসিকে অভিনন্দন জানিয়ে একটি পোস্ট দিয়েছে চিফস।",
+    "সামাজিক মাধ্যমের এই পোস্টটিতে ১৩ সংখ্যাটি তুলে ধরা হয়, যা কেলসির স্ত্রী টেইলর সুইফটের প্রিয় সংখ্যা।",
+    "সুইফট তার ইনস্টাগ্রাম স্টোরিতে একটি পুরোনো ছবি পোস্ট করে জন্মদিনের শুভেচ্ছার জন্য ভক্তদের ধন্যবাদ জানান।"
+   ],
+   "addedAt": 1797259789105
+  },
+  {
+   "id": "njqtpsl",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "David Bowie to Receive Inaugural Global Limelight Award",
+   "title_bn": "উদ্বোধনী গ্লোবাল লাইমলাইট পুরস্কার পাচ্ছেন ডেভিড বোয়ি",
+   "source": "Rolling Stone",
+   "date": "Dec 14, 2026",
+   "time": "8:00 PM",
+   "url": "https://www.rollingstone.com/music/music-news/david-bowie-receive-un-inaugural-global-limelight-award-1235674760/",
+   "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-591658228.jpg?w=1600&h=900&crop=1",
+   "publishedAt": 1797256800000,
+   "en": [
+    "David Bowie will posthumously receive the inaugural Global Limelight Award.",
+    "The honor is presented by the United Nations Department of Global Communications.",
+    "The presentation ceremony is scheduled to take place in New York City on January 8, 2027.",
+    "The award recognizes Bowie's benefit concerts and his lasting global cultural influence.",
+    "The artist's estate also previously announced Bowie80, a yearlong celebration planned for 2027."
+   ],
+   "bn": [
+    "মরণোত্তর উদ্বোধনী গ্লোবাল লাইমলাইট পুরস্কার পেতে যাচ্ছেন ডেভিড বোয়ি।",
+    "এই সম্মাননাটি প্রদান করছে জাতিসংঘের ডিপার্টমেন্ট অব গ্লোবাল কমিউনিকেশন্স।",
+    "পুরস্কার প্রদান অনুষ্ঠানটি ২০২৭ সালের ৮ জানুয়ারি নিউ ইয়র্ক সিটিতে অনুষ্ঠিত হওয়ার কথা রয়েছে।",
+    "পুরস্কারটি বোয়ির দাতব্য কনসার্ট এবং তার দীর্ঘস্থায়ী বিশ্বব্যাপী সাংস্কৃতিক প্রভাবকে স্বীকৃতি দেয়।",
+    "শিল্পীর এস্টেট ২০২৭ সালের জন্য বছরব্যাপী বোয়ি৮০ উদযাপনের ঘোষণাও আগেই দিয়েছে।"
+   ],
+   "addedAt": 1797259789105
+  },
+  {
+   "id": "n2zr2hy",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Steve Vai Makes Surprise Appearance at Halo Fest",
+   "title_bn": "হ্যালো ফেস্টে সারপ্রাইজ পারফর্ম করলেন স্টিভ ভাই",
+   "source": "Guitar World",
+   "date": "Dec 14, 2026",
+   "time": "6:53 PM",
+   "url": "https://www.guitarworld.com/artists/guitarists/steve-vai-halo-fest-2026",
+   "image": "https://cdn.mos.cms.futurecdn.net/bz8LFyZqUFUXfUwTVjZbuK-1920-80.jpg",
+   "publishedAt": 1797252798000,
+   "en": [
+    "Steve Vai made an unannounced appearance at Halo Fest alongside the Seattle Symphony Orchestra.",
+    "The event at Benaroya Hall celebrated the 25th anniversary of the Halo franchise.",
+    "Vai performed lead lines on his limited Ibanez PIA77BON2 guitar.",
+    "He originally played guitar solos on the Halo 2 soundtrack alongside Nile Rodgers in 2004.",
+    "The colorway of the instrument he played matched the cover artwork of the Halo 2 game."
+   ],
+   "bn": [
+    "হ্যালো ফেস্টে সিয়াটল সিম্ফনি অর্কেস্ট্রার সাথে আকস্মিক উপস্থিতি নিয়ে হাজির হন স্টিভ ভাই।",
+    "বেনারোয়া হলের এই অনুষ্ঠানটি হ্যালো ফ্র্যাঞ্চাইজির ২৫তম বার্ষিকী উদযাপন করেছে।",
+    "ভাই তার লিমিটেড এডিশনের আইবানেজ PIA77BON2 গিটার দিয়ে একক সুর পরিবেশন করেন।",
+    "তিনি মূলত ২০০৪ সালে নীল রজার্সের সাথে হ্যালো ২ সাউন্ডট্র্যাকে গিটার সোলো বাজিয়েছিলেন।",
+    "তিনি যে বাদ্যযন্ত্রটি বাজিয়েছিলেন তার রঙের নকশা হ্যালো ২ গেমের কভার আর্টের সাথে মিল রেখে তৈরি।"
+   ],
+   "addedAt": 1797259789105
+  },
+  {
+   "id": "nuwqng9",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "AMC Theatres Reports Record Advance Ticket Sales",
+   "title_bn": "রেকর্ড অগ্রিম টিকিট বিক্রির কথা জানাল AMC Theatres",
+   "source": "The Hollywood Reporter",
+   "date": "Dec 14, 2026",
+   "time": "8:48 PM",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/amc-theatres-100-million-advance-sales-1236775888/",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2309068657_crop_2000x1127.png?w=1440&h=810&crop=1",
+   "publishedAt": 1797259693000,
+   "en": [
+    "AMC Theatres announced that Marvel's Avengers: Doomsday and Dune: Part Three have earned a combined 100 million dollars in advance ticket sales.",
+    "The films are scheduled to face off in cinemas on December 18.",
+    "CEO Adam Aron called the figure a record advance ticket sales milestone for AMC locations in the U.S. and Odeon Cinemas abroad.",
+    "To handle the high demand, AMC plans to run 24-hour showtimes at 60 locations and increase theater staffing.",
+    "Tracking suggests Dune: Part Three may open around 100 million dollars, while Avengers: Doomsday could reach 400 million dollars."
+   ],
+   "bn": [
+    "AMC Theatres জানিয়েছে যে Marvel-এর Avengers: Doomsday এবং Dune: Part Three যৌথভাবে অগ্রিম টিকিট বিক্রি থেকে ১০০ মিলিয়ন ডলার আয় করেছে।",
+    "চলচ্চিত্র দুটি ১৮ ডিসেম্বর প্রেক্ষাগৃহে মুক্তি পেতে যাচ্ছে।",
+    "সিইও Adam Aron এই পরিমাণকে মার্কিন যুক্তরাষ্ট্রে AMC-এর প্রেক্ষাগৃহ এবং বিদেশে Odeon Cinemas-এর জন্য রেকর্ড অগ্রিম টিকিট বিক্রির মাইলফলক বলে অভিহিত করেছেন।",
+    "বিপুল চাহিদা সামাল দিতে AMC ৬০টি স্থানে ২৪ ঘণ্টা প্রদর্শনী চালানোর এবং প্রেক্ষাগৃহে কর্মী বাড়ানোর পরিকল্পনা করেছে।",
+    "পূর্বাভাস অনুসারে Dune: Part Three প্রায় ১০০ মিলিয়ন ডলার এবং Avengers: Doomsday প্রায় ৪০০ মিলিয়ন ডলার আয় দিয়ে যাত্রা শুরু করতে পারে।"
+   ],
+   "addedAt": 1797259926668
+  },
+  {
+   "id": "n1hn6h4q",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Larian Studios Sets Divinity Gameplay Reveal for 2027",
+   "title_bn": "২০২৭ সালে Divinity-র গেমপ্লে উন্মোচনের ঘোষণা দিল Larian Studios",
+   "source": "Eurogamer",
+   "date": "Dec 14, 2026",
+   "time": "8:47 PM",
+   "url": "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027",
+   "image": "https://assetsio.gnwcdn.com/Divinity-header-natasia.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "publishedAt": 1797259620000,
+   "en": [
+    "Larian Studios announced that the debut gameplay for its next turn-based RPG, Divinity, will be shown in April 2027.",
+    "The reveal will take place at PAX East in Boston on April 22, 2027, featuring over an hour of live gameplay.",
+    "The game was initially unveiled during The Game Awards 2025.",
+    "After facing backlash regarding the use of generative AI in early concept work, Larian committed not to use gen-AI for Divinity concept art.",
+    "CEO Swen Vincke stated that the game will offer extensive narrative choices that make Baldur's Gate 3 look linear by comparison."
+   ],
+   "bn": [
+    "Larian Studios ঘোষণা করেছে যে তাদের পরবর্তী টার্ন-ভিত্তিক RPG গেম Divinity-র প্রথম গেমপ্লে ২০২৭ সালের এপ্রিলে দেখানো হবে।",
+    "২০২৭ সালের ২২ এপ্রিল বোস্টনের PAX East অনুষ্ঠানে এক ঘণ্টারও বেশি সময় ধরে সরাসরি গেমপ্লে প্রদর্শনের মাধ্যমে এই উন্মোচন ঘটবে।",
+    "গেমটি প্রাথমিকভাবে The Game Awards 2025-এ প্রথম প্রকাশ্যে আনা হয়েছিল।",
+    "প্রাথমিক কনসেপ্টের কাজে জেনারেটিভ এআই ব্যবহারের কারণে সমালোচনার মুখে পড়ার পর Larian প্রতিশ্রুতি দিয়েছে যে Divinity-র কনসেপ্ট আর্টে কোনো জেন-এআই ব্যবহার করা হবে না।",
+    "সিইও Swen Vincke জানিয়েছেন যে গেমটিতে এত ব্যাপক বর্ণনামূলক পছন্দ থাকবে যা Baldur's Gate 3-কে তুলনামূলকভাবে রৈখিক মনে করাবে।"
+   ],
+   "addedAt": 1797259926668
+  },
+  {
+   "id": "n4so334",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Remedy Entertainment Reflects on Control Resonant and Studio Growth",
+   "title_bn": "Control Resonant এবং স্টুডিওর অগ্রগতি নিয়ে কথা বলল Remedy Entertainment",
+   "source": "Eurogamer",
+   "date": "Dec 14, 2026",
+   "time": "8:26 PM",
+   "url": "https://www.eurogamer.net/next-remedy-game-unlike-control-resonant",
+   "image": "https://assetsio.gnwcdn.com/control-resonant-upside-down-new-york-shot-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "publishedAt": 1797258370000,
+   "en": [
+    "Control Resonant game director Mikael Kasurinen explained that Remedy Entertainment tailors its gameplay styles to fit the story of each project.",
+    "While the original Control was a third-person shooter, its sequel Resonant has shifted into a third-person melee action game.",
+    "Control Resonant has become Remedy's fastest-selling title, selling over one million copies in less than a month.",
+    "The successful launch drove Remedy's revenue up by 226 percent during its release quarter.",
+    "The studio is currently developing multiple projects, with a remake of Max Payne 1 & 2 expected to be next."
+   ],
+   "bn": [
+    "Control Resonant-এর গেম ডিরেক্টর Mikael Kasurinen ব্যাখ্যা করেছেন যে Remedy Entertainment প্রতিটি প্রকল্পের গল্পের সাথে মিল রেখে গেমপ্লের ধরন নির্ধারণ করে।",
+    "মূল Control গেমটি একটি থার্ড-পারসন শুটার হলেও এর সিক্যুয়েল Resonant একটি থার্ড-পারসন মেলি অ্যাকশন গেমে রূপান্তরিত হয়েছে।",
+    "এক মাসেরও কম সময়ে দশ লাখেরও বেশি কপি বিক্রি হয়ে Control Resonant স্টুডিওর সবচেয়ে দ্রুত বিক্রি হওয়া খেতাব অর্জন করেছে।",
+    "এই সফল মুক্তি রিলিজের প্রান্তিকে Remedy-র আয় ২২৬ শতাংশ বাড়িয়ে দিয়েছে।",
+    "স্টুডিওটি বর্তমানে একাধিক প্রকল্প নিয়ে কাজ করছে, যার মধ্যে Max Payne 1 & 2-এর রিমেক পরবর্তী ধাপে আসবে বলে ধারণা করা হচ্ছে।"
+   ],
+   "addedAt": 1797259926668
+  },
+  {
+   "id": "n19vxpv4",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Director James A. Castillo Developing Animated Feature Villanueva",
+   "title_bn": "Villanueva নামের অ্যানিমেটেড পূর্ণদৈর্ঘ্য চলচ্চিত্র নির্মাণ করছেন পরিচালক James A. Castillo",
+   "source": "Variety",
+   "date": "Dec 14, 2026",
+   "time": "8:23 PM",
+   "url": "https://variety.com/2026/film/global/james-a-castillo-villanueva-apache-films-javi-de-castro-1236973803/",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Villanueva.jpg",
+   "publishedAt": 1797258200000,
+   "en": [
+    "Spanish director James A. Castillo is developing his feature directorial debut titled Villanueva.",
+    "The project is an intimate folk horror animated film produced by Enrique Lavigne's Apache Films and Martirio Films.",
+    "The story adapts Javi de Castro's 2022 graphic novel about a couple who encounter dark local mythology in rural Spain.",
+    "The 2D animated screenplay is being written by Castillo alongside writer Marina Velázquez Benítez.",
+    "Castillo previously earned an Emmy for Madrid Noir and directed the Oscar-shortlisted short The Quinta's Ghost."
+   ],
+   "bn": [
+    "স্প্যানিশ পরিচালক James A. Castillo তাঁর পরিচালিত প্রথম পূর্ণদৈর্ঘ্য চলচ্চিত্র Villanueva নির্মাণের প্রস্তুতি নিচ্ছেন।",
+    "প্রকল্পটি একটি ফোক হরর ঘরানার অ্যানিমেটেড চলচ্চিত্র, যা Enrique Lavigne-এর Apache Films এবং Martirio Films দ্বারা প্রযোজিত হচ্ছে।",
+    "গল্পটি Javi de Castro-এর ২০২২ সালের গ্রাফিক নভেল অবলম্বনে তৈরি, যেখানে এক দম্পতি গ্রামীণ স্পেনে অন্ধকার লোকগাথার মুখোমুখি হয়।",
+    "টুডি অ্যানিমেশনের এই চিত্রনাট্যটি Castillo এবং চিত্রনাট্যকার Marina Velázquez Benítez যৌথভাবে লিখছেন।",
+    "Castillo এর আগে Madrid Noir-এর জন্য এমি পুরস্কার পেয়েছিলেন এবং অস্কারের সংক্ষিপ্ত তালিকায় থাকা The Quinta's Ghost পরিচালনা করেছিলেন।"
+   ],
+   "addedAt": 1797259926668
+  },
   {
    "id": "n177nfhe",
    "category": "AI & Tech",
