@@ -1,6 +1,230 @@
 {
- "updated": "2026-12-14T14:52:26.480Z",
+ "updated": "2026-12-15T20:01:14.444Z",
  "stories": [
+  {
+   "id": "n1dtekwa",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Chxrry on Music, Family, and Fans",
+   "title_bn": "গান, পরিবার ও ভক্তদের নিয়ে শারির ভাবনা",
+   "source": "Billboard",
+   "date": "Dec 16, 2026",
+   "time": "1:40 AM",
+   "url": "https://www.billboard.com/video/becoming-chxrry-maybe-were-next/",
+   "image": "https://www.billboard.com/wp-content/uploads/2026/12/chxrry-AP-horiz.jpg?w=1024",
+   "publishedAt": 1797363608000,
+   "en": [
+    "Chxrry is the inaugural artist featured on the Billboard and Maybelline music discovery platform Maybe We’re Next.",
+    "Growing up in an Ethiopian household, she sang for her family before her career began.",
+    "She credited her mother with believing in her and inspiring her self-confidence.",
+    "Her approach to pursuing opportunities was taking trains to various studios and meeting different people.",
+    "Chxrry described her fans as her best friends and therapists who inspired her to look inward on her debut album."
+   ],
+   "bn": [
+    "বিলবোর্ড এবং মেবেলাইনের সঙ্গীত প্রতিভা অন্বেষণ প্ল্যাটফর্ম 'মেবি উই আর নেক্সট'-এর উদ্বোধনী শিল্পী হলেন শারি।",
+    "ইথিওপীয় পরিবারে বড় হওয়া শারি কর্মজীবন শুরুর আগে পরিবারের সদস্যদের গান গেয়ে শোনাতেন।",
+    "তিনি তাঁর মায়ের প্রতি কৃতজ্ঞতা প্রকাশ করেন, যিনি তাঁর ওপর বিশ্বাস রেখে তাঁকে আত্মবিশ্বাসী হতে সাহায্য করেছিলেন।",
+    "সুযোগ তৈরির জন্য তিনি ট্রেনে চেপে বিভিন্ন স্টুডিওতে যেতেন এবং বহু মানুষের সঙ্গে দেখা করতেন।",
+    "শারি তাঁর ভক্তদের সবচেয়ে ভালো বন্ধু ও থেরাপিস্ট হিসেবে উল্লেখ করেন, যাঁরা তাঁকে প্রথম অ্যালবামে নিজের ভেতরের অনুভূতি প্রকাশ করতে উৎসাহিত করেছেন।"
+   ],
+   "addedAt": 1797364373467
+  },
+  {
+   "id": "n6475xw",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Queen Latifah to Host 2027 AMAs",
+   "title_bn": "২০২৭ সালের এএমএ উপস্থাপনা করবেন কুইন লতিফা",
+   "source": "Billboard",
+   "date": "Dec 16, 2026",
+   "time": "1:00 AM",
+   "url": "https://www.billboard.com/music/awards/queen-latifah-host-2027-american-music-awards-1236407079/",
+   "image": "https://www.billboard.com/wp-content/uploads/2026/04/P103MH4D-e1775515394295.jpg?w=237&h=147&crop=1",
+   "publishedAt": 1797361200000,
+   "en": [
+    "Queen Latifah is scheduled to host the 2027 American Music Awards from the MGM Grand Garden Arena in Las Vegas.",
+    "The broadcast will air live on Sunday, May 30, on CBS and Paramount+.",
+    "Having also hosted the previous year's show, Latifah will become the first back-to-back host since Tracee Ellis Ross.",
+    "She originally co-hosted the awards show back in 1995 alongside Tom Jones and Lorrie Morgan.",
+    "Pre-sale tickets will become available via AXS on December 15 before going on sale to the general public on December 18."
+   ],
+   "bn": [
+    "লাস ভেগাসের এমজিএম গ্র্যান্ড গার্ডেন অ্যারেনা থেকে ২০২৭ সালের আমেরিকান মিউজিক অ্যাওয়ার্ডস উপস্থাপনা করার কথা রয়েছে কুইন লতিফার।",
+    "অনুষ্ঠানটি আগামী ৩০ মে, রবিবার সিবিএস এবং প্যারামাউন্ট প্লাস-এ সরাসরি সম্প্রচারিত হবে।",
+    "আগের বছরও সঞ্চালনা করায় ট্রেসি এলিস রসের পর লতিফাই হতে যাচ্ছেন পরপর দুবার এই অনুষ্ঠান উপস্থাপনা করা প্রথম ব্যক্তি।",
+    "এর আগে ১৯৯৫ সালে টম জোনস এবং লরি মরগানের সঙ্গে তিনি প্রথমবার যৌথভাবে এই পুরস্কার মঞ্চ সঞ্চালনা করেছিলেন।",
+    "সাধারণ জনগণের জন্য ১৮ ডিসেম্বর বিক্রি শুরুর আগে, ১৫ ডিসেম্বর থেকে এএক্সএস-এর মাধ্যমে অগ্রিম টিকিট পাওয়া যাবে।"
+   ],
+   "addedAt": 1797364373468
+  },
+  {
+   "id": "nji18kh",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Steve Hackett and Steve Rothery Collaborate on Album",
+   "title_bn": "স্টিভ হ্যাকেট ও স্টিভ রথেরির যৌথ অ্যালবাম",
+   "source": "Guitar World",
+   "date": "Dec 16, 2026",
+   "time": "12:35 AM",
+   "url": "https://www.guitarworld.com/artists/guitarists/steve-hackett-and-steve-rothery-the-roaring-waves",
+   "image": "https://cdn.mos.cms.futurecdn.net/BFBSFRkkKwmfk7Ax7Qyuj5-1920-80.jpg",
+   "publishedAt": 1797359758000,
+   "en": [
+    "Progressive rock guitarists Steve Hackett and Steve Rothery have collaborated on an album titled The Roaring Waves.",
+    "Although the two musicians first met in 1983, the actual collaborative work took about four months in total.",
+    "Four of the album's seven musical ideas originated during a two-day session at Marillion's studio, The Racket Club.",
+    "The songwriting developed naturally through improvisational musical dialogues rather than strict compositions.",
+    "Both artists drew thematic inspiration for the record from seafaring imagery connected to places where they grew up."
+   ],
+   "bn": [
+    "প্রগ্রেসিভ রক গিটারিস্ট স্টিভ হ্যাকেট এবং স্টিভ রথেরি 'দ্য রোরিং ওয়েভস' শিরোনামে একটি যৌথ অ্যালবাম তৈরি করেছেন।",
+    "এই দুই সঙ্গীতশিল্পীর প্রথম সাক্ষাৎ ১৯৮৩ সালে হলেও, অ্যালবামটিতে বাস্তবে কাজ করতে তাঁদের মোট প্রায় চার মাস সময় লেগেছে।",
+    "অ্যালবামটির সাতটি ভাবনার মধ্যে চারটি তৈরি হয়েছিল ম্যারিলিয়নের স্টুডিও 'দ্য র‍্যাকেট ক্লাব'-এ দুই দিনের একটি সেশনে।",
+    "গান লেখার কাজটি কোনো পূর্বনির্ধারিত পরিকল্পনার বদলে স্বাভাবিক সঙ্গীত আলাপের মধ্য দিয়ে রূপ নিয়েছিল।",
+    "উভয় শিল্পীই তাঁদের বেড়ে ওঠার জায়গার স্মৃতি থেকে অনুপ্রাণিত হয়ে অ্যালবামে সমুদ্রযাত্রার আবহ তুলে ধরেছেন।"
+   ],
+   "addedAt": 1797364373468
+  },
+  {
+   "id": "nmxbrco",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Goose Performs Covers at Annual Goosemas Event",
+   "title_bn": "বার্ষিক গুজমাস অনুষ্ঠানে গুজের নতুন গানের কভার",
+   "source": "Rolling Stone",
+   "date": "Dec 15, 2026",
+   "time": "11:50 PM",
+   "url": "https://www.rollingstone.com/music/music-news/goose-cover-metallica-daft-punk-goosemas-2026-1235676355/",
+   "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/20261213-Gettiny-Goose-3741.jpg?w=1600&h=900&crop=1",
+   "publishedAt": 1797357052000,
+   "en": [
+    "Indie jam band Goose held their annual two-night holiday celebration, Goosemas, in Atlantic City, New Jersey.",
+    "The performances included their original staples alongside a total of eight newly debuted cover songs.",
+    "On Night One, the band played covers of songs by Empire of the Sun, the Steve Miller Band, and the Eurythmics.",
+    "Night Two featured a transition into Metallica's 'Enter Sandman' as well as covers of the Pixies and Daft Punk.",
+    "Goose also revived a cover of Talking Heads' 'Crosseyed and Painless' for the first time since 2022."
+   ],
+   "bn": [
+    "ইন্ডি জ্যাম ব্যান্ড গুজ নিউ জার্সির আটলান্টিক সিটিতে তাদের বার্ষিক দুই রাতের ছুটির উৎসব 'গুজমাস' উদযাপন করেছে।",
+    "অনুষ্ঠানে ব্যান্ডটির পরিচিত নিজস্ব গানের পাশাপাশি প্রথমবারের মতো আটটি নতুন কভার গান পরিবেশন করা হয়।",
+    "প্রথম রাতে ব্যান্ডটি এম্পায়ার অফ দ্য সান, স্টিভ মিলার ব্যান্ড এবং ইউরিথমিকস-এর গান কভার করে শোনায়।",
+    "দ্বিতীয় রাতে মেটালিকার 'এন্টার স্যান্ডম্যান' গানের পাশাপাশি পিক্সিজ এবং ডাফট পাঙ্ক-এর গান পরিবেশিত হয়।",
+    "এ ছাড়া ২০২২ সালের পর প্রথমবারের মতো টকিং হেডস-এর গান 'ক্রসআইড অ্যান্ড পেইনলেস' আবার পরিবেশন করে গুজ।"
+   ],
+   "addedAt": 1797364373468
+  },
+  {
+   "id": "nqbg8x1",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "AI Adoption and Debates in Hollywood",
+   "title_bn": "হলিউডে এআই-এর ব্যবহার ও বিতর্ক",
+   "source": "Variety",
+   "date": "Dec 16, 2026",
+   "time": "1:45 AM",
+   "url": "https://variety.com/lists/top-ten-ai-stories-hollywood-2026/",
+   "image": "https://variety.com/wp-content/uploads/2024/08/Artificial-Intelligence-AI.jpg",
+   "publishedAt": 1797363913000,
+   "en": [
+    "In 2026, artificial intelligence saw widespread adoption across Hollywood and media companies such as Netflix and Disney.",
+    "Ben Affleck became nearly 600 million dollars richer after selling his AI company to Netflix.",
+    "Disney ended its one-billion-dollar deal involving OpenAI's video generator Sora in March 2026.",
+    "Director Steven Soderbergh is utilizing AI in an upcoming John Lennon documentary and a film about the Spanish-American War.",
+    "Filmmaker David Fincher publicly revealed that he used several forms of AI while making his Quentin Tarantino-penned project."
+   ],
+   "bn": [
+    "২০২৬ সালে হলিউড এবং নেটফ্লিক্স ও ডিজনির মতো মিডিয়া প্রতিষ্ঠানগুলোতে কৃত্রিম বুদ্ধিমত্তার ব্যাপক বিস্তার দেখা গেছে।",
+    "নেটফ্লিক্সের কাছে নিজের এআই কোম্পানি বিক্রি করে বেন অ্যাফ্লেক প্রায় ৬০ কোটি ডলার অর্থ অর্জন করেন।",
+    "ওপেনএআই-এর ভিডিও জেনারেটর সোরা সম্পর্কিত শতকোটি ডলারের চুক্তিটি ডিজনি ২০২৬ সালের মার্চ মাসে শেষ করে।",
+    "পরিচালক স্টিভেন সোডারবার্গ আসন্ন জন লেনন সম্পর্কিত তথ্যচিত্র এবং স্প্যানিশ-আমেরিকান যুদ্ধ নিয়ে নির্মিত চলচ্চিত্রে এআই ব্যবহার করছেন।",
+    "চলচ্চিত্র নির্মাতা ডেভিড ফিঞ্চার প্রকাশ্যে জানান যে তিনি কোয়েন্টিন টারান্টিনোর লেখা প্রকল্পে কাজ করার সময় একাধিক ধরনের এআই ব্যবহার করেছিলেন।"
+   ],
+   "addedAt": 1797364544005
+  },
+  {
+   "id": "n1q50ozc",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Law Roach Discusses Styling for Dune: Part Three",
+   "title_bn": "ডুন: পার্ট থ্রি-এর স্টাইলিং নিয়ে ল রোচের বক্তব্য",
+   "source": "Variety",
+   "date": "Dec 16, 2026",
+   "time": "1:36 AM",
+   "url": "https://variety.com/2026/film/fashion/law-roach-zendaya-dune-3-press-looks-mcqueen-anya-taylor-joy-1236975374/",
+   "image": "https://variety.com/wp-content/uploads/2026/12/zendaya-law-roach_.png",
+   "publishedAt": 1797363360000,
+   "en": [
+    "Stylist Law Roach avoids watching movies beforehand so costume designers do not influence his press tour looks.",
+    "Roach styled wardrobes for both Zendaya and Anya Taylor-Joy during the promotional tour of Dune: Part Three.",
+    "Taylor-Joy requested a blood dress, which became a custom Robert Wun gown covered in red crystals for the Paris premiere.",
+    "Zendaya previously wore an archival Thierry Mugler robot suit to the London premiere of Dune: Part Two in 2024.",
+    "Securing a piece from Alexander McQueen's Spring 2010 collection required a persistent campaign by Roach."
+   ],
+   "bn": [
+    "কস্টিউম ডিজাইনারদের প্রভাব এড়াতে প্রেস ট্যুরের পোশাক পরিকল্পনার আগে চলচ্চিত্র দেখা এড়িয়ে চলেন স্টাইলিস্ট ল রোচ।",
+    "ডুন: পার্ট থ্রি চলচ্চিত্রের প্রচারণামূলক সফরের সময় রোচ জেনডায়া এবং আনিয়া টেলর-জয় উভয়ের পোশাকের স্টাইলিং করেন।",
+    "টেলর-জয় একটি ব্লাড ড্রেসের অনুরোধ করেছিলেন, যা প্যারিস প্রিমিয়ারে লাল ক্রিস্টাল খচিত রবার্ট উনের একটি বিশেষ গাউন হিসেবে রূপ পায়।",
+    "জেনডায়া এর আগে ২০২৪ সালে ডুন: পার্ট টু-এর লন্ডন প্রিমিয়ারে একটি ঐতিহাসিক থিয়েরি মুগলার রোবট স্যুট পরিধান করেছিলেন।",
+    "আলেকজান্ডার ম্যাককুইনের বসন্ত ২০১০ কালেকশন থেকে একটি পোশাক নিশ্চিত করতে রোচকে দীর্ঘ প্রচার চালাতে হয়েছিল।"
+   ],
+   "addedAt": 1797364544005
+  },
+  {
+   "id": "n11822u3",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Johnny Depp to Star in Netflix Docuseries",
+   "title_bn": "নেটফ্লিক্সের প্রামাণ্য সিরিজে অংশ নিচ্ছেন জনি ডেপ",
+   "source": "The Hollywood Reporter",
+   "date": "Dec 16, 2026",
+   "time": "1:18 AM",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/johnny-depp-netflix-doc-series-1236777193/",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Johnny-Depp-and-Allen-Hughes-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+   "publishedAt": 1797362293000,
+   "en": [
+    "Johnny Depp will appear in an untitled four-part documentary series about his life for Netflix.",
+    "Emmy nominee Allen Hughes is directing the project, which is scheduled to premiere in 2027.",
+    "The production team has gained unrestricted access to Depp's personal archives, journals, art, and music.",
+    "Netflix will hold final cut approval over the upcoming four-part series.",
+    "Depp recently returned to major studio filmmaking with Paramount's Ebenezer, which surpassed 140 million dollars worldwide."
+   ],
+   "bn": [
+    "জনি ডেপ নেটফ্লিক্সে তার জীবন নিয়ে নির্মিত চার পর্বের একটি শিরোনামহীন প্রামাণ্য সিরিজে অংশ নেবেন।",
+    "এমি মনোনীত অ্যালেন হিউজ এই প্রকল্পটি পরিচালনা করছেন, যা ২০২৭ সালে মুক্তি পাওয়ার কথা রয়েছে।",
+    "নির্মাণ দল ডেপের ব্যক্তিগত নথিপত্র, ডায়েরি, শিল্পকর্ম এবং সঙ্গীতের অবাধ ব্যবহারের সুযোগ পেয়েছে।",
+    "আসন্ন চার পর্বের এই সিরিজের চূড়ান্ত অনুমোদনের ক্ষমতা নেটফ্লিক্সের হাতে থাকবে।",
+    "ডেপ সম্প্রতি প্যারামাউন্টের এবেনিজার চলচ্চিত্রে অভিনয়ের মাধ্যমে বড় স্টুডিওতে ফেরেন, যা বিশ্বব্যাপী ১৪ কোটি ডলারের বেশি আয় করেছে।"
+   ],
+   "addedAt": 1797364544005
+  },
+  {
+   "id": "nrcqa4v",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Path of Exile 2 Campaign Length Stirs Debate",
+   "title_bn": "প্যাথ অব এক্সাইল ২-এর ক্যাম্পেইনের দৈর্ঘ্য নিয়ে বিতর্ক",
+   "source": "IGN",
+   "date": "Dec 16, 2026",
+   "time": "1:10 AM",
+   "url": "https://www.ign.com/articles/path-of-exile-2-players-are-realizing-theyll-have-to-play-a-long-campaign-over-and-over",
+   "image": "https://assets-prd.ignimgs.com/2026/08/25/path-of-exile-2-1-0-release-date-1787687331803.png",
+   "publishedAt": 1797361846000,
+   "en": [
+    "Path of Exile 2 has officially launched with a completed six-act campaign following two years of early access.",
+    "Unlike Diablo 4, the game requires players to replay the full campaign for every new seasonal character.",
+    "Completing all acts and reaching the endgame can take approximately 40 hours of playtime.",
+    "Some players on the game's subreddit expressed burnout regarding replaying the lengthy campaign every four months.",
+    "Community members suggested shortening maps and cutting out dead ends to make repeated playthroughs feel less tedious."
+   ],
+   "bn": [
+    "দুই বছরের আর্লি অ্যাক্সেসের পর প্যাথ অব এক্সাইল ২ সম্পূর্ণ ছয়টি অধ্যায়ের ক্যাম্পেইন নিয়ে আনুষ্ঠানিকভাবে মুক্তি পেয়েছে।",
+    "ডায়াবলো ৪-এর মতো না হয়ে, এই গেমটিতে প্রতিটি নতুন মৌসুমী চরিত্রের জন্য সম্পূর্ণ ক্যাম্পেইনটি আবার খেলতে হয়।",
+    "সব অধ্যায় শেষ করে এন্ডগেমে পৌঁছাতে প্রায় ৪০ ঘণ্টার মতো খেলার সময়ের প্রয়োজন হতে পারে।",
+    "গেমটির সাবরেডিটে কিছু খেলোয়াড় প্রতি চার মাস পর পর দীর্ঘ ক্যাম্পেইনটি পুনরাবৃত্তি করা নিয়ে হতাশা ও ক্লান্তি প্রকাশ করেছেন।",
+    "বারবার খেলার একঘেয়েমি কমাতে সম্প্রদায়ের সদস্যরা মানচিত্রের আকার ছোট করা এবং অপ্রয়োজনীয় অন্ধ গলি বাদ দেওয়ার পরামর্শ দিয়েছেন।"
+   ],
+   "addedAt": 1797364544005
+  },
   {
    "id": "n18kwamb",
    "category": "AI & Tech",
@@ -896,790 +1120,6 @@
     "বিজ্ঞানী Rogerio Deienno-এর কম্পিউটার মডেল নির্দেশ করে যে বেড়ে ওঠা গ্রহগুলোর মধ্যকার সংঘর্ষ প্রচুর পরিমাণে ধূলিকণা তৈরি করে।"
    ],
    "addedAt": 1797169977376
-  },
-  {
-   "id": "n4loc2y",
-   "category": "AI & Tech",
-   "fallbackKind": "tech",
-   "title_en": "Fleet 5 Adds AI Features to Device Management",
-   "title_bn": "ডিভাইস ব্যবস্থাপনায় এআই সুবিধা যুক্ত করল ফ্লিট ৫",
-   "source": "9to5Mac",
-   "date": "Dec 12, 2026",
-   "time": "8:19 PM",
-   "url": "https://9to5mac.com/2026/12/12/ai-is-coming-to-apple-device-management-the-same-way-it-came-to-everything-else/",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&w=1600",
-   "publishedAt": 1797085140000,
-   "en": [
-    "Open-source device management platform Fleet has released Fleet 5 with an emphasis on artificial intelligence.",
-    "The new update includes a configuration profile builder that lets administrators generate settings using natural language.",
-    "Fleet 5 features a built-in MCP server that allows assistants like Claude, Cursor, ChatGPT, and Copilot to access device data.",
-    "The software tracks AI usage across organizations by inventorying AI tools and showing active AI agent sessions on computers.",
-    "According to Fleet's research, 86 percent of IT organizations already permit AI-generated output in their production environments."
-   ],
-   "bn": [
-    "ওপেন সোর্স ডিভাইস ব্যবস্থাপনা প্ল্যাটফর্ম ফ্লিট কৃত্রিম বুদ্ধিমত্তার ওপর জোর দিয়ে ফ্লিট ৫ উন্মোচন করেছে।",
-    "নতুন এই আপডেটে একটি কনফিগারেশন প্রোফাইল বিল্ডার রয়েছে, যা প্রশাসকদের সাধারণ ভাষা ব্যবহার করে সেটিংস তৈরি করার সুবিধা দেয়।",
-    "ফ্লিট ৫-এ একটি বিল্ট-ইন এমসিপি সার্ভার যুক্ত করা হয়েছে, যার মাধ্যমে ক্লড, কার্সর, চ্যাটজিপিটি এবং কোপাইলটের মতো সহকারীগুলো ডিভাইসের তথ্য সংগ্রহ করতে পারে।",
-    "সফটওয়্যারটি এআই টুলের তালিকা তৈরি করে এবং কম্পিউটারে চলমান এআই এজেন্ট সেশন দেখিয়ে প্রতিষ্ঠানের ভেতর এআই ব্যবহারের ওপর নজর রাখে।",
-    "ফ্লিটের গবেষণা অনুযায়ী, ৮৬ শতাংশ আইটি প্রতিষ্ঠান ইতিমধ্যেই তাদের প্রোডাকশন পরিবেশে এআই-উৎপাদিত আউটপুট ব্যবহারের অনুমতি দিচ্ছে।"
-   ],
-   "addedAt": 1797087706299
-  },
-  {
-   "id": "nb08d7f",
-   "category": "AI & Tech",
-   "fallbackKind": "tech",
-   "title_en": "Teenage Engineering Releases the KO-Amp 35",
-   "title_bn": "কেও-অ্যাম্প ৩৫ উন্মোচন করল টিনএজ ইঞ্জিনিয়ারিং",
-   "source": "The Verge",
-   "date": "Dec 12, 2026",
-   "time": "8:00 PM",
-   "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSCF1479.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "publishedAt": 1797084000000,
-   "en": [
-    "Teenage Engineering has launched the KO-Amp 35, a 35-watt amplifier priced at $399.",
-    "The company designed the battery-powered device to support guitars, basses, synthesizers, and vocals.",
-    "It includes six input options, such as 1/4-inch, 1/8-inch, XLR, Bluetooth audio, and two USB-C ports.",
-    "Instead of traditional amplifier simulation menus, the device uses genre preset dials combined with an intensity control.",
-    "Multiple KO-Amp units can be linked together using Auracast to increase overall volume."
-   ],
-   "bn": [
-    "টিনএজ ইঞ্জিনিয়ারিং কেও-অ্যাম্প ৩৫ নামের একটি ৩৫ ওয়াটের অ্যাম্প্লিফায়ার বাজারে ছেড়েছে, যার দাম ৩৯৯ ডলার।",
-    "ব্যাটারিচালিত এই ডিভাইসটি গিটার, বেস, সিন্থেসাইজার এবং কণ্ঠস্বরের সাথে ব্যবহারের উপযোগী করে তৈরি করা হয়েছে।",
-    "এতে ১/৪-ইঞ্চি, ১/৮-ইঞ্চি, এক্সএলআর, ব্লুটুথ অডিও এবং দুটি ইউএসবি-সি সহ মোট ছয়টি ইনপুট সুবিধা রয়েছে।",
-    "ঐতিহ্যবাহী অ্যাম্প্লিফায়ার সিমুলেশন মেনুর পরিবর্তে এই ডিভাইসে তীব্রতা নিয়ন্ত্রণকারী নবসহ জনরা প্রিসেট ডায়াল ব্যবহার করা হয়েছে।",
-    "শব্দের মাত্রা বাড়াতে অরাকাস্ট প্রযুক্তির মাধ্যমে একাধিক কেও-অ্যাম্প ইউনিটকে একসাথে যুক্ত করা যায়।"
-   ],
-   "addedAt": 1797087706299
-  },
-  {
-   "id": "n174zs76",
-   "category": "AI & Tech",
-   "fallbackKind": "tech",
-   "title_en": "Umbra Provides Radar Satellite Imagery to Track Ground Events",
-   "title_bn": "ভূমির ঘটনা শনাক্ত করতে রাডার স্যাটেলাইট ছবি দিচ্ছে আমব্রা",
-   "source": "Ars Technica",
-   "date": "Dec 12, 2026",
-   "time": "6:11 PM",
-   "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-1080x648.jpg",
-   "publishedAt": 1797077474000,
-   "en": [
-    "Satellite company Umbra operates radar satellites that can penetrate clouds and darkness to monitor surface activity.",
-    "The satellites transmit radio waves to the ground and produce landscape images by analyzing the reflected signals.",
-    "The New York Times used Umbra's imagery to confirm that a Ukrainian drone attack destroyed seven Russian bombers.",
-    "Umbra operates facilities located in California and Virginia.",
-    "Several United States agencies, including the Air Force and NASA, have awarded the company millions of dollars in contracts."
-   ],
-   "bn": [
-    "স্যাটেলাইট কোম্পানি আমব্রা এমন কিছু রাডার স্যাটেলাইট পরিচালনা করে যা ভূপৃষ্ঠের কার্যক্রম পর্যবেক্ষণে মেঘ এবং অন্ধকার ভেদ করতে পারে।",
-    "এই স্যাটেলাইটগুলো ভূমিতে রেডিও তরঙ্গ পাঠায় এবং প্রতিফলিত সংকেত বিশ্লেষণ করে ভূদৃশ্যের ছবি তৈরি করে।",
-    "দ্য নিউ ইয়র্ক টাইমস ইউক্রেনীয় ড্রোন হামলায় রাশিয়ার সাতটি বোমারু বিমান ধ্বংস হওয়ার বিষয়টি নিশ্চিত করতে আমব্রার ছবি ব্যবহার করেছিল।",
-    "আমব্রা ক্যালিফোর্নিয়া এবং ভার্জিনিয়ায় অবস্থিত তাদের কার্যালয় থেকে কার্যক্রম পরিচালনা করে।",
-    "মার্কিন বিমান বাহিনী এবং নাসাসহ বেশ কয়েকটি মার্কিন সরকারি সংস্থা এই কোম্পানিকে লাখ লাখ ডলারের চুক্তি দিয়েছে।"
-   ],
-   "addedAt": 1797087706300
-  },
-  {
-   "id": "n1e3gitq",
-   "category": "AI & Tech",
-   "fallbackKind": "tech",
-   "title_en": "Smithsonian Seeks Public Help to Digitize Arthur C. Clarke Letters",
-   "title_bn": "আর্থার সি ক্লার্কের চিঠি ডিজিটাইজ করতে জনসাধারণের সহায়তা চাইছে স্মিথসোনিয়ান",
-   "source": "Ars Technica",
-   "date": "Dec 12, 2026",
-   "time": "5:00 PM",
-   "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120926a-lg-1152x648.jpg",
-   "publishedAt": 1797073257000,
-   "en": [
-    "The Smithsonian is inviting the public to help digitally transcribe letters belonging to science fiction author Arthur C. Clarke.",
-    "Astronaut Alan Bean, the fourth person to walk on the Moon, used Clarke's writings to answer questions about future space exploration.",
-    "The National Air and Space Museum and the Smithsonian Transcription Center organized the initiative.",
-    "The transcription project aims to process 95,000 pages of correspondence by Clarke's 110th birthday in December 2027.",
-    "In one preserved letter, Bean expressed his appreciation to Clarke after reading the book Profiles of the Future."
-   ],
-   "bn": [
-    "কল্পবিজ্ঞান লেখক আর্থার সি ক্লার্কের চিঠিগুলো ডিজিটালভাবে প্রতিলিপি করতে সাধারণ মানুষের সহায়তা চাইছে স্মিথসোনিয়ান।",
-    "চাঁদে পা রাখা চতুর্থ ব্যক্তি মহাকাশচারী অ্যালান বিন ভবিষ্যতের মহাকাশ অভিযান সংক্রান্ত প্রশ্নের উত্তর দিতে ক্লার্কের লেখার সাহায্য নিতেন।",
-    "ন্যাশনাল এয়ার অ্যান্ড স্পেস মিউজিয়াম এবং স্মিথসোনিয়ান ট্রান্সক্রিপশন সেন্টার যৌথভাবে এই উদ্যোগটি গ্রহণ করেছে।",
-    "এই প্রতিলিপি প্রকল্পের লক্ষ্য হলো ২০২৭ সালের ডিসেম্বরে ক্লার্কের ১১০তম জন্মদিনের মধ্যে ৯৫,০০০ পৃষ্ঠার চিঠিপত্র প্রক্রিয়াজাত করা।",
-    "সংরক্ষিত একটি চিঠিতে বিন 'প্রোফাইলস অব দ্য ফিউচার' বইটি পড়ার পর ক্লার্কের প্রতি তার ভালো লাগা প্রকাশ করেছিলেন।"
-   ],
-   "addedAt": 1797087706300
-  },
-  {
-   "id": "n1hli6at",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Top Cameras and Lenses of 2026",
-   "title_bn": "২০২৬ সালের সেরা ক্যামেরা ও লেন্স",
-   "source": "PetaPixel",
-   "date": "Dec 12, 2026",
-   "time": "9:00 PM",
-   "url": "https://petapixel.com/2026/12/12/chris-and-jordans-list-of-the-best-and-worst-cameras-and-lenses-of-2026/",
-   "image": "https://petapixel.com/assets/uploads/2026/12/best-and-worst-2-1600x840.jpg",
-   "publishedAt": 1797087629000,
-   "en": [
-    "Chris and Jordan selected their favorite gear of 2026 based on products they personally tested.",
-    "The Sigma 50-120mm f/2.8 Contemporary took third place for lenses, while the Fujifilm XF 400mm f/4.5 R LM OIS WR placed second.",
-    "The Sigma 85mm f/1.2 Art won the best lens of 2026 after receiving a score of 9.5 out of 10.",
-    "For cameras, third place went to the Canon EOS R6V, and second place went to the Sony FX5.",
-    "The Insta360 Luna Ultra earned first place among cameras due to its convenience and utility for solo creators."
-   ],
-   "bn": [
-    "ক্রিস এবং জর্ডান ব্যক্তিগতভাবে পরীক্ষা করা পণ্যের ওপর ভিত্তি করে ২০২৬ সালের তাদের পছন্দের গিয়ার নির্বাচন করেছেন।",
-    "লেন্সের ক্ষেত্রে Sigma 50-120mm f/2.8 Contemporary তৃতীয় স্থান এবং Fujifilm XF 400mm f/4.5 R LM OIS WR দ্বিতীয় স্থান পেয়েছে।",
-    "১০ এর মধ্যে ৯.৫ স্কোর পেয়ে ২০২৬ সালের সেরা লেন্সের খেতাব জিতেছে Sigma 85mm f/1.2 Art।",
-    "ক্যামেরার তালিকায় তৃতীয় স্থান পেয়েছে Canon EOS R6V এবং দ্বিতীয় স্থান পেয়েছে Sony FX5।",
-    "একক নির্মাতাদের সুবিধা ও কার্যকারিতার কারণে Insta360 Luna Ultra ক্যামেরা বিভাগে প্রথম স্থান অর্জন করেছে।"
-   ],
-   "addedAt": 1797087829826
-  },
-  {
-   "id": "n1n33xxa",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Tamron Zoom Lens Releases in 2026",
-   "title_bn": "২০২৬ সালে Tamron-এর নতুন জুম লেন্স",
-   "source": "PetaPixel",
-   "date": "Dec 12, 2026",
-   "time": "8:00 PM",
-   "url": "https://petapixel.com/2026/12/12/tamron-in-2026-a-very-successful-new-direction/",
-   "image": "https://petapixel.com/assets/uploads/2026/12/tamron-2026-recap-featured-1600x840.jpg",
-   "publishedAt": 1797084013000,
-   "en": [
-    "Tamron released three new zoom lenses during 2026.",
-    "The 35-100mm f/2.8 Di III VXD weighs 565 grams, costs $899, and received an 8 out of 10 rating from Chris Niccolls.",
-    "In July, Tamron introduced the 12-20mm f/2.8 lens with a new industrial design.",
-    "The 12-20mm f/2.8 lens won PetaPixel's Zoom Lens of the Year (Normal) Award.",
-    "The company also launched the 16-50mm f/2.8 A zoom lens for crop-sensor mirrorless cameras."
-   ],
-   "bn": [
-    "Tamron ২০২৬ সালে তিনটি নতুন জুম লেন্স বাজারে এনেছে।",
-    "35-100mm f/2.8 Di III VXD লেন্সটির ওজন ৫৬৫ গ্রাম, দাম $899 এবং এটি Chris Niccolls-এর কাছ থেকে ১০-এ ৮ রেটিং পেয়েছে।",
-    "জুলাই মাসে Tamron একটি নতুন ডিজাইনের 12-20mm f/2.8 লেন্স উন্মোচন করে।",
-    "এই 12-20mm f/2.8 লেন্সটি PetaPixel-এর জুম লেন্স অব দ্য ইয়ার (নরমাল) পুরস্কার জিতেছে।",
-    "প্রতিষ্ঠানটি ক্রপ-সেন্সর মিররলেস ক্যামেরার জন্য 16-50mm f/2.8 A জুম লেন্সও বাজারে এনেছে।"
-   ],
-   "addedAt": 1797087829826
-  },
-  {
-   "id": "n2a6yhp",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Considerations Before Buying Apple AirPods",
-   "title_bn": "Apple AirPods কেনার আগে বিবেচ্য বিষয়",
-   "source": "SoundGuys",
-   "date": "Dec 12, 2026",
-   "time": "4:00 PM",
-   "url": "https://www.soundguys.com/buying-airpods-for-christmas-167417/",
-   "image": "https://www.soundguys.com/wp-content/uploads/2025/09/airpods-pro-3-vs-airpods-4-6-scaled.jpg",
-   "publishedAt": 1797069632000,
-   "en": [
-    "Shoppers should consider certain factors before buying AirPods as a gift.",
-    "While AirPods pair seamlessly with Apple devices, Android users cannot access all of their features.",
-    "Apple currently sells the AirPods 5, the AirPods 5 with Wireless Charging Case, and the higher-end AirPods Pro 3.",
-    "Despite their numbering, the AirPods 5 models are not an upgrade over the AirPods Pro 3.",
-    "Both versions of the AirPods 5 feature a hard plastic design that does not seal the ear canals."
-   ],
-   "bn": [
-    "উপহার হিসেবে AirPods কেনার আগে ক্রেতাদের কিছু নির্দিষ্ট বিষয় বিবেচনা করা উচিত।",
-    "AirPods সহজেই Apple ডিভাইসের সাথে কাজ করলেও Android ব্যবহারকারীরা এর সব সুবিধা ব্যবহার করতে পারেন না।",
-    "Apple বর্তমানে AirPods 5, AirPods 5 with Wireless Charging Case এবং উচ্চতর AirPods Pro 3 বিক্রি করছে।",
-    "নামের সংখ্যাক্রম সত্ত্বেও AirPods 5 মডেলগুলো AirPods Pro 3-এর চেয়ে উন্নত সংস্করণ নয়।",
-    "AirPods 5-এর উভয় সংস্করণেই শক্ত প্লাস্টিকের নকশা রয়েছে যা কানের ছিদ্রকে পুরোপুরি সিল বা বন্ধ করে না।"
-   ],
-   "addedAt": 1797087829826
-  },
-  {
-   "id": "n1llnb16",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Open-Source Firmware Patch for Panasonic Lumix S9",
-   "title_bn": "Panasonic Lumix S9-এর জন্য ওপেন-সোর্স ফার্মওয়্যার প্যাচ",
-   "source": "Fstoppers",
-   "date": "Dec 12, 2026",
-   "time": "7:49 AM",
-   "url": "https://fstoppers.com/gear/open-source-hack-adds-prores-6k-cinemascope-and-100p-open-gate-lumix-s9-905913?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/lumix-s9-lead.jpg.webp?itok=cL8GMCuI",
-   "publishedAt": 1797040174000,
-   "en": [
-    "An open-source project called lumix-s9-mod patches the firmware of the Panasonic Lumix S9 while it is operating.",
-    "This modification adds Apple ProRes 422 and ProRes 422 HQ recording options directly to the camera's menu.",
-    "The patch also enables 6K CinemaScope, 4K CinemaScope, and several open gate recording modes.",
-    "All changes exist only in temporary memory, and removing the battery for five seconds restores the stock firmware.",
-    "The installer requires a Panasonic Lumix S9 running official firmware version 2.1."
-   ],
-   "bn": [
-    "lumix-s9-mod নামের একটি ওপেন-সোর্স প্রজেক্ট চালু থাকা অবস্থায় Panasonic Lumix S9-এর ফার্মওয়্যার পরিবর্তন করে।",
-    "এই পরিবর্তনের মাধ্যমে সরাসরি ক্যামেরার মেনুতে Apple ProRes 422 এবং ProRes 422 HQ রেকর্ডিং সুবিধা যুক্ত হয়।",
-    "প্যাচটি 6K CinemaScope, 4K CinemaScope এবং বেশ কয়েকটি ওপেন গেট রেকর্ডিং মোডও চালু করে।",
-    "সমস্ত পরিবর্তন শুধুমাত্র অস্থায়ী মেমরিতে থাকে এবং পাঁচ সেকেন্ড ব্যাটারি খুলে রাখলে আগের মূল ফার্মওয়্যার ফিরে আসে।",
-    "এই ইনস্টলারটির জন্য ফার্মওয়্যার সংস্করণ 2.1 চালিত একটি Panasonic Lumix S9 ক্যামেরা প্রয়োজন।"
-   ],
-   "addedAt": 1797087829827
-  },
-  {
-   "id": "nkszkxd",
-   "category": "Music & Guitars",
-   "fallbackKind": "guitar",
-   "title_en": "Eric Gales Explains Gospel Influence on Blues",
-   "title_bn": "ব্লুজে গসপেল সংগীতের প্রভাব ব্যাখ্যা করলেন এরিক গেলস",
-   "source": "Guitar World",
-   "date": "Dec 12, 2026",
-   "time": "9:00 PM",
-   "url": "https://www.guitarworld.com/lessons/artist-lessons/eric-gales-gospel-gives-blues-some-spirit",
-   "image": "https://cdn.mos.cms.futurecdn.net/RDsD3cM5P4DgvfZ7jvPnNb-1920-80.jpg",
-   "publishedAt": 1797087600000,
-   "en": [
-    "Eric Gales grew up listening to gospel music in church and at home.",
-    "He feels a strong connection between gospel vocal melodies and the melodic lines he plays on guitar.",
-    "His song Make It There showcases this musical influence in the key of E.",
-    "Gales notes that much of the gospel music he heard was fundamentally similar to standard blues.",
-    "He states that the main distinction between traditional blues and gospel is secular versus religious lyrics."
-   ],
-   "bn": [
-    "এরিক গেলস শৈশবে চার্চে এবং বাড়িতে গসপেল গান শুনে বড় হয়েছেন।",
-    "তিনি মনে করেন যে গসপেল কণ্ঠের সুরের সাথে তার গিটারে বাজানো মেলোডির গভীর সংযোগ রয়েছে।",
-    "তাঁর গান Make It There এই সংগীতের প্রভাবটিকে E স্কেলে সুন্দরভাবে ফুটিয়ে তোলে।",
-    "গেলস উল্লেখ করেছেন যে তিনি যেসব গসপেল গান শুনেছিলেন তার অনেকটাই মূলত সাধারণ ব্লুজ ঘরানার মতো ছিল।",
-    "তাঁর মতে, ঐতিহ্যবাহী ব্লুজ এবং গসপেলের প্রধান পার্থক্য হলো জাগতিক বনাম ধর্মীয় গানের কথা।"
-   ],
-   "addedAt": 1797087925076
-  },
-  {
-   "id": "n1m9cmqh",
-   "category": "Music & Guitars",
-   "fallbackKind": "guitar",
-   "title_en": "Boston Calling Music Festival Postponed to 2028",
-   "title_bn": "২০২৮ সাল পর্যন্ত স্থগিত হলো Boston Calling মিউজিক ফেস্টিভ্যাল",
-   "source": "Rolling Stone",
-   "date": "Dec 12, 2026",
-   "time": "8:30 PM",
-   "url": "https://www.rollingstone.com/music/music-news/boston-calling-music-festival-postponed-again-2028-return-1235675032/",
-   "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2217066329.jpg?w=1600&h=900&crop=1",
-   "publishedAt": 1797085810000,
-   "en": [
-    "Organizers announced that the Boston Calling music festival has been postponed again and will now return in 2028.",
-    "The festival debuted in 2013 and historically took place every Memorial Day weekend.",
-    "Organizers had previously scheduled a break for 2026 with an intended return in June 2027.",
-    "No official reason was shared for delaying the event further.",
-    "Over the past decade, the festival drew roughly 40,000 attendees to locations including Harvard Athletic Complex."
-   ],
-   "bn": [
-    "আয়োজকরা ঘোষণা করেছেন যে Boston Calling মিউজিক ফেস্টিভ্যাল আবারও স্থগিত করা হয়েছে এবং এটি এখন ২০২৮ সালে ফিরবে।",
-    "এই উৎসবটি ২০১৩ সালে শুরু হয়েছিল এবং সাধারণত প্রতি মেমোরিয়াল ডে উইকএন্ডে অনুষ্ঠিত হতো।",
-    "আয়োজকরা পূর্বে ২০২৬ সালে একটি বিরতি নিয়ে ২০২৭ সালের জুনে ফেরার পরিকল্পনা করেছিলেন।",
-    "উৎসবটি আরও পিছিয়ে দেওয়ার কোনো আনুষ্ঠানিক কারণ প্রকাশ করা হয়নি।",
-    "গত এক দশকে এই উৎসবে Harvard Athletic Complex সহ বিভিন্ন স্থানে প্রায় ৪০,০০০ দর্শক অংশ নিয়েছিলেন।"
-   ],
-   "addedAt": 1797087925076
-  },
-  {
-   "id": "ntltutd",
-   "category": "Music & Guitars",
-   "fallbackKind": "guitar",
-   "title_en": "Evaluating Eric Clapton's Crossroads Guitar Solos",
-   "title_bn": "এরিক ক্ল্যাপটনের Crossroads গিটার সোলোর মূল্যায়ন",
-   "source": "Guitar World",
-   "date": "Dec 12, 2026",
-   "time": "6:00 PM",
-   "url": "https://www.guitarworld.com/artists/guitarists/why-the-eric-clapton-solo-everyone-overlooks-is-one-of-his-finest-moments",
-   "image": "https://cdn.mos.cms.futurecdn.net/wp4G9KEAbANyJFBeAwaZim-1920-80.jpg",
-   "publishedAt": 1797076800000,
-   "en": [
-    "A writer argues that Eric Clapton's first guitar solo on Cream's Crossroads is superior to the famous second solo.",
-    "Clapton dislikes the second solo because he lost his place and used Chuck Berry-style doublestops.",
-    "The first solo spans 24 bars and moves from the second fret up to the 15th fret in A major and minor pentatonic.",
-    "It ends on open strings to allow Clapton to return to position for the vocal verse.",
-    "The track also features energetic playing from bassist Jack Bruce and drummer Ginger Baker."
-   ],
-   "bn": [
-    "একজন লেখক মনে করেন যে Cream ব্যান্ডের Crossroads গানে এরিক ক্ল্যাপটনের প্রথম গিটার সোলোটি বিখ্যাত দ্বিতীয় সোলোর চেয়েও সেরা।",
-    "ক্ল্যাপটন দ্বিতীয় সোলোটি পছন্দ করেন না কারণ সেখানে তিনি তাল হারিয়ে Chuck Berry ধাঁচের ডাবলস্টপ ব্যবহার করেছিলেন।",
-    "প্রথম সোলোটি ২৪ বার দীর্ঘ এবং A মেজর ও মাইনর পেন্টাটনিকে দ্বিতীয় ফ্রেট থেকে ১৫তম ফ্রেট পর্যন্ত বিস্তৃত।",
-    "এটি ওপেন স্ট্রিংসে শেষ হয় যাতে ক্ল্যাপটন কণ্ঠের অংশের জন্য সঠিক অবস্থানে ফিরতে পারেন।",
-    "এই গানে বেজিস্ট Jack Bruce এবং ড্রামার Ginger Baker-এর দারুণ প্রাণবন্ত বাজনাও রয়েছে।"
-   ],
-   "addedAt": 1797087925076
-  },
-  {
-   "id": "ngbvkon",
-   "category": "Music & Guitars",
-   "fallbackKind": "guitar",
-   "title_en": "How to Watch WWE Wrestlepalooza 2026",
-   "title_bn": "যেভাবে দেখা যাবে WWE Wrestlepalooza 2026",
-   "source": "Billboard",
-   "date": "Dec 12, 2026",
-   "time": "3:00 PM",
-   "url": "https://www.billboard.com/culture/product-recommendations/wwe-wrestlepalooza-2026-watch-livestream-online-free-1236403826/",
-   "image": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&h=512&crop=1",
-   "publishedAt": 1797066000000,
-   "en": [
-    "WWE Wrestlepalooza 2026 is scheduled to take place on Saturday, December 12, at RAC Arena in Perth, Australia.",
-    "The event features wrestling stars such as Sami Zayn, Seth Rollins, CM Punk, and Tiffany Stratton.",
-    "The official theme song for this edition of Wrestlepalooza is \"No. 1 Obsession\" by 5 Seconds of Summer.",
-    "Fans can watch the event online through the sports streaming service ESPN Unlimited.",
-    "Viewers can also access the stream using free trials from services like DirecTV or Hulu + Live TV."
-   ],
-   "bn": [
-    "WWE Wrestlepalooza 2026 আগামী শনিবার, ১২ ডিসেম্বর, অস্ট্রেলিয়ার পার্থের RAC Arena-তে অনুষ্ঠিত হওয়ার কথা রয়েছে।",
-    "এই আয়োজনে Sami Zayn, Seth Rollins, CM Punk এবং Tiffany Stratton-এর মতো কুস্তি তারকারা অংশ নিচ্ছেন।",
-    "Wrestlepalooza-র এবারের আসরের অফিসিয়াল থিম সং হলো 5 Seconds of Summer-এর \"No. 1 Obsession\"।",
-    "ভক্তরা স্পোর্টস স্ট্রিমিং সেবা ESPN Unlimited-এর মাধ্যমে অনলাইনে এই আয়োজনটি দেখতে পারবেন।",
-    "দর্শকরা DirecTV বা Hulu + Live TV-র মতো সেবার ফ্রি ট্রায়াল ব্যবহার করেও এই সম্প্রচার উপভোগ করতে পারবেন।"
-   ],
-   "addedAt": 1797087925076
-  },
-  {
-   "id": "nytw6kg",
-   "category": "Cinema & Gaming",
-   "fallbackKind": "cinema",
-   "title_en": "Opinion: How GTA 6 Differs from GTA 5",
-   "title_bn": "মতামত: GTA 5 থেকে GTA 6 যেভাবে আলাদা",
-   "source": "IGN",
-   "date": "Dec 12, 2026",
-   "time": "8:30 PM",
-   "url": "https://www.ign.com/articles/gta-6-is-nothing-like-gta-5-and-i-love-it-for-that",
-   "image": "https://assets-prd.ignimgs.com/2026/12/12/gta6-is-nothing-like-gta5-blogroll-1797067632553.jpg",
-   "publishedAt": 1797085800000,
-   "en": [
-    "An opinion piece by Tim Brinkhof explores how GTA 6 compares to GTA 5 and Red Dead Redemption 2.",
-    "The writer explains that GTA 6 divides its main campaign into numbered chapters set in different locations, similar to Red Dead Redemption 2.",
-    "The story begins in the Leonida Keys, providing a low-stakes area where players can ease into the game.",
-    "The gameplay and narrative gradually increase in complexity as characters Jason and Lucia move toward Port Gellhorn and Vice City.",
-    "In contrast, GTA 5 features immediate, high-intensity action in Los Santos rather than a gradual progression."
-   ],
-   "bn": [
-    "টিম ব্রিঙ্কহফের একটি মতামতধর্মী লেখায় বিশ্লেষণ করা হয়েছে কীভাবে GTA 6-এর সাথে GTA 5 এবং Red Dead Redemption 2-এর তুলনা চলে।",
-    "লেখক ব্যাখ্যা করেছেন যে Red Dead Redemption 2-এর মতো GTA 6-এর মূল ক্যাম্পেইনটিও বিভিন্ন স্থানের সংখ্যাযুক্ত অধ্যায়ে বিভক্ত।",
-    "খেলোয়াড়দের খেলায় সহজভাবে অভ্যস্ত করার জন্য একটি নিরাপদ পরিবেশ হিসেবে গল্পটি Leonida Keys-এ শুরু হয়।",
-    "Jason এবং Lucia চরিত্র দুটি Port Gellhorn ও Vice City-র দিকে অগ্রসর হওয়ার সাথে সাথে গেমপ্লে ও গল্পের জটিলতা ধাপে ধাপে বাড়ে।",
-    "এর বিপরীতে, GTA 5-এ এমন ধারাবাহিক অগ্রগতির বদলে শুরুতেই Los Santos-এ তীব্র অ্যাকশন দেখা যায়।"
-   ],
-   "addedAt": 1797087968622
-  },
-  {
-   "id": "n47ybsm",
-   "category": "Cinema & Gaming",
-   "fallbackKind": "cinema",
-   "title_en": "John Leguizamo and Jaafar Jackson Discuss Recent Acting Roles",
-   "title_bn": "অভিনয়ের অভিজ্ঞতা নিয়ে আলোচনায় John Leguizamo ও Jaafar Jackson",
-   "source": "Variety",
-   "date": "Dec 12, 2026",
-   "time": "8:00 PM",
-   "url": "https://variety.com/2026/film/features/john-leguizamo-jaafar-jackson-the-odyssey-michael-challenges-1236966241/",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Jaafar-Jackson-John-Leguizamo-Actors-on-Actors.jpg",
-   "publishedAt": 1797084000000,
-   "en": [
-    "John Leguizamo plays a surrogate father to Matt Damon's character in Christopher Nolan's epic The Odyssey.",
-    "Jaafar Jackson portrays his uncle, the late pop singer Michael Jackson, in the biopic Michael.",
-    "Jackson shared that working on Michael was his very first time acting and visiting a film set.",
-    "To prepare for the role, Jackson spent months reading books in Michael's voice, practicing choreography, and doing acting exercises.",
-    "Leguizamo noted that The Odyssey was recorded using American accents rather than traditional British accents."
-   ],
-   "bn": [
-    "Christopher Nolan-এর মহাকাব্যিক The Odyssey চলচ্চিত্রে John Leguizamo অভিনেতা Matt Damon-এর চরিত্রের অভিভাবক হিসেবে অভিনয় করেছেন।",
-    "Michael নামের বায়োপিকে Jaafar Jackson তার প্রয়াত চাচা পপ তারকা Michael Jackson-এর চরিত্রে রূপদান করেছেন।",
-    "Jackson জানান যে Michael চলচ্চিত্রের মাধ্যমেই তিনি জীবনে প্রথমবারের মতো অভিনয় এবং শুটিং সেটে পা রাখেন।",
-    "চরিত্রটির প্রস্তুতির জন্য Jackson কয়েক মাস ধরে Michael-এর কণ্ঠ অনুকরণ করে বই পড়েছেন, নাচের মুদ্রা তুলেছেন এবং অভিনয়ের অনুশীলন করেছেন।",
-    "Leguizamo উল্লেখ করেন যে The Odyssey চলচ্চিত্রে চিরাচরিত ব্রিটিশ অ্যাকসেন্টের পরিবর্তে আমেরিকান অ্যাকসেন্টে সংলাপ ধারণ করা হয়েছে।"
-   ],
-   "addedAt": 1797087968622
-  },
-  {
-   "id": "n1cadvdb",
-   "category": "Cinema & Gaming",
-   "fallbackKind": "cinema",
-   "title_en": "Ruben Ostlund Discusses Story Dilemmas and Modern Distractions",
-   "title_bn": "চলচ্চিত্রের দ্বন্দ্ব ও আধুনিক বিভ্রান্তি নিয়ে Ruben Ostlund",
-   "source": "Variety",
-   "date": "Dec 12, 2026",
-   "time": "6:40 PM",
-   "url": "https://variety.com/2026/film/festivals/ruben-ostlund-coldplay-kiss-cam-clip-gender-cliches-dilemmas-1236973085/",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Ostlund-masterclass.jpg",
-   "publishedAt": 1797079230000,
-   "en": [
-    "Swedish filmmaker Ruben Ostlund hosted a masterclass on absurdity and reality at the 8th Hainan Island International Film Festival.",
-    "Ostlund explained that his films are structured around dilemmas where characters face challenging choices that each carry consequences.",
-    "He criticized modern cinema tropes, arguing that films frequently portray women as victims and men as suspects.",
-    "Ostlund recalled an interview where he noticed the entire room looking at their phones instead of listening to him speak.",
-    "Guest speaker and Chinese director Wei Shujun agreed that awkward real-life dilemmas can provide strong dramatic tension in filmmaking."
-   ],
-   "bn": [
-    "সুইডিশ চলচ্চিত্র নির্মাতা Ruben Ostlund অষ্টম Hainan Island International Film Festival-এ বাস্তবতা ও অসঙ্গতি নিয়ে একটি মাস্টারক্লাস পরিচালনা করেন।",
-    "Ostlund ব্যাখ্যা করেন যে তার চলচ্চিত্রগুলি এমন উভয়সংকটের ওপর গঠিত যেখানে প্রতিটি সিদ্ধান্তের কঠিন পরিণতি থাকে।",
-    "তিনি আধুনিক চলচ্চিত্রের ধারণার সমালোচনা করে বলেন যে ছবিগুলোতে প্রায়ই নারীদের ভুক্তভোগী এবং পুরুষদের সন্দেহভাজন হিসেবে দেখানো হয়।",
-    "Ostlund একটি সাক্ষাৎকারের স্মৃতি স্মরণ করেন যেখানে তিনি লক্ষ্য করেন যে উপস্থিত সবাই তার কথা না শুনে ফোনের দিকে তাকিয়ে ছিল।",
-    "অতিথি বক্তা ও চীনা পরিচালক Wei Shujun একমত পোষণ করেন যে বাস্তব জীবনের বিব্রতকর মুহূর্তগুলো চলচ্চিত্রে শক্তিশালী নাটকীয়তা তৈরি করতে পারে।"
-   ],
-   "addedAt": 1797087968622
-  },
-  {
-   "id": "n1iqxvw3",
-   "category": "Cinema & Gaming",
-   "fallbackKind": "cinema",
-   "title_en": "Epic Games Removes Misleading Fortnite Video by Ali-A",
-   "title_bn": "Ali-A-এর বিভ্রান্তিকর Fortnite ভিডিও সরিয়ে দিল Epic Games",
-   "source": "Eurogamer",
-   "date": "Dec 12, 2026",
-   "time": "6:35 PM",
-   "url": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
-   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-12.22.53.png?width=690&quality=85&format=jpg&auto=webp",
-   "publishedAt": 1797078950000,
-   "en": [
-    "Epic Games removed a video by YouTuber Ali-A that claimed entering his creator code would unlock a rumoured Infinite Token in Fortnite.",
-    "The publisher stated that misleading players about the benefits of using a creator code is not allowed under its rules.",
-    "There is no evidence that the rumoured Infinite Token actually exists in the game.",
-    "Fellow creator Barrybee had publicly called out the clip on social media before it was taken down.",
-    "Separately, Epic Games has expanded its use of generative AI tools across projects such as Unreal Engine 6 and the Epic Games Launcher."
-   ],
-   "bn": [
-    "Epic Games ইউটিউবার Ali-A-এর একটি ভিডিও সরিয়ে দিয়েছে, যেখানে দাবি করা হয়েছিল যে তার ক্রিয়েটর কোড ব্যবহার করলে Fortnite-এ গুঞ্জন ওঠা Infinite Token পাওয়া যাবে।",
-    "গেম নির্মাতা প্রতিষ্ঠানটি জানায় যে ক্রিয়েটর কোড ব্যবহারের সুবিধা নিয়ে খেলোয়াড়দের বিভ্রান্ত করা তাদের নিয়মের পরিপন্থী।",
-    "গেমে কথিত এই Infinite Token বাস্তবে থাকার কোনো প্রমাণ নেই।",
-    "ভিডিওটি সরিয়ে নেওয়ার আগে Barrybee নামের আরেকজন ক্রিয়েটর সামাজিক যোগাযোগমাধ্যমে প্রকাশ্যে এটির সমালোচনা করেছিলেন।",
-    "এদিকে Epic Games তাদের Unreal Engine 6 এবং Epic Games Launcher-এর মতো বিভিন্ন প্রকল্পে জেনারেটিভ এআই-এর ব্যবহার বাড়িয়েছে।"
-   ],
-   "addedAt": 1797087968623
-  },
-  {
-   "id": "n8qrbvw",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "US Weather Outlook for the Geminid Meteor Shower",
-   "title_bn": "জেমিনিড উল্কাবৃষ্টির সময় মার্কিন যুক্তরাষ্ট্রের আবহাওয়ার পূর্বাভাস",
-   "source": "Space.com",
-   "date": "Dec 12, 2026",
-   "time": "9:00 PM",
-   "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
-   "image": "https://cdn.mos.cms.futurecdn.net/H9ZGKVmJaz7t2j5j5oU2oJ-1920-80.jpg",
-   "publishedAt": 1797087600000,
-   "en": [
-    "The Geminid meteor shower will reach its peak overnight on December 13 to 14.",
-    "Clear viewing skies across the contiguous United States are expected to be only about a 50-50 proposition.",
-    "Storm systems will bring widespread clouds, rain, and snow to areas east of the Mississippi River and parts of the northwest.",
-    "Regions with clear skies, such as the Desert Southwest and parts of the central plains, will face very cold nighttime temperatures.",
-    "Observers are advised to stay warm with heavy blankets, sleeping bags, and warm drinks like hot cocoa or tea."
-   ],
-   "bn": [
-    "জেমিনিড উল্কাবৃষ্টি ১৩ থেকে ১৪ ডিসেম্বরের মধ্যবর্তী রাতে সর্বোচ্চ শিখরে পৌঁছাবে।",
-    "সংলগ্ন মার্কিন যুক্তরাষ্ট্র জুড়ে পরিষ্কার আকাশ দেখার সম্ভাবনা মাত্র প্রায় পঞ্চাশ-পঞ্চাশ বলে ধারণা করা হচ্ছে।",
-    "ঝড়ো আবহাওয়ার কারণে মিসিসিপি নদীর পূর্বাঞ্চল এবং উত্তর-পশ্চিমাঞ্চলের কিছু অংশে ব্যাপক মেঘ, বৃষ্টি এবং তুষারপাত হতে পারে।",
-    "মরুভূমি দক্ষিণ-পশ্চিম এবং মধ্য সমভূমির মতো যে অঞ্চলগুলিতে আকাশ পরিষ্কার থাকবে, সেখানে রাতের তাপমাত্রা অত্যন্ত ঠান্ডা থাকবে।",
-    "উল্কাবৃষ্টি পর্যবেক্ষণকারীদের ভারী কম্বল, স্লিপিং ব্যাগ এবং গরম কোকো বা চায়ের মতো উষ্ণ পানীয় ব্যবহার করে উষ্ণ থাকার পরামর্শ দেওয়া হয়েছে।"
-   ],
-   "addedAt": 1797088084144
-  },
-  {
-   "id": "n1pyhu2c",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "NASA's Pioneer 8 Mission to Study the Sun",
-   "title_bn": "সূর্য পর্যবেক্ষণে নাসার পায়োনিয়ার ৮ অভিযান",
-   "source": "Space.com",
-   "date": "Dec 12, 2026",
-   "time": "8:28 PM",
-   "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026",
-   "image": "https://cdn.mos.cms.futurecdn.net/HbB5UVX3dwtGidFgx4oJpm-1920-80.jpg",
-   "publishedAt": 1797085704000,
-   "en": [
-    "On December 12, 1967, NASA prepared to launch the Pioneer 8 spacecraft on a mission to study the sun.",
-    "The spacecraft lifted off a day later on a Thor-Delta rocket from Cape Canaveral, Florida.",
-    "Pioneer 8 was the third in a series of solar-orbiting satellites built to observe solar winds, magnetic fields, and cosmic rays.",
-    "The Pioneer missions created the first satellite network capable of monitoring space weather and solar storms.",
-    "Flight controllers monitored data from the probe for nearly 30 years until only its electric field detector remained operational past 1982."
-   ],
-   "bn": [
-    "১৯৬৭ সালের ১২ ডিসেম্বর নাসা সূর্য পর্যবেক্ষণের এক অভিযানে পায়োনিয়ার ৮ মহাকাশযান উৎক্ষেপণের প্রস্তুতি নিচ্ছিল।",
-    "মহাকাশযানটি একদিন পর ফ্লোরিডার কেপ ক্যানাভেরাল থেকে থর-ডেল্টা রকেটের মাধ্যমে উৎক্ষেপণ করা হয়।",
-    "সৌর বায়ু, চৌম্বক ক্ষেত্র এবং মহাজাগতিক রশ্মি পর্যবেক্ষণের জন্য তৈরি সৌর-কক্ষপথের উপগ্রহগুলোর মধ্যে পায়োনিয়ার ৮ ছিল তৃতীয়।",
-    "পায়োনিয়ার মিশনগুলো মহাকাশের আবহাওয়া ও সৌর ঝড় পর্যবেক্ষণ করতে সক্ষম বিশ্বের প্রথম উপগ্রহ নেটওয়ার্ক তৈরি করেছিল।",
-    "ফ্লাইট নিয়ন্ত্রকরা প্রায় ৩০ বছর ধরে এই মহাকাশযানের তথ্য পর্যবেক্ষণ করেছিলেন, যার মধ্যে ১৯৮২ সালের পরও শুধুমাত্র ইলেকট্রিক ফিল্ড ডিটেক্টর কার্যকর ছিল।"
-   ],
-   "addedAt": 1797088084144
-  },
-  {
-   "id": "nb9s4ju",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "Asteroid 3200 Phaethon and the Geminids",
-   "title_bn": "গ্রহাণু ৩২০০ ফায়েথন এবং জেমিনিড উল্কাবৃষ্টি",
-   "source": "NASA",
-   "date": "Dec 12, 2026",
-   "time": "11:05 AM",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590&h=1077&fit=clip",
-   "publishedAt": 1797051900000,
-   "en": [
-    "The near-Earth asteroid 3200 Phaethon is recognized as the source of the annual Geminid meteor shower.",
-    "Unlike most meteor showers originating from comets, this rocky asteroid has an orbital period of 1.4 years.",
-    "The asteroid's closest approach to the Sun brings it well within the orbit of the planet Mercury.",
-    "A featured telescopic image from December 13, 2017, captured the asteroid moving alongside streaks from the meteor shower.",
-    "The Geminid shower peaks around December 13 and 14, while 3200 Phaethon's next close approach to Earth will not occur until 2093."
-   ],
-   "bn": [
-    "পৃথিবীর নিকটবর্তী গ্রহাণু ৩২০০ ফায়েথনকে বার্ষিক জেমিনিড উল্কাবৃষ্টির উৎস হিসেবে চিহ্নিত করা হয়েছে।",
-    "ধূমকেতু থেকে উৎপন্ন অধিকাংশ উল্কাবৃষ্টির মতো না হয়ে, এই পাথুরে গ্রহাণুটির কক্ষপথ পর্যায়কাল ১.৪ বছর।",
-    "সূর্যের সবচেয়ে কাছে পৌঁছানোর সময় গ্রহাণুটি বুধ গ্রহের কক্ষপথের বেশ ভেতরে চলে আসে।",
-    "২০১৭ সালের ১৩ ডিসেম্বরের একটি দূরবীক্ষণ চিত্রে উল্কাবৃষ্টির আলোর রেখার পাশাপাশি গ্রহাণুটির গতিপথ ধরা পড়েছিল।",
-    "জেমিনিড উল্কাবৃষ্টি প্রতি বছর ১৩ ও ১৪ ডিসেম্বরের কাছাকাছি সময়ে শীর্ষে পৌঁছায়, তবে পৃথিবীতে ৩২০০ ফায়েথনের পরবর্তী ঘনিষ্ঠ আগমন ২০৯৩ সালের আগে ঘটবে না।"
-   ],
-   "addedAt": 1797088084144
-  },
-  {
-   "id": "nky9288",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "Japan Hands Over Health Post in Kavrepalanchok",
-   "title_bn": "কাভ্রেপালনচোকে স্বাস্থ্যকেন্দ্র হস্তান্তর করল জাপান",
-   "source": "The Himalayan Times",
-   "date": "Dec 11, 2026",
-   "time": "1:05 PM",
-   "url": "https://thehimalayantimes.com/nepal/japan-hands-over-health-post-built-with-113096-grant-in-kavrepalanchok",
-   "image": "https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/12/11/52229.jpeg",
-   "publishedAt": 1796972758000,
-   "en": [
-    "The Government of Japan handed over a newly constructed health post to Chaurideurali Rural Municipality in Kavrepalanchok.",
-    "The project was built using a grant of $113,096 provided under the Grant Assistance for Grassroots Human Security Projects.",
-    "The health post is designed to provide free medical services to local residents.",
-    "To ensure uninterrupted service, the facility is equipped with medical tools, furniture, and a backup solar power system.",
-    "More than 200 grassroots projects have been implemented in Nepal since the Japanese program began in 1991."
-   ],
-   "bn": [
-    "জাপান সরকার কাভ্রেপালনচোকের চৌরিদেউরালি গ্রামীণ পৌরসভায় একটি নবনির্মিত স্বাস্থ্যকেন্দ্র হস্তান্তর করেছে।",
-    "প্রকল্পটি গ্রান্ট অ্যাসিস্ট্যান্স ফর গ্রাসরুটস হিউম্যান সিকিউরিটি প্রজেক্টস-এর অধীনে ১,১৩,০৯৬ ডলার অনুদানে নির্মিত হয়েছে।",
-    "এই স্বাস্থ্যকেন্দ্রটি স্থানীয় বাসিন্দাদের বিনামূল্যে চিকিৎসা সেবা প্রদানের উদ্দেশ্যে তৈরি করা হয়েছে।",
-    "স্বাস্থ্যসেবা নিরবচ্ছিন্ন রাখতে কেন্দ্রটিতে চিকিৎসা সরঞ্জাম, আসবাবপত্র এবং ব্যাকআপ সৌর বিদ্যুৎ ব্যবস্থা রাখা হয়েছে।",
-    "১৯৯১ সালে এই জাপানি কর্মসূচি শুরু হওয়ার পর থেকে নেপালে ২০০টিরও বেশি তৃণমূল প্রকল্প বাস্তবায়িত হয়েছে।"
-   ],
-   "addedAt": 1797088084144
-  },
-  {
-   "id": "nui7wow",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Nothing Ear (a) Earbuds Receive Discount on Amazon",
-   "title_bn": "অ্যামাজনে Nothing Ear (a) ইয়ারবাডে মূল্যছাড়",
-   "source": "SoundGuys",
-   "date": "Dec 11, 2026",
-   "time": "9:32 PM",
-   "url": "https://www.soundguys.com/nothing-ear-a-price-drop-167467/",
-   "image": "https://www.soundguys.com/wp-content/uploads/2024/05/Nothing-Ear-a-hero.jpg",
-   "publishedAt": 1797003137000,
-   "en": [
-    "The Nothing Ear (a) noise-canceling earbuds are currently discounted to $55 on Amazon from their original $79 price.",
-    "These earbuds feature hybrid active noise canceling that can reduce up to 45dB of background sound.",
-    "Six built-in microphones help maintain voice clarity during calls, while wear detection automatically pauses audio when an earbud is removed.",
-    "With ANC turned off, the earbuds and charging case together provide up to 42.5 hours of total playback time.",
-    "The device carries an IP54 rating for dust and splash resistance and supports dual connection across devices."
-   ],
-   "bn": [
-    "অ্যামাজনে Nothing Ear (a) নয়েজ-ক্যানসেলিং ইয়ারবাডের দাম মূল ৭৯ ডলার থেকে কমে বর্তমানে ৫৫ ডলারে নেমেছে।",
-    "এই ইয়ারবাডে হাইব্রিড অ্যাক্টিভ নয়েজ ক্যানসেলেশন রয়েছে, যা পটভূমির ৪৫ ডেসিবেল পর্যন্ত শব্দ কমাতে পারে।",
-    "এতে থাকা ছয়টি মাইক্রোফোন কলের সময় কণ্ঠ পরিষ্কার রাখতে সাহায্য করে এবং কান থেকে খুললে অডিও স্বয়ংক্রিয়ভাবে থেমে যায়।",
-    "এএনসি বন্ধ রাখলে ইয়ারবাড এবং চার্জিং কেস মিলিয়ে মোট ৪২.৫ ঘণ্টা পর্যন্ত প্লেব্যাক সুবিধা পাওয়া যায়।",
-    "ডিভাইসটিতে ধুলো ও পানির ছিটেফোঁটা প্রতিরোধের জন্য IP54 রেটিং রয়েছে এবং এটি একই সাথে দুটি ডিভাইসে সংযোগ সমর্থন করে।"
-   ],
-   "addedAt": 1797003432866
-  },
-  {
-   "id": "n1j8j7qy",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Comparison Between Rega Replay and Pro-Ject Primary E Turntables",
-   "title_bn": "Rega Replay এবং Pro-Ject Primary E টার্নটেবিলের তুলনা",
-   "source": "What Hi-Fi?",
-   "date": "Dec 11, 2026",
-   "time": "9:13 PM",
-   "url": "https://www.whathifi.com/hi-fi/turntables/rega-replay-vs-pro-ject-primary-e-which-entry-level-turntable-is-better",
-   "image": "https://cdn.mos.cms.futurecdn.net/apkSoefQEutBHd9zqK7Vmm-1920-80.jpg",
-   "publishedAt": 1797002026000,
-   "en": [
-    "The Rega Replay and the Pro-Ject Primary E are two entry-level manual belt-drive turntables competing in the budget audio market.",
-    "The Pro-Ject Primary E is priced at £249 or $279, making it a cheaper option than the Rega Replay, which costs £259 or $395.",
-    "For audio playback, the Primary E features an aluminium tonearm with an Ortofon OM5E cartridge, while the Replay uses a Rega Carbon cartridge.",
-    "The Rega Replay incorporates a skeletal plinth design with an MDF core to reduce unwanted resonance.",
-    "Both turntables include dust covers to help keep their chassis clean during everyday use."
-   ],
-   "bn": [
-    "Rega Replay এবং Pro-Ject Primary E হলো বাজেট অডিও বাজারের জন্য তৈরি দুটি এন্ট্রি-লেভেল ম্যানুয়াল বেল্ট-ড্রাইভ টার্নটেবিল।",
-    "Pro-Ject Primary E-এর দাম ২৪৯ পাউন্ড বা ২৭৯ ডলার, যা ২৫৯ পাউন্ড বা ৩৯৫ ডলার মূল্যের Rega Replay-এর চেয়ে সাশ্রয়ী।",
-    "গান বাজানোর জন্য Primary E-তে Ortofon OM5E কার্টিজসহ একটি অ্যালুমিনিয়াম টোনআর্ম রয়েছে, আর Replay ব্যবহার করে Rega Carbon কার্টিজ।",
-    "অনাকাঙ্ক্ষিত কম্পন কমাতে Rega Replay-তে এমডিএফ কোরযুক্ত একটি কঙ্কাল আকৃতির প্লিন্থ নকশা ব্যবহার করা হয়েছে।",
-    "দৈনন্দিন ব্যবহারে বডি ধুলামুক্ত রাখতে উভয় টার্নটেবিলের সাথেই ডাস্ট কভার দেওয়া হয়েছে।"
-   ],
-   "addedAt": 1797003432866
-  },
-  {
-   "id": "nk4igj9",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Godox Introduces Three Novelty Keychain Mini Cameras",
-   "title_bn": "তিনটি নতুন কিচেন মিনি ক্যামেরা এনেছে Godox",
-   "source": "PetaPixel",
-   "date": "Dec 11, 2026",
-   "time": "8:16 PM",
-   "url": "https://petapixel.com/2026/12/11/godox-joins-the-keychain-camera-craze-with-film-roll-cassette-tape-and-cat-designs/",
-   "image": "https://petapixel.com/assets/uploads/2026/12/godox-c-series-keychain-cameras-1.jpg",
-   "publishedAt": 1796998568000,
-   "en": [
-    "Godox has introduced three new keychain mini cameras named the C210, C220, and C230.",
-    "The trio features distinct exterior designs inspired by a classic film camera, an audio cassette, and a cat.",
-    "Each lightweight camera weighs under 20 grams, attaches easily to keychains, and captures both photos and videos.",
-    "The film-roll style C210 model includes a screen on the bottom that allows users to preview negative film.",
-    "Godox plans to sell the C210 for $24.90, while the C220 and C230 are each priced at $22.90."
-   ],
-   "bn": [
-    "Godox ব্র্যান্ড C210, C220 এবং C230 নামে তিনটি নতুন কিচেন মিনি ক্যামেরা উন্মোচন করেছে।",
-    "এই তিনটি ক্যামেরার নকশা ক্লাসিক ফিল্ম ক্যামেরা, অডিও ক্যাসেট এবং বিড়াল থেকে অনুপ্রাণিত হয়ে তৈরি করা হয়েছে।",
-    "২০ গ্রামেরও কম ওজনের এই হালকা ক্যামেরাগুলো কিচেনে আটকানো যায় এবং এগুলো দিয়ে ছবি ও ভিডিও তোলা যায়।",
-    "ফিল্ম-রোল ডিজাইনের C210 মডেলটির নিচে একটি পর্দা রয়েছে, যার সাহায্যে ব্যবহারকারীরা নেগেটিভ ফিল্ম দেখতে পারেন।",
-    "Godox C210 মডেলটি ২৪.৯০ ডলারে এবং C220 ও C230 মডেল দুটি ২২.৯০ ডলারে বিক্রির পরিকল্পনা করা হয়েছে।"
-   ],
-   "addedAt": 1797003432866
-  },
-  {
-   "id": "ndlang8",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Epson Showcases EH-LS970 Flagship UST Projector",
-   "title_bn": "নতুন ফ্ল্যাগশিপ ইউএসটি প্রজেক্টর প্রদর্শন করল Epson",
-   "source": "What Hi-Fi?",
-   "date": "Dec 11, 2026",
-   "time": "8:00 PM",
-   "url": "https://www.whathifi.com/tv-home-cinema/projectors/ive-seen-epsons-new-flagship-ust-projector-and-it-could-challenge-awol-and-hisense-to-be-your-living-room-tv-replacement",
-   "image": "https://cdn.mos.cms.futurecdn.net/puGPpspheEqKGLGz2hMTJE-1920-80.jpg",
-   "publishedAt": 1796997600000,
-   "en": [
-    "Epson demonstrated its latest flagship ultra-short-throw projector, the Epson Lifestudio Grand Plus EH-LS970.",
-    "The projector claims a high brightness output of 4,000 lumens to help overcome ambient light in living rooms.",
-    "It utilizes 3LCD display technology with dedicated liquid crystal panels for red, green, and blue light.",
-    "This 3LCD design prevents the rainbow effect that commonly appears around bright objects in DLP projectors.",
-    "During the showcase, a Nintendo Switch 2 running Mario Kart World was connected to display the projector's vivid image quality."
-   ],
-   "bn": [
-    "Epson তাদের সর্বশেষ ফ্ল্যাগশিপ আল্ট্রা-শর্ট-থ্রো প্রজেক্টর Epson Lifestudio Grand Plus EH-LS970 প্রদর্শন করেছে।",
-    "বসার ঘরের সাধারণ আলোতেও পরিষ্কার দৃশ্য দেখাতে এই প্রজেক্টরে ৪,০০০ লুমেন উজ্জ্বলতার দাবি করা হয়েছে।",
-    "এতে 3LCD ডিসপ্লে প্রযুক্তি ব্যবহৃত হয়েছে, যেখানে লাল, সবুজ এবং নীল রঙের জন্য আলাদা লিকুইড ক্রিস্টাল প্যানেল রয়েছে।",
-    "এই 3LCD নকশার ফলে DLP প্রজেক্টরে উজ্জ্বল বস্তুর চারপাশে দেখা যাওয়া রেইনবো এফেক্ট বা রঙের বিচ্যুতি ঘটে না।",
-    "প্রদর্শনী চলাকালীন প্রজেক্টরটির উজ্জ্বল ছবির মান তুলে ধরতে Mario Kart World চলা একটি Nintendo Switch 2 যুক্ত করা হয়েছিল।"
-   ],
-   "addedAt": 1797003432866
-  },
-  {
-   "id": "nhps00f",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "Understanding Real Gas Effects in Aerodynamics",
-   "title_bn": "বায়ুগতিবিদ্যায় প্রকৃত গ্যাসীয় প্রভাব",
-   "source": "NASA",
-   "date": "Dec 11, 2026",
-   "time": "9:36 PM",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/real-gas-effects/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/07/realgas.gif?w=708",
-   "publishedAt": 1797003376000,
-   "en": [
-    "When an object moves through a gas, the surrounding gas molecules are disturbed and aerodynamic forces are created.",
-    "The Mach number represents the ratio of the object's speed to the speed of sound in the gas.",
-    "The total temperature of a moving gas flow is the sum of its static temperature and dynamic temperature.",
-    "Stagnation temperature and total temperature share the same value at an object's stagnation point.",
-    "Air is calorically perfect at subsonic speeds but becomes calorically imperfect under low hypersonic conditions."
-   ],
-   "bn": [
-    "যখন কোনো বস্তু গ্যাসের মধ্য দিয়ে চলাচল করে, তখন চারপাশের গ্যাসের অণুগুলো বিক্ষিপ্ত হয় এবং বায়ুগতিশীল বল তৈরি হয়।",
-    "ম্যাক সংখ্যা গ্যাসের মধ্যে বস্তুর গতি ও শব্দের গতির অনুপাতকে নির্দেশ করে।",
-    "চলন্ত গ্যাস প্রবাহের মোট তাপমাত্রা হলো এর স্থির তাপমাত্রা এবং গতিশীল তাপমাত্রার সমষ্টি।",
-    "কোনো বস্তুর স্থবির বিন্দুতে স্থবির তাপমাত্রা এবং মোট তাপমাত্রার মান একই থাকে।",
-    "বাতাস সাবসনিক গতিতে ক্যালোরিকভাবে নিখুঁত থাকলেও নিম্ন হাইপারসনিক পরিস্থিতিতে ক্যালোরিকভাবে অনিখুঁত হয়ে পড়ে।"
-   ],
-   "addedAt": 1797003576737
-  },
-  {
-   "id": "n4ucglz",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "Specific Heat Capacity in Calorically Imperfect Gases",
-   "title_bn": "ক্যালোরিকভাবে অনিখুঁত গ্যাসে আপেক্ষিক তাপ ধারণক্ষমতা",
-   "source": "NASA",
-   "date": "Dec 11, 2026",
-   "time": "9:36 PM",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/calorically-imperf/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/07/realspec.gif?w=710",
-   "publishedAt": 1797003362000,
-   "en": [
-    "Thermodynamics is a branch of physics that studies the energy and work of a system.",
-    "When the flight Mach number exceeds three, some kinetic energy of the moving object turns into heat.",
-    "For air moving at low speeds, the ratio of specific heat capacities is a constant value of 1.4.",
-    "Air behaves as calorically perfect at subsonic speeds and becomes calorically imperfect at low hypersonic conditions.",
-    "Specific heat capacity changes with temperature as the vibrational modes of nitrogen and oxygen are excited."
-   ],
-   "bn": [
-    "তাপগতিবিদ্যা হলো পদার্থবিজ্ঞানের একটি শাখা যা কোনো ব্যবস্থার শক্তি এবং কাজ নিয়ে আলোচনা করে।",
-    "যখন উড্ডয়নের ম্যাক সংখ্যা তিনের বেশি হয়, তখন চলমান বস্তুর কিছু গতিশক্তি তাপে রূপান্তরিত হয়।",
-    "কম গতিতে চলমান বাতাসের জন্য আপেক্ষিক তাপ ধারণক্ষমতার অনুপাত ১.৪ এর একটি নির্দিষ্ট ধ্রুবক।",
-    "বাতাস সাবসনিক গতিতে ক্যালোরিকভাবে নিখুঁত থাকে এবং নিম্ন হাইপারসনিক পরিস্থিতিতে ক্যালোরিকভাবে অনিখুঁত হয়ে ওঠে।",
-    "নাইট্রোজেন এবং অক্সিজেন অণুর কম্পনশীল অবস্থা সক্রিয় হওয়ার কারণে তাপমাত্রার সাথে সাথে আপেক্ষিক তাপ ধারণক্ষমতা পরিবর্তিত হয়।"
-   ],
-   "addedAt": 1797003576737
-  },
-  {
-   "id": "n13j3s3e",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "NASA Voyager 1 Resumes Contact from Interstellar Space",
-   "title_bn": "আন্তঃনাক্ষত্রিক মহাকাশ থেকে আবার যোগাযোগ শুরু করেছে নাসার ভয়েজার ১",
-   "source": "Space.com",
-   "date": "Dec 11, 2026",
-   "time": "9:33 PM",
-   "url": "https://www.space.com/space-exploration/voyager/nasas-voyager-1-probe-phones-home-from-interstellar-space-after-4-weeks-of-silence",
-   "image": "https://cdn.mos.cms.futurecdn.net/V2VwaZ35KwrhuT5CZCWXhR-1920-80.jpg",
-   "publishedAt": 1797003222000,
-   "en": [
-    "NASA's Voyager 1 probe stopped sending science and engineering data on November 14.",
-    "Mission managers knew the spacecraft was still alive because its carrier signal remained active.",
-    "The spacecraft resumed sending engineering data after the team reset its flight data subsystem computer.",
-    "Engineers are examining memory readouts to identify the cause of the recent system vector glitch.",
-    "Located 6.1 billion miles away in interstellar space, Voyager 1 requires over 24 hours to transmit signals to Earth."
-   ],
-   "bn": [
-    "নাসার ভয়েজার ১ মহাকাশযান ১৪ নভেম্বর বিজ্ঞান ও প্রকৌশল সংক্রান্ত তথ্য পাঠানো বন্ধ করে দেয়।",
-    "মিশন পরিচালকরা বুঝতে পেরেছিলেন যে মহাকাশযানটি চালু ছিল, কারণ এর বাহক সংকেত তখনও সক্রিয় ছিল।",
-    "দলটির সদস্যরা ফ্লাইট ডেটা সাবসিস্টেম কম্পিউটার রিসেট করার পর মহাকাশযানটি পুনরায় প্রকৌশল তথ্য পাঠানো শুরু করে।",
-    "সাম্প্রতিক সিস্টেম ভেক্টর ত্রুটির কারণ চিহ্নিত করতে প্রকৌশলীরা মেমরির সম্পূর্ণ তথ্য পরীক্ষা করছেন।",
-    "আন্তঃনাক্ষত্রিক মহাকাশে ৬.১ বিলিয়ন মাইল দূরে অবস্থিত ভয়েজার ১ থেকে পৃথিবীতে সংকেত পৌঁছাতে ২৪ ঘণ্টারও বেশি সময় লাগে।"
-   ],
-   "addedAt": 1797003576737
-  },
-  {
-   "id": "n1o9l7qj",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "Review of the Rossetta 3D Galaxy Star Projector",
-   "title_bn": "রোসেটা থ্রিডি গ্যালাক্সি স্টার প্রজেক্টরের পর্যালোচনা",
-   "source": "Space.com",
-   "date": "Dec 11, 2026",
-   "time": "9:00 PM",
-   "url": "https://www.space.com/stargazing/skywatching-kit/this-next-gen-holographic-3d-star-projector-took-me-on-a-journey-to-the-far-reaches-of-the-universe-my-full-review",
-   "image": "https://cdn.mos.cms.futurecdn.net/ZfSgjZJ6DDpAqUiJXqRU6f-1920-80.jpg",
-   "publishedAt": 1797001200000,
-   "en": [
-    "The Rossetta 3D Galaxy Star Projector is a mains-powered unit designed to display animated scenes.",
-    "It features sixty computer-animated scenes, including twenty-five space-themed visuals.",
-    "The projector can cover large walls and ceilings from a distance of ten to twenty feet.",
-    "It includes built-in music and sound effects that can be overridden using Bluetooth connectivity.",
-    "Users can navigate through scenes using either the buttons on the device or the included remote."
-   ],
-   "bn": [
-    "রোসেটা থ্রিডি গ্যালাক্সি স্টার প্রজেক্টর হলো বিদ্যুৎ চালিত একটি যন্ত্র যা অ্যানিমেটেড দৃশ্য প্রদর্শন করে।",
-    "এতে ষাটটি কম্পিউটার-অ্যানিমেটেড দৃশ্য রয়েছে, যার মধ্যে পঁচিশটি মহাকাশ-সম্পর্কিত দৃশ্য অন্তর্ভুক্ত।",
-    "এই প্রজেক্টরটি দশ থেকে বিশ ফুট দূরত্ব থেকে বড় দেয়াল এবং ছাদে দৃশ্য প্রদর্শন করতে পারে।",
-    "এতে নিজস্ব সঙ্গীত এবং শব্দ ব্যবস্থা রয়েছে, যা ব্লুটুথ সংযোগের মাধ্যমে পরিবর্তন করা সম্ভব।",
-    "ব্যবহারকারীরা যন্ত্রের গায়ে থাকা বোতাম বা সাথে থাকা রিমোট কন্ট্রোল ব্যবহার করে দৃশ্যগুলো নিয়ন্ত্রণ করতে পারেন।"
-   ],
-   "addedAt": 1797003576737
   }
  ]
 }
