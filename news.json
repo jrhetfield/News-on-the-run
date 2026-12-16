@@ -1,6 +1,342 @@
 {
- "updated": "2026-12-15T20:01:14.444Z",
+ "updated": "2026-12-16T12:11:37.860Z",
  "stories": [
+  {
+   "id": "ngglvy5",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "Meta Launches AI Agent Muse in India",
+   "title_bn": "ভারতে এআই এজেন্ট মিউজ চালু করল মেটা",
+   "source": "TechCrunch",
+   "date": "Dec 16, 2026",
+   "time": "9:42 AM",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+   "publishedAt": 1797392520000,
+   "en": [
+    "Meta has launched its AI agent Muse in India, beginning with iOS and planning an expansion to Android.",
+    "The agent assists users with shopping, schedules, emails, briefings, and saving money.",
+    "In India, Muse connects with numerous local services, including food delivery and travel platforms, while supporting UPI payments.",
+    "The service offers a free basic tier alongside paid plans priced at ₹1,599 and ₹8,999 per month.",
+    "The rollout follows Meta's decision to restrict third-party AI agents like Instinct and Twin on WhatsApp."
+   ],
+   "bn": [
+    "মেটা ভারতে তাদের এআই এজেন্ট মিউজ চালু করেছে, যা প্রাথমিকভাবে আইওএসে শুরু হয়ে পরে অ্যান্ড্রয়েডে আসবে।",
+    "এই এজেন্ট কেনাকাটা, সময়সূচী তৈরি, ইমেল পরিচালনা, ব্রিফিং এবং অর্থ সাশ্রয়ে ব্যবহারকারীদের সহায়তা করতে পারে।",
+    "ভারতে মিউজ খাদ্য সরবরাহ ও ভ্রমণ প্ল্যাটফর্মসহ একাধিক স্থানীয় সেবার সাথে যুক্ত হয়েছে এবং ইউপিআই পেমেন্ট সমর্থন করে।",
+    "পরিষেবাটিতে একটি বিনামূল্যের প্রাথমিক স্তরের পাশাপাশি প্রতি মাসে ₹১,৫৯৯ এবং ₹৮,৯৯৯ মূল্যের পেইড প্ল্যান রয়েছে।",
+    "হোয়াটসঅ্যাপ থেকে ইন্সটিংক্ট ও টুইনের মতো তৃতীয় পক্ষের এআই এজেন্টদের বাদ দেওয়ার পরেই এই উদ্যোগ নেওয়া হলো।"
+   ],
+   "addedAt": 1797422164238
+  },
+  {
+   "id": "n1f4tm6z",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "The Weather Channel Launches New Flight Tracking App",
+   "title_bn": "দ্য ওয়েদার চ্যানেল এনেছে নতুন ফ্লাইট ট্র্যাকিং অ্যাপ",
+   "source": "9to5Mac",
+   "date": "Dec 16, 2026",
+   "time": "8:58 AM",
+   "url": "https://9to5mac.com/2026/12/15/flights-by-the-weather-channel-iphone-ipad/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/weather-channel-flights.webp?w=1600",
+   "publishedAt": 1797389889000,
+   "en": [
+    "The Weather Channel has released a new app called Flights by The Weather Channel for iPhone and iPad.",
+    "The application informs travelers how likely a flight is to be delayed and the reasons behind the delay.",
+    "A feature called 'Where's My Plane' allows users to monitor their incoming aircraft.",
+    "The app also uses airline-grade forecasts to show predicted turbulence and headwinds along flight paths.",
+    "Flights by The Weather Channel is available as a free download and allows tracking without signing in."
+   ],
+   "bn": [
+    "আইফোন এবং আইপ্যাডের জন্য 'ফ্লাইটস বাই দ্য ওয়েদার চ্যানেল' নামের একটি নতুন অ্যাপ প্রকাশ করেছে দ্য ওয়েদার চ্যানেল।",
+    "অ্যাপ্লিকেশনটি ভ্রমণকারীদের জানায় তাদের ফ্লাইটে বিলম্ব হওয়ার সম্ভাবনা কতটা এবং এর পেছনের কারণ কী।",
+    "'হোয়ারস মাই প্লেন' নামের একটি সুবিধার মাধ্যমে ব্যবহারকারীরা তাদের নির্ধারিত আগত বিমানটি ট্র্যাক করতে পারেন।",
+    "ফ্লাইট চলাকালীন টার্বুলেন্স ও বাতাসের পূর্বাভাস প্রদর্শন করতে অ্যাপটি এয়ারলাইন্সকে দেওয়া পূর্বাভাসের তথ্য ব্যবহার করে।",
+    "'ফ্লাইটস বাই দ্য ওয়েদার চ্যানেল' বিনামূল্যে ডাউনলোড করা যায় এবং সাইন ইন না করেই প্রথম ফ্লাইট ট্র্যাক করার সুযোগ দেয়।"
+   ],
+   "addedAt": 1797422164239
+  },
+  {
+   "id": "n5akfu9",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "LG to Showcase New RGB LED TV with Cyan Backlight",
+   "title_bn": "সায়ান ব্যাকলাইটযুক্ত নতুন আরজিবি এলইডি টিভি প্রদর্শন করবে এলজি",
+   "source": "The Verge",
+   "date": "Dec 16, 2026",
+   "time": "7:00 AM",
+   "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "publishedAt": 1797382800000,
+   "en": [
+    "LG plans to showcase its 116-inch Quad Color Micro RGB AI MRGB99 TV at CES 2027.",
+    "The new television adds a cyan light source alongside traditional red, green, and blue LEDs in the backlight.",
+    "LG claims the TV covers up to 130 percent of the BT.2020 color space area.",
+    "The LED chips used in this model are 33 percent smaller than those found in the company's 2026 units.",
+    "The television will be the first to receive certification from the Natural Colour System."
+   ],
+   "bn": [
+    "সিইএস ২০২৭-এ এলজি তাদের ১১৬ ইঞ্চির 'কোয়াড কালার মাইক্রো আরজিবি এআই এমআরজিবি৯৯' টিভি প্রদর্শন করার পরিকল্পনা করছে।",
+    "নতুন এই টেলিভিশনের ব্যাকলাইটে ঐতিহ্যবাহী লাল, সবুজ এবং নীলের সাথে একটি সায়ান বা আসমানি আলোর উৎস যোগ করা হয়েছে।",
+    "এলজি দাবি করেছে যে এই টিভিটি বিটি.২০২০ কালার স্পেস এরিয়ার ১৩০ শতাংশ পর্যন্ত প্রদর্শন করতে পারে।",
+    "এই মডেলে ব্যবহৃত এলইডি চিপগুলো কোম্পানির ২০২৬ সালের মডেলের তুলনায় ৩৩ শতাংশ ছোট।",
+    "টেলিভিশনটি ন্যাচারাল কালার সিস্টেম থেকে প্রশংসাপত্র বা সার্টিফিকেশন পাওয়া প্রথম টিভি হতে যাচ্ছে।"
+   ],
+   "addedAt": 1797422164239
+  },
+  {
+   "id": "neuqmsb",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "Workaround Enables ChatGPT Skydive to Control iPhones",
+   "title_bn": "কৌশলে আইফোন নিয়ন্ত্রণ করছে চ্যাটজিপিটির স্কাইডাইভ",
+   "source": "9to5Mac",
+   "date": "Dec 16, 2026",
+   "time": "5:54 AM",
+   "url": "https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/openai-skydive.jpg?quality=82&strip=all&w=1600",
+   "publishedAt": 1797378889000,
+   "en": [
+    "OpenAI recently announced Skydive, a tool that lets users direct computer tasks via voice or text.",
+    "Although Skydive is built exclusively for the ChatGPT Mac app, it can interact with iPhones through Apple's iPhone Mirroring feature.",
+    "Tests confirmed that Skydive can navigate and operate iPhone applications displayed on a Mac.",
+    "The only required manual action is granting initial approval for the iPhone Mirroring connection on the mobile device.",
+    "Skydive is currently being distributed to eligible paid subscribers and requires macOS 26 or later."
+   ],
+   "bn": [
+    "ওপেনএআই সম্প্রতি স্কাইডাইভ উন্মোচন করেছে, যা ভয়েস বা টেক্সটের মাধ্যমে কম্পিউটারের কাজকর্ম পরিচালনা করতে পারে।",
+    "স্কাইডাইভ মূলত চ্যাটজিপিটি ম্যাক অ্যাপের জন্য তৈরি হলেও অ্যাপলের আইফোন মিররিং সুবিধার মাধ্যমে এটি আইফোনেও কাজ করে।",
+    "পরীক্ষায় নিশ্চিত হওয়া গেছে যে স্কাইডাইভ ম্যাক পর্দায় থাকা আইফোন অ্যাপগুলোতে সফলভাবে কাজ করতে সক্ষম।",
+    "এ প্রক্রিয়ায় একমাত্র প্রয়োজনীয় ম্যানুয়াল ধাপ হলো আইফোনে প্রারম্ভিক আইফোন মিররিং সংযোগটি অনুমোদন করা।",
+    "স্কাইডাইভ বর্তমানে নির্দিষ্ট পেইড গ্রাহকদের জন্য উন্মুক্ত করা হচ্ছে এবং এর জন্য ম্যাকওএস ২৬ বা তার পরবর্তী সংস্করণ প্রয়োজন।"
+   ],
+   "addedAt": 1797422164239
+  },
+  {
+   "id": "n17o84tj",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "Players Discover Obtainable DSLR Camera in GTA VI",
+   "title_bn": "জিটিএ সিক্স-এ পাওয়া যাচ্ছে ডিএসএলআর ক্যামেরা",
+   "source": "PetaPixel",
+   "date": "Dec 16, 2026",
+   "time": "5:46 PM",
+   "url": "https://petapixel.com/2026/12/16/theres-a-dslr-camera-in-gta-vi-heres-how-you-get-it/",
+   "image": "https://petapixel.com/assets/uploads/2026/12/Camera-GTA-6.jpg",
+   "publishedAt": 1797421606000,
+   "en": [
+    "Players in Grand Theft Auto VI have found a way to add a realistic DSLR-style camera to their inventory.",
+    "To obtain the camera, players must visit the Grassrivers Visitor Center located in Shoeless Caves.",
+    "The player must push an NPC photographer into the water and keep attacking until the camera is dropped.",
+    "After collecting the dropped camera, it remains permanently inside the player's inventory.",
+    "The camera operates similarly to binoculars and lacks other special features beyond the game's standard photo mode."
+   ],
+   "bn": [
+    "গ্র্যান্ড থেফট অটো সিক্স-এর খেলোয়াড়রা তাদের ইনভেন্টরিতে একটি বাস্তবসম্মত ডিএসএলআর ঘরানার ক্যামেরা যুক্ত করার উপায় খুঁজে পেয়েছেন।",
+    "ক্যামেরাটি পেতে খেলোয়াড়দের শুলেস কেভসে অবস্থিত গ্রাসরিভার্স ভিজিটর সেন্টারে যেতে হবে।",
+    "খেলোয়াড়কে একজন এনপিসি আলোকচিত্রীকে ধাক্কা দিয়ে পানিতে ফেলতে হবে এবং ক্যামেরাটি ফেলে না দেওয়া পর্যন্ত আক্রমণ চালিয়ে যেতে হবে।",
+    "ফেলে দেওয়া ক্যামেরাটি সংগ্রহ করার পর তা স্থায়ীভাবে খেলোয়াড়ের ইনভেন্টরিতে যুক্ত হয়ে যায়।",
+    "ক্যামেরাটি বাইনোকুলারের মতো কাজ করে এবং গেমের সাধারণ ফটো মোডের বাইরে এতে বিশেষ কোনো সুবিধা নেই।"
+   ],
+   "addedAt": 1797422384223
+  },
+  {
+   "id": "nowiutl",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "LG Unveils 116-Inch RGB Mini LED TV",
+   "title_bn": "১১৬ ইঞ্চির আরজিবি মিনি এলইডি টিভি উন্মোচন করল এলজি",
+   "source": "What Hi-Fi?",
+   "date": "Dec 16, 2026",
+   "time": "5:31 PM",
+   "url": "https://www.whathifi.com/tv-home-cinema/televisions/lgs-huge-new-rgb-mini-led-tv-promises-richer-purer-and-more-precisely-controlled-colours-backed-up-by-world-first-certification",
+   "image": "https://cdn.mos.cms.futurecdn.net/s8FQdeV7pCHwtG7vrEQMNY-1920-80.jpg",
+   "publishedAt": 1797420710000,
+   "en": [
+    "LG has announced a 116-inch RGB Mini LED television called the MRGB99.",
+    "The television uses an ultra-dense light system that adds a cyan LED alongside red, green, and blue LEDs.",
+    "It has received Natural Colour System certification for colour accuracy and a Colour Crosstalk-Free certification from Intertek.",
+    "The TV is powered by LG's Alpha 11 AI Processor 27, which uses artificial intelligence to optimize image quality in real time.",
+    "For gaming, the screen includes Motion Booster 360 to support Variable Refresh Rates up to 180Hz."
+   ],
+   "bn": [
+    "এলজি এমআরজিবি৯৯ নামের একটি ১১৬ ইঞ্চির আরজিবি মিনি এলইডি টেলিভিশন উন্মোচন করেছে।",
+    "এই টেলিভিশনে একটি অত্যন্ত ঘন আলোক ব্যবস্থা ব্যবহার করা হয়েছে, যা লাল, সবুজ ও নীলের পাশাপাশি একটি সায়ান এলইডি যুক্ত করেছে।",
+    "এটি রঙের সঠিকতার জন্য ন্যাচারাল কালার সিস্টেম সনদ এবং ইন্টারটেক থেকে কালার ক্রসটক-ফ্রি সনদ পেয়েছে।",
+    "টেলিভিশনটিতে রয়েছে এলজি-র আলফা ১১ এআই প্রসেসর ২৭, যা কৃত্রিম বুদ্ধিমত্তা ব্যবহার করে তাৎক্ষণিকভাবে ছবির মান উন্নত করে।",
+    "গেমিংয়ের জন্য স্ক্রিনটিতে মোশন বুস্টার ৩৬০ রয়েছে, যা ১৮০ হার্টজ পর্যন্ত ভ্যারিয়েবল রিফ্রেশ রেট সমর্থন করে।"
+   ],
+   "addedAt": 1797422384223
+  },
+  {
+   "id": "nggk2d1",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "Student Arrested Over AI Image That Caused University Lockdown",
+   "title_bn": "বিশ্ববিদ্যালয়ে আতঙ্ক সৃষ্টিকারী এআই ছবি ছড়ানোর দায়ে ছাত্র গ্রেপ্তার",
+   "source": "PetaPixel",
+   "date": "Dec 16, 2026",
+   "time": "4:47 PM",
+   "url": "https://petapixel.com/2026/12/16/man-arrested-for-sharing-ai-image-that-prompted-university-lockdown/",
+   "image": "https://petapixel.com/assets/uploads/2026/12/university-lockdown-ai-image.jpg",
+   "publishedAt": 1797418059000,
+   "en": [
+    "Nineteen-year-old Christopher Betros was arrested after circulating an AI-generated image of a person with a rifle.",
+    "The fake image prompted a lockdown across three campuses at Quinnipiac University on November 19.",
+    "Police stated that Betros generated and distributed the fabricated picture while the university was already locked down.",
+    "The distribution of the image significantly impacted the emergency response and required additional law enforcement resources.",
+    "Authorities clarified that Betros was not responsible for the initial fake phone call reporting a gunman."
+   ],
+   "bn": [
+    "রাইফেল হাতে এক ব্যক্তির এআই-নির্মিত ছবি ছড়ানোর অভিযোগে উনিশ বছর বয়সী ক্রিস্টোফার বেট্রোসকে গ্রেপ্তার করা হয়েছে।",
+    "এই ভুয়া ছবিটির কারণে ১৯ নভেম্বর কুইনিপিয়াক বিশ্ববিদ্যালয়ের তিনটি ক্যাম্পাসে অবরুদ্ধ অবস্থা জারি করা হয়েছিল।",
+    "পুলিশ জানিয়েছে, বিশ্ববিদ্যালয়টি আগেই অবরুদ্ধ থাকা অবস্থায় বেট্রোস কৃত্রিম বুদ্ধিমত্তা ব্যবহার করে ভুয়া ছবিটি তৈরি ও ছড়িয়ে দেন।",
+    "ছবিটি ছড়িয়ে পড়ার কারণে জরুরি কার্যক্রমে ব্যাপক প্রভাব পড়ে এবং অতিরিক্ত পুলিশ মোতায়েন করতে হয়।",
+    "কর্তৃপক্ষ স্পষ্ট করেছে যে বন্দুকধারীর উপস্থিতির বিষয়ে প্রাথমিক ভুয়া ফোন কলের জন্য বেট্রোস দায়ী ছিলেন না।"
+   ],
+   "addedAt": 1797422384223
+  },
+  {
+   "id": "n797dr",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "Nothing Releases Ear (note) Alongside Competing Soundcore Alternative",
+   "title_bn": "নাথিং ইয়ার (নোট) প্রকাশ এবং সাউন্ডকোরের বিকল্প ইয়ারবাড",
+   "source": "SoundGuys",
+   "date": "Dec 16, 2026",
+   "time": "4:00 PM",
+   "url": "https://www.soundguys.com/nothing-ear-note-alternatives-167620/",
+   "image": "https://www.soundguys.com/wp-content/uploads/2026/07/SG_Nothing-Ear-3a-11.jpg",
+   "publishedAt": 1797415213000,
+   "en": [
+    "Nothing has launched the Ear (note) earbuds, which feature a charging case designed to record audio.",
+    "The Ear (note) sells for $199 at launch and includes one year of the Essential Unlimited subscription.",
+    "As an alternative, the Soundcore Liberty 5 Pro Max earbuds are available for $229.99.",
+    "The Liberty 5 Pro Max case includes built-in microphones and an AMOLED touchscreen to record and transcribe meetings independently.",
+    "In testing, the Soundcore earbuds reduced outside noise by an average of 83 percent and provide two years of free transcription."
+   ],
+   "bn": [
+    "নাথিং তাদের ইয়ার (নোট) ইয়ারবাড বাজারে এনেছে, যাতে অডিও রেকর্ড করার সুবিধাযুক্ত একটি চার্জিং কেস রয়েছে।",
+    "বাজারে আসার সময় ইয়ার (নোট)-এর দাম নির্ধারণ করা হয়েছে ১৯৯ ডলার, যার সাথে এক বছরের এসেনশিয়াল আনলিমিটেড সাবস্ক্রিপশন অন্তর্ভুক্ত রয়েছে।",
+    "বিকল্প হিসেবে সাউন্ডকোর লার্বাটি ৫ প্রো ম্যাক্স ইয়ারবাডটি ২২৯.৯৯ ডলারে পাওয়া যাচ্ছে।",
+    "লার্বাটি ৫ প্রো ম্যাক্স-এর কেসে বিল্ট-ইন মাইক্রোফোন এবং অ্যামোলেড টাচস্ক্রিন রয়েছে, যা ইয়ারবাড ছাড়াই মিটিং রেকর্ড ও প্রতিলিপি তৈরি করতে পারে।",
+    "পরীক্ষায় সাউন্ডকোরের এই ইয়ারবাড বাইরের শব্দ গড়ে ৮৩ শতাংশ পর্যন্ত কমিয়েছে এবং এতে দুই বছরের বিনামূল্যে প্রতিলিপি সেবা পাওয়া যায়।"
+   ],
+   "addedAt": 1797422384223
+  },
+  {
+   "id": "n1wq4mbc",
+   "category": "Space & Travel",
+   "fallbackKind": "space",
+   "title_en": "Roman Space Telescope to Investigate Little Red Dots",
+   "title_bn": "লিটল রেড ডটস রহস্য উন্মোচনে রোমান স্পেস টেলিস্কোপ",
+   "source": "Space.com",
+   "date": "Dec 16, 2026",
+   "time": "5:00 PM",
+   "url": "https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots",
+   "image": "https://cdn.mos.cms.futurecdn.net/GZ6oYubhfSuhvcYVgN8KCo-1920-80.png",
+   "publishedAt": 1797418800000,
+   "en": [
+    "The Nancy Grace Roman Space Telescope has sent its first images back to Earth.",
+    "Astronomers hope Roman can help explain mysterious objects known as Little Red Dots.",
+    "These Little Red Dots were discovered in the early universe by the James Webb Space Telescope.",
+    "Roman will survey a larger area of the cosmos than JWST, though not quite as deep.",
+    "Scientist Xiaohui Fan suggests Little Red Dots may be supermassive black holes wrapped in dust."
+   ],
+   "bn": [
+    "ন্যান্সি গ্রেস রোমান স্পেস টেলিস্কোপ পৃথিবীতে তার প্রথম ছবি পাঠিয়েছে।",
+    "জ্যোতির্বিজ্ঞানীরা আশা করছেন যে রোমান \"লিটল রেড ডটস\" নামের রহস্যময় বস্তুগুলো ব্যাখ্যা করতে সাহায্য করবে।",
+    "এই লিটল রেড ডটগুলো জেমস ওয়েব স্পেস টেলিস্কোপের মাধ্যমে আদি মহাবিশ্বে আবিষ্কৃত হয়েছিল।",
+    "রোমান মহাবিশ্বের তুলনামূলকভাবে বৃহত্তর এলাকা জরিপ করবে, যদিও তা জেডব্লিউএসটি-এর মতো গভীর হবে না।",
+    "বিজ্ঞানী শাওহুই ফ্যানের মতে, লিটল রেড ডটগুলো ধূলিকণায় ঘেরা অতিবৃহৎ ব্ল্যাক হোল হতে পারে।"
+   ],
+   "addedAt": 1797423096359
+  },
+  {
+   "id": "nwv5u6x",
+   "category": "Space & Travel",
+   "fallbackKind": "space",
+   "title_en": "NASA Explores the Baby Eagle Nebula",
+   "title_bn": "বেবি ঈগল নেবুলা তুলে ধরল নাসা",
+   "source": "NASA",
+   "date": "Dec 16, 2026",
+   "time": "11:05 AM",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=2042&h=2048&fit=clip",
+   "publishedAt": 1797397500000,
+   "en": [
+    "LBN 777 is a cosmic cloud also known as the Baby Eagle Nebula or the Vulture Head Nebula.",
+    "Although it is relatively faint, the nebula is cataloged in Beverly Lynds' Catalogue of Bright Nebulas.",
+    "The nebula shines with a yellow-brown glow caused by starlight scattering off tiny dust grains.",
+    "It is located inside the Taurus Molecular Cloud, which contains dust and hydrogen that form young stars.",
+    "Seeing familiar shapes in the sky connects modern astrophotography with ancient cultural stories."
+   ],
+   "bn": [
+    "এলবিএন ৭৭৭ হলো একটি মহাজাগতিক মেঘ, যা বেবি ঈগল নেবুলা বা ভালচার হেড নেবুলা নামেও পরিচিত।",
+    "তুলনামূলকভাবে ক্ষীণ হওয়া সত্ত্বেও নেবুলাটি বেভারলি লিন্ডসের উজ্জ্বল নেবুলার তালিকায় অন্তর্ভুক্ত রয়েছে।",
+    "ক্ষুদ্র ধূলিকণায় তারার আলো ছড়িয়ে পড়ার কারণে এই নেবুলা থেকে হলুদ-বাদামি আভা দেখা যায়।",
+    "এটি বৃষ আণবিক মেঘমালার ভেতরে অবস্থিত, যেখানে থাকা ধূলিকণা ও হাইড্রোজেন নতুন তারা তৈরি করে।",
+    "মহাকাশে পরিচিত রূপ দেখার এই প্রবণতা আধুনিক অ্যাস্ট্রোফটোগ্রাফিকে প্রাচীন সংস্কৃতির গল্পের সাথে সংযুক্ত করে।"
+   ],
+   "addedAt": 1797423096360
+  },
+  {
+   "id": "nnwqckj",
+   "category": "Space & Travel",
+   "fallbackKind": "space",
+   "title_en": "NASA's Aqua Satellite Tracks Late Afternoon Fires in Punjab",
+   "title_bn": "পাঞ্জাবের বিকেলের অগ্নিকাণ্ড পর্যবেক্ষণ করছে নাসার অ্যাকোয়া স্যাটেলাইট",
+   "source": "NASA",
+   "date": "Dec 16, 2026",
+   "time": "11:01 AM",
+   "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg?w=2048&h=1600&fit=clip",
+   "publishedAt": 1797397260000,
+   "en": [
+    "Farmers in northern India regularly burn crop stubble between October and December before planting winter wheat.",
+    "Due to dwindling fuel supplies, orbital shifts pushed the Aqua satellite's passes over Punjab to later in the afternoon.",
+    "These delayed passes allowed Aqua to detect many late-afternoon fires that it previously would have missed.",
+    "Aqua's MODIS sensor recorded roughly 41,500 fire detections in Punjab between October 1 and November 28, 2026.",
+    "Researcher Hiren Jethva recommends using multiple satellite data sources to obtain an accurate picture of fire activity."
+   ],
+   "bn": [
+    "উত্তর ভারতের কৃষকরা শীতকালীন গম রোপণের আগে সাধারণত অক্টোবর থেকে ডিসেম্বরের মধ্যে ফসলের অবশিষ্টাংশ পুড়িয়ে ফেলেন।",
+    "জ্বালানি কমে যাওয়ার কারণে কক্ষপথ পরিবর্তিত হয়ে অ্যাকোয়া স্যাটেলাইটের পাঞ্জাবের ওপর দিয়ে অতিক্রম করার সময় বিকেলে পিছিয়ে গেছে।",
+    "এই দেরিতে পৌঁছানোর কারণে অ্যাকোয়া এমন অনেক বিকেলের অগ্নিকাণ্ড শনাক্ত করতে পেরেছে যা আগে নজর এড়িয়ে যেত।",
+    "২০২৬ সালের ১ অক্টোবর থেকে ২৮ নভেম্বরের মধ্যে অ্যাকোয়ার মডিস সেন্সর পাঞ্জাবে প্রায় ৪১,৫০০টি অগ্নিকাণ্ড শনাক্ত করেছে।",
+    "গবেষক হীরেন জেঠভা অগ্নিকাণ্ডের সঠিক চিত্র পেতে একাধিক স্যাটেলাইট থেকে তথ্য ব্যবহারের পরামর্শ দিয়েছেন।"
+   ],
+   "addedAt": 1797423096360
+  },
+  {
+   "id": "n1x65oav",
+   "category": "Space & Travel",
+   "fallbackKind": "space",
+   "title_en": "Archived Mars Odyssey Data May Reveal Martian Hot Spots",
+   "title_bn": "মঙ্গল গ্রহের উষ্ণ অঞ্চলের সন্ধান দিতে পারে মার্স ওডিসির তথ্য",
+   "source": "Space.com",
+   "date": "Dec 16, 2026",
+   "time": "4:00 AM",
+   "url": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life",
+   "image": "https://cdn.mos.cms.futurecdn.net/eUojHP2y5Qd8ycHnxj8dsh-1920-80.png",
+   "publishedAt": 1797372000000,
+   "en": [
+    "NASA shut down the Mars Odyssey orbiter after 25 years of service when it ran out of fuel.",
+    "During its long mission, Odyssey captured more than one million infrared images of the planet.",
+    "Scientists are searching THEMIS thermal imagery for hot spots that could suggest heat rising from the Martian interior.",
+    "Volcanic gas detections by ESA's Trace Gas Orbiter have raised hopes of finding active regions on Mars.",
+    "Researchers believe modern artificial intelligence tools can now help uncover hidden findings within the old dataset."
+   ],
+   "bn": [
+    "জ্বালানি শেষ হয়ে যাওয়ায় ২৫ বছর দায়িত্ব পালনের পর নাসা মার্স ওডিসি অরবিটার বন্ধ করে দিয়েছে।",
+    "দীর্ঘ এই অভিযানে ওডিসি লাল গ্রহের দশ লাখেরও বেশি অবলোহিত বা ইনফ্রারেড ছবি ধারণ করেছে।",
+    "বিজ্ঞানীরা থেমিসের তাপীয় ছবিতে উষ্ণ অঞ্চল খুঁজছেন, যা মঙ্গলের অভ্যন্তর থেকে নির্গত তাপের ইঙ্গিত দিতে পারে।",
+    "ইএসএ-এর ট্রেস গ্যাস অরবিটার দ্বারা আগ্নেয়গিরির গ্যাস শনাক্ত করার ঘটনা মঙ্গলে সক্রিয় এলাকা পাওয়ার আশা বাড়িয়েছে।",
+    "গবেষকরা বিশ্বাস করেন যে আধুনিক কৃত্রিম বুদ্ধিমত্তা সরঞ্জাম এখন এই পুরোনো তথ্য থেকে লুকানো তথ্য উন্মোচনে সাহায্য করতে পারে।"
+   ],
+   "addedAt": 1797423096360
+  },
   {
    "id": "n1dtekwa",
    "category": "Music & Guitars",
