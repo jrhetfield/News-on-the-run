@@ -1,6 +1,454 @@
 {
- "updated": "2026-12-16T12:11:37.860Z",
+ "updated": "2026-12-17T06:41:02.131Z",
  "stories": [
+  {
+   "id": "n1temdjv",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "Higgsfield Expands Rapidly in AI Video Sector",
+   "title_bn": "এআই ভিডিও খাতে দ্রুত বাড়ছে হিগসফিল্ড",
+   "source": "TechCrunch",
+   "date": "Dec 17, 2026",
+   "time": "10:53 AM",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/01/Higgsfield-AI-generated-image-of-woman-with-lightening-eyes.png?resize=1200,760",
+   "publishedAt": 1797483204000,
+   "en": [
+    "Higgsfield is an AI startup that creates video generation tools for creators and businesses.",
+    "The three-year-old company was reportedly preparing to close a funding extension valuing it at about $15 billion.",
+    "Co-founder and CTO Yerzat Dulat reached a $333 million annualized run rate with the company within a year.",
+    "The startup drew inspiration from Pixar and hired creative professionals to work alongside machine-learning engineers.",
+    "After starting with a consumer mobile app, Higgsfield shifted its focus to a desktop-based platform."
+   ],
+   "bn": [
+    "হিগসফিল্ড হলো একটি এআই স্টার্টআপ যা ক্রিয়েটর এবং ব্যবসাগুলোর জন্য ভিডিও তৈরির টুল তৈরি করে।",
+    "তিন বছর বয়সী এই প্রতিষ্ঠানটি প্রায় ১৫ বিলিয়ন ডলার মূল্যায়নে তহবিল সংগ্রহের প্রস্তুতি নিচ্ছিল বলে জানা গেছে।",
+    "সহ-প্রতিষ্ঠাতা ও সিটিও ইয়ারজাত দুলাত এক বছরের মধ্যে প্রতিষ্ঠানটিকে বার্ষিক ৩৩৩ মিলিয়ন ডলার আয়ের হারে পৌঁছাতে সহায়তা করেন।",
+    "স্টার্টআপটি পিক্সার থেকে অনুপ্রেরণা নিয়ে মেশিন-লার্নিং ইঞ্জিনিয়ারদের সাথে কাজ করার জন্য ক্রিয়েটিভ পেশাদারদের নিয়োগ দেয়।",
+    "ভোক্তা মোবাইল অ্যাপ দিয়ে যাত্রা শুরু করার পর, হিগসফিল্ড তাদের মনোযোগ ডেস্কটপ-ভিত্তিক প্ল্যাটফর্মে স্থানান্তর করে।"
+   ],
+   "addedAt": 1797488812833
+  },
+  {
+   "id": "nsmuhoo",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "Google Rolls Out Gemini Agent in Four Countries",
+   "title_bn": "চারটি দেশে জেমিনি এজেন্ট চালু করল গুগল",
+   "source": "9to5Mac",
+   "date": "Dec 17, 2026",
+   "time": "9:34 AM",
+   "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-agent-cover-2.jpg?quality=82&strip=all&w=1600",
+   "publishedAt": 1797478468000,
+   "en": [
+    "The new Gemini agent is rolling out for free to all users in Australia, Canada, South Korea, and the US.",
+    "Users can access a new Agent tab in the Gemini side panel across mobile, desktop, and the web.",
+    "Powered by 4 Hydrogen, the agent offers a continuous conversation without a model or task switcher.",
+    "The tool can browse the web, access connected apps, and make phone calls within the US to finish tasks.",
+    "Google plans to expand the free Gemini agent to more countries early next year."
+   ],
+   "bn": [
+    "নতুন জেমিনি এজেন্টটি অস্ট্রেলিয়া, কানাডা, দক্ষিণ কোরিয়া এবং মার্কিন যুক্তরাষ্ট্রে সব ব্যবহারকারীর জন্য বিনামূল্যে চালু করা হচ্ছে।",
+    "ব্যবহারকারীরা মোবাইল, ডেস্কটপ এবং ওয়েবে জেমিনি সাইড প্যানেলে একটি নতুন এজেন্ট ট্যাব দেখতে পাবেন।",
+    "৪ হাইড্রোজেন দ্বারা চালিত এই এজেন্টটি কোনো মডেল বা টাস্ক পরিবর্তনকারী ছাড়াই নিরবচ্ছিন্ন কথোপকথন সুবিধা দেয়।",
+    "টুলটি ওয়েব ব্রাউজ করতে পারে, সংযুক্ত অ্যাপ ব্যবহার করতে পারে এবং কাজ শেষ করতে মার্কিন যুক্তরাষ্ট্রে ফোন কল করতে পারে।",
+    "গুগল আগামী বছরের শুরুর দিকে এই বিনামূল্যের জেমিনি এজেন্টটি আরও দেশে সম্প্রসারণের পরিকল্পনা করেছে।"
+   ],
+   "addedAt": 1797488812833
+  },
+  {
+   "id": "n119ios4",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "Meta Adds Media Generation Features to Muse",
+   "title_bn": "মিউজে মিডিয়া তৈরির ফিচার যুক্ত করল মেটা",
+   "source": "TechCrunch",
+   "date": "Dec 17, 2026",
+   "time": "7:09 AM",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+   "publishedAt": 1797469762000,
+   "en": [
+    "Meta announced new image and video generation capabilities for its consumer agent called Muse.",
+    "CEO Mark Zuckerberg revealed the update alongside two new AI models named Muse Video 2 and Muse Image 2.",
+    "Users can create and edit images and videos via prompts directly inside the Muse app.",
+    "The video model can generate clips up to 30 seconds long and combine micro-videos into longer narratives.",
+    "Meta recently integrated Muse with its smart glasses and launched a wearable called Muse Charm."
+   ],
+   "bn": [
+    "মেটা তাদের মিউজ নামের কনজিউমার এজেন্টে নতুন ছবি ও ভিডিও তৈরির সুবিধার ঘোষণা দিয়েছে।",
+    "প্রধান নির্বাহী মার্ক জুকারবার্গ মিউজ ভিডিও ২ এবং মিউজ ইমেজ ২ নামের দুটি নতুন এআই মডেলের সাথে এই আপডেট প্রকাশ করেছেন।",
+    "ব্যবহারকারীরা সরাসরি মিউজ অ্যাপের ভেতর প্রম্পটের মাধ্যমে ছবি ও ভিডিও তৈরি এবং সম্পাদনা করতে পারবেন।",
+    "ভিডিও মডেলটি ৩০ সেকেন্ড পর্যন্ত দীর্ঘ ক্লিপ তৈরি করতে পারে এবং ছোট ভিডিওগুলোকে দীর্ঘ গল্পে রূপ দিতে পারে।",
+    "মেটা সম্প্রতি মিউজকে তাদের স্মার্ট চশমার সাথে যুক্ত করেছে এবং মিউজ চার্ম নামের একটি পরিধানযোগ্য ডিভাইস চালু করেছে।"
+   ],
+   "addedAt": 1797488812834
+  },
+  {
+   "id": "na4yz5x",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "Apple Arcade Offers Broad Selection of Games",
+   "title_bn": "অ্যাপল আর্কেডে গেমের বিস্তৃত সংগ্রহ",
+   "source": "9to5Mac",
+   "date": "Dec 17, 2026",
+   "time": "6:09 AM",
+   "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-arcade-games-icon.jpg?quality=82&strip=all&w=1600",
+   "publishedAt": 1797466141000,
+   "en": [
+    "Apple Arcade costs $6.99 per month or $49.99 per year in the US and contains no ads or in-app purchases.",
+    "Subscribers can share the service with up to five other family members even on the Individual plan.",
+    "The US catalog features 297 games across 16 categories for compatible Apple devices.",
+    "There are 291 games available on iPhone and iPad, along with six exclusive games for Apple Vision Pro.",
+    "December additions to the service include a remastered version of Plants vs. Zombies."
+   ],
+   "bn": [
+    "মার্কিন যুক্তরাষ্ট্রে অ্যাপল আর্কেডের খরচ প্রতি মাসে ৬.৯৯ ডলার বা বছরে ৪৯.৯৯ ডলার এবং এতে কোনো বিজ্ঞাপন বা ইন-অ্যাপ কেনাকাটা নেই।",
+    "গ্রাহকরা একক প্ল্যানেও পরিবারের সর্বোচ্চ পাঁচজন সদস্যের সাথে এই সেবা ভাগ করে নিতে পারেন।",
+    "উপযোগী অ্যাপল ডিভাইসগুলোর জন্য মার্কিন ক্যাটালগে ১৬টি বিভাগে ২৯৭টি গেম রয়েছে।",
+    "আইফোন এবং আইপ্যাডে ২৯১টি গেম পাওয়া যায়, এর সাথে অ্যাপল ভিশন প্রো-এর জন্য ছয়টি এক্সক্লুসিভ গেম রয়েছে।",
+    "ডিসেম্বরের নতুন সংযোজনের মধ্যে প্ল্যান্টস ভার্সেস জম্বিজ-এর একটি রিমাস্টার করা সংস্করণ অন্তর্ভুক্ত রয়েছে।"
+   ],
+   "addedAt": 1797488812834
+  },
+  {
+   "id": "n1pb9u1k",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "Tamron Holiday Zoom Lens Guide and Discounts",
+   "title_bn": "ট্যামরন হলিডে জুম লেন্স নির্দেশিকা এবং মূল্যছাড়",
+   "source": "PetaPixel",
+   "date": "Dec 17, 2026",
+   "time": "4:39 AM",
+   "url": "https://petapixel.com/2026/12/16/which-tamron-zoom-lens-should-you-buy-this-holiday-season/",
+   "image": "https://petapixel.com/assets/uploads/2026/12/Tamron-Holiday-Gift-Guide-Featured-Image.jpg",
+   "publishedAt": 1797460742000,
+   "en": [
+    "Tamron is offering instant holiday savings ranging from $30 to $200 on six zoom lenses through January 3, 2027.",
+    "Two featured lenses received recognition in the 2026 PetaPixel Awards.",
+    "The 12-20mm F/2.8 Di III VXD won Zoom Lens of the Year in the normal zoom category.",
+    "Designed for full-frame cameras, this moisture-resistant ultra-wide lens maintains a constant F/2.8 aperture throughout its zoom range.",
+    "Additionally, the 16-50mm F/2.8 A lens for APS-C systems was named an Official Selection in the same contest."
+   ],
+   "bn": [
+    "২০২৭ সালের ৩ জানুয়ারি পর্যন্ত ছয়টি জুম লেন্সে ৩০ থেকে ২০০ ডলার পর্যন্ত তাৎক্ষণিক হলিডে ছাড় দিচ্ছে Tamron।",
+    "এই নির্দেশিকার দুটি লেন্স ২০২৬ সালের PetaPixel Awards-এ স্বীকৃতি পেয়েছে।",
+    "১২-২০ মিমি F/2.8 Di III VXD লেন্সটি সাধারণ জুম বিভাগে 'জুম লেন্স অব দ্য ইয়ার' পুরস্কার জিতেছে।",
+    "ফুল-ফ্রেম ক্যামেরার জন্য তৈরি আর্দ্রতা-প্রতিরোধী এই আল্ট্রা-ওয়াইড লেন্সটি পুরো জুম সীমা জুড়ে অপরিবর্তনীয় F/2.8 অ্যাপারচার বজায় রাখে।",
+    "এ ছাড়া APS-C সিস্টেমের জন্য তৈরি ১৬-৫০ মিমি F/2.8 A লেন্সটি একই প্রতিযোগিতায় অফিসিয়াল সিলেকশন হিসেবে নির্বাচিত হয়েছে।"
+   ],
+   "addedAt": 1797489025898
+  },
+  {
+   "id": "n1hemn8",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "Shoten Kobo Releases Updated Leica M Adapters for Fujifilm Cameras",
+   "title_bn": "ফুজিফিল্ম ক্যামেরার জন্য শোটেন কোবোর নতুন লাইকা এম অ্যাডাপ্টার",
+   "source": "PetaPixel",
+   "date": "Dec 17, 2026",
+   "time": "4:20 AM",
+   "url": "https://petapixel.com/2026/12/16/shoten-kobos-new-leica-m-to-fujifilm-x-and-gfx-adapters-look-premium/",
+   "image": "https://petapixel.com/assets/uploads/2026/12/shoten-kobo-adapters-m-x-gf.jpg",
+   "publishedAt": 1797459622000,
+   "en": [
+    "Shoten Kobo has introduced updated adapters that allow Leica M-mount lenses to be used on Fujifilm cameras.",
+    "The new LM-FX M II adapter for Fujifilm X-mount cameras comes in black and silver finishes.",
+    "It features an 8mm helicoid extension that lets photographers focus closer to their subjects than the previous version.",
+    "For medium-format GFX systems, the company launched the LM-FG M Pro adapter priced at 59,000 yen.",
+    "The Pro model includes an 8mm helicoid travel and a non-rotating mechanism that keeps aperture scales in place during focusing."
+   ],
+   "bn": [
+    "Fujifilm ক্যামেরায় Leica M-মাউন্ট লেন্স ব্যবহারের সুবিধার্থে Shoten Kobo নতুন অ্যাডাপ্টার বাজারে এনেছে।",
+    "Fujifilm X-মাউন্ট ক্যামেরার জন্য আনা নতুন LM-FX M II অ্যাডাপ্টারটি কালো ও রূপালী রঙে পাওয়া যাচ্ছে।",
+    "এতে একটি ৮ মিমি হেলিকয়েড এক্সটেনশন রয়েছে, যা আগের সংস্করণের চেয়ে ফটোগ্রাফারদের আরও কাছে থেকে ফোকাস করার সুযোগ দেয়।",
+    "মাঝারি ফরম্যাটের GFX সিস্টেমের জন্য প্রতিষ্ঠানটি ৫৯,০০০ ইয়েন মূল্যের LM-FG M Pro অ্যাডাপ্টার উন্মোচন করেছে।",
+    "প্রো মডেলটিতে রয়েছে ৮ মিমি হেলিকয়েড মুভমেন্ট এবং নন-রোটেটিং ব্যবস্থা, যা ফোকাস করার সময় অ্যাপারচার স্কেলকে নির্দিষ্ট স্থানে স্থির রাখে।"
+   ],
+   "addedAt": 1797489025898
+  },
+  {
+   "id": "nseq8cu",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "Historic Bonnie Parker Photograph Linked to Film Found in Joplin",
+   "title_bn": "জপলাইনে ফেলে যাওয়া ফিল্ম থেকে পাওয়া বনি পার্কারের ঐতিহাসিক ছবি",
+   "source": "Fstoppers",
+   "date": "Dec 17, 2026",
+   "time": "4:03 AM",
+   "url": "https://fstoppers.com/historical/bonnie-parker-said-she-didnt-smoke-cigars-film-barrow-gang-left-joplin-made-her-905357?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/11/bonnie-parker-cigar-photo-joplin-lead.jpg.webp?itok=AOcS7NEL",
+   "publishedAt": 1797458581000,
+   "en": [
+    "A famous photograph depicts Bonnie Parker posing beside a Ford V-8 with a revolver and a cigar.",
+    "The image came from undeveloped film left behind when the Barrow gang fled Joplin, Missouri, in April 1933.",
+    "The gang escaped after a fatal shootout that claimed the lives of two law enforcement officers.",
+    "Local newspapers soon developed the film and published snapshots showing members of the gang.",
+    "Parker later sent word through a hostage police officer that she did not smoke cigars and was angry about the publication."
+   ],
+   "bn": [
+    "একটি বিখ্যাত ছবিতে Bonnie Parker-কে একটি Ford V-8 গাড়ির পাশে রিভলবার এবং চুরুট হাতে পোজ দিতে দেখা যায়।",
+    "ছবিটি ১৯৩৩ সালের এপ্রিলে মিসৌরির Joplin থেকে Barrow গ্যাংয়ের পালিয়ে যাওয়ার সময় ফেলে যাওয়া না-ধোয়া ফিল্ম থেকে পাওয়া গিয়েছিল।",
+    "দুইজন আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সদস্যের প্রাণহানি ঘটা এক বন্দুকযুদ্ধের পর গ্যাংটি সেখান থেকে পালিয়ে যায়।",
+    "স্থানীয় সংবাদপত্রগুলো দ্রুত ফিল্মটি পরিস্ফুটন করে এবং গ্যাংয়ের সদস্যদের বিভিন্ন ছবি প্রকাশ করে।",
+    "Parker পরবর্তীতে জিম্মি করা এক পুলিশ কর্মকর্তার মাধ্যমে বার্তা পাঠান যে তিনি চুরুট খান না এবং ছবিটি প্রকাশের কারণে তিনি ক্ষুব্ধ ছিলেন।"
+   ],
+   "addedAt": 1797489025899
+  },
+  {
+   "id": "n1r3z0j1",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "Streaming Guide for South Africa vs England 1st Test",
+   "title_bn": "দক্ষিণ আফ্রিকা বনাম ইংল্যান্ডের প্রথম টেস্টের স্ট্রিমিং নির্দেশিকা",
+   "source": "What Hi-Fi?",
+   "date": "Dec 17, 2026",
+   "time": "2:00 AM",
+   "url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/south-africa-vs-england-1st-test-2026-free",
+   "image": "https://cdn.mos.cms.futurecdn.net/UEj2njwChgNaxWSekxsCwQ-1920-80.jpg",
+   "publishedAt": 1797451200000,
+   "en": [
+    "South Africa faces England at the Wanderers Stadium in Johannesburg for the opening match of a three-match Test series.",
+    "Viewers located in South Africa can watch the match for free on television via SABC 2 and online through SABC+.",
+    "In the United States, coverage is broadcast on Willow TV, which can be accessed through Sling TV or Fubo.",
+    "Sky Sports and NOW Sports provide coverage for audiences watching in the United Kingdom.",
+    "In India, fans can follow the first Test through the FanCode app and website."
+   ],
+   "bn": [
+    "তিন ম্যাচের টেস্ট সিরিজের প্রথম ম্যাচে জোহানেসবার্গের Wanderers Stadium-এ মুখোমুখি হচ্ছে South Africa ও England।",
+    "South Africa-র দর্শকরা টিভিতে SABC 2 এবং অনলাইনে SABC+-এর মাধ্যমে সম্পূর্ণ বিনামূল্যে ম্যাচটি দেখতে পারবেন।",
+    "যুক্তরাষ্ট্রে এই ম্যাচের সম্প্রচার করছে Willow TV, যা Sling TV অথবা Fubo-র মাধ্যমে দেখা যাবে।",
+    "যুক্তরাজ্যে অবস্থানরত দর্শকদের জন্য Sky Sports এবং NOW Sports খেলা দেখার সুবিধা দিচ্ছে।",
+    "ভারতে ক্রিকেটপ্রেমীরা FanCode অ্যাপ এবং ওয়েবসাইটের মাধ্যমে প্রথম টেস্ট ম্যাচটি উপভোগ করতে পারবেন।"
+   ],
+   "addedAt": 1797489025899
+  },
+  {
+   "id": "nv3mcxu",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "The Temper Trap Criticizes Australian Prime Minister Over Song Use",
+   "title_bn": "গানের ব্যবহারের কারণে অস্ট্রেলিয়ার প্রধানমন্ত্রীর সমালোচনা করল দ্য টেম্পার ট্র্যাপ",
+   "source": "Billboard",
+   "date": "Dec 17, 2026",
+   "time": "12:11 PM",
+   "url": "https://www.billboard.com/music/music-news/the-temper-trap-blasts-australia-leader-tone-deaf-use-song-1236408847/",
+   "image": "https://www.billboard.com/wp-content/uploads/2026/04/the-temper-trap-2026-1800-cr-alberto-zimmermann.jpg?w=1024",
+   "publishedAt": 1797487879000,
+   "en": [
+    "The Temper Trap criticized Australia's Prime Minister Anthony Albanese for using their hit song \"Sweet Disposition\" in a video promoting his meeting with OpenAI CEO Sam Altman.",
+    "The indie rock band called the use tone deaf and stated they strongly oppose government proposals that could weaken copyright protections for AI training.",
+    "Albanese's promotional clip from the sidelines of the G20 summit in Miami has since been removed.",
+    "Australia's creative industry is urging the government to respect artist intellectual property rights and mandate content licensing.",
+    "The band released their fourth album last year and has tour dates scheduled for 2027 in Australia, New Zealand, and the UK."
+   ],
+   "bn": [
+    "ওপেনএআই-এর সিইও স্যাম অল্টম্যানের সাথে বৈঠক প্রচারের ভিডিওতে তাদের জনপ্রিয় গান \"সুইট ডিসপোজিশন\" ব্যবহার করায় অস্ট্রেলিয়ার প্রধানমন্ত্রী অ্যান্টনি অ্যালবানিজের সমালোচনা করেছে দ্য টেম্পার ট্র্যাপ।",
+    "ইন্ডি রক ব্যান্ডটি এই ব্যবহারকে কাণ্ডজ্ঞানহীন বলে আখ্যায়িত করেছে এবং জানিয়েছে যে তারা এআই প্রশিক্ষণের জন্য কপিরাইট সুরক্ষা দুর্বল করতে পারে এমন সরকারি প্রস্তাবের তীব্র বিরোধিতা করে।",
+    "মিয়ামিতে জি২০ শীর্ষ সম্মেলনের ফাঁকে ধারণ করা অ্যালবানিজের এই প্রচারমূলক ভিডিওটি পরবর্তীতে সরিয়ে নেওয়া হয়েছে।",
+    "অস্ট্রেলিয়ার সৃজনশীল শিল্প শিল্পীদের মেধা স্বত্বকে সম্মান জানাতে এবং কনটেন্ট লাইসেন্সিং বাধ্যতামূলক করতে সরকারের প্রতি আহ্বান জানাচ্ছে।",
+    "ব্যান্ডটি গত বছর তাদের চতুর্থ অ্যালবাম প্রকাশ করেছে এবং ২০২৭ সালে অস্ট্রেলিয়া, নিউজিল্যান্ড ও যুক্তরাজ্যে তাদের সফরের তারিখ নির্ধারিত রয়েছে।"
+   ],
+   "addedAt": 1797489289274
+  },
+  {
+   "id": "nhlqsxo",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Lil Wayne and Bruno Mars Reach One Billion YouTube Views for 'Mirror'",
+   "title_bn": "ইউটিউবে ১০০ কোটি ভিউ অতিক্রম করল লিল ওয়েন ও ব্রুনো মার্সের 'মিরর'",
+   "source": "Billboard",
+   "date": "Dec 17, 2026",
+   "time": "10:53 AM",
+   "url": "https://www.billboard.com/music/rb-hip-hop/lil-wayne-bruno-mars-mirror-1b-views-youtube-1236408837/",
+   "image": "https://www.billboard.com/wp-content/uploads/2026/07/2210108880-e1784311830288.jpg?w=1024",
+   "publishedAt": 1797483193000,
+   "en": [
+    "The 2011 collaborative music video \"Mirror\" by Lil Wayne and Bruno Mars has surpassed one billion views on YouTube.",
+    "The video, directed by Antoine Fuqua, shows both artists splattered with paint to reflect the artwork of the deluxe edition of Tha Carter IV.",
+    "This milestone marks Wayne's third and Mars' eleventh video as a lead, featured artist, or collaborator to reach one billion views on the platform.",
+    "The song previously reached number 16 on the Billboard Hot 100 and spent 17 non-consecutive weeks on the chart.",
+    "Lil Wayne is set to headline the 2027 NBA All-Star Music Festival, while Mars recently completed the Mexican leg of his tour."
+   ],
+   "bn": [
+    "লিল ওয়েন এবং ব্রুনো মার্সের ২০১১ সালের যৌথ মিউজিক ভিডিও \"মিরর\" ইউটিউবে ১০০ কোটি ভিউ অতিক্রম করেছে।",
+    "অ্যান্টোইন ফুকুয়া পরিচালিত ভিডিওটিতে উভয় শিল্পীকে রঙ মাখা অবস্থায় দেখা যায়, যা 'থা কার্টার ফোর'-এর ডিলাক্স সংস্করণের শিল্পকর্মের সাথে মিল রেখে তৈরি।",
+    "এই মাইলফলকের মাধ্যমে প্ল্যাটফর্মটিতে প্রধান, ফিচারড বা সহযোগী শিল্পী হিসেবে ওয়েনের তৃতীয় এবং মার্সের একাদশ ভিডিও ১০০ কোটি ভিউয়ের ঘরে পৌঁছাল।",
+    "গানটি পূর্বে বিলবোর্ড হট ১০০-এ ১৬তম স্থানে পৌঁছেছিল এবং চার্টে বিরতিসহ ১৭ সপ্তাহ অবস্থান করেছিল।",
+    "লিল ওয়েন ২০২৭ সালের এনবিএ অল-স্টার মিউজিক ফেস্টিভ্যালে প্রধান শিল্পী হিসেবে অংশ নেবেন, অন্যদিকে মার্স সম্প্রতি তার সফরের মেক্সিকো পর্ব সম্পন্ন করেছেন।"
+   ],
+   "addedAt": 1797489289275
+  },
+  {
+   "id": "n12xbo94",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Jennie Releases Documentary Following Her 2026 Festival Appearances",
+   "title_bn": "২০২৬ সালের ফেস্টিভ্যাল সফর নিয়ে তথ্যচিত্র প্রকাশ করলেন জেনি",
+   "source": "Rolling Stone",
+   "date": "Dec 17, 2026",
+   "time": "10:02 AM",
+   "url": "https://www.rollingstone.com/music/music-news/jennie-new-documentary-2026-festival-run-1235677708/",
+   "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/jennie-documentary-summer.jpg?w=1600&h=900&crop=1",
+   "publishedAt": 1797480135000,
+   "en": [
+    "Jennie released a 17-minute documentary titled Summer of Jennie 2026 detailing her worldwide festival run.",
+    "The film highlights her performances across various events including Governors Ball, Lollapalooza, Mad Cool Festival, and Summer Sonic.",
+    "Music from her solo album Ruby and her EP Fallen Angel provides the soundtrack for the behind-the-scenes project.",
+    "The documentary covers elements of her tour preparation, such as wardrobe fittings, dance rehearsals, and backstage moments.",
+    "Jennie previously earned a Billboard Hot 100 top 10 hit alongside Tame Impala with their collaborative remix of \"Dracula.\""
+   ],
+   "bn": [
+    "জেনি তার বিশ্বব্যাপী ফেস্টিভ্যাল সফরের বিস্তারিত তুলে ধরে 'সামার অব জেনি ২০২৬' শিরোনামে একটি ১৭ মিনিটের তথ্যচিত্র প্রকাশ করেছেন।",
+    "চলচ্চিত্রটিতে গভর্নরস বল, লোলাপালুজা, ম্যাড কুল ফেস্টিভ্যাল এবং সামার সনিক সহ বিভিন্ন অনুষ্ঠানে তার পরিবেশনা তুলে ধরা হয়েছে।",
+    "তার একক অ্যালবাম 'রুবি' এবং ইপি 'ফলন অ্যাঞ্জেল'-এর গান এই নেপথ্য প্রকল্পের সাউন্ডট্র্যাক হিসেবে কাজ করেছে।",
+    "তথ্যচিত্রটিতে পোশাকের মাপজোক, নাচের মহড়া এবং মঞ্চের পেছনের মুহূর্তগুলোর মতো তার সফরের প্রস্তুতির বিষয়গুলো তুলে ধরা হয়েছে।",
+    "জেনি এর আগে টেম ইম্পালার সাথে তাদের যৌথ রিমিক্স \"ড্রাকুলা\" দিয়ে বিলবোর্ড হট ১০০-এর শীর্ষ ১০-এ স্থান অর্জন করেছিলেন।"
+   ],
+   "addedAt": 1797489289275
+  },
+  {
+   "id": "na1tfy",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Floyd Mayweather Jr. Sues 50 Cent Over Leaked Passport and Tax Records",
+   "title_bn": "পাসপোর্ট ও ট্যাক্স নথি ফাঁসের অভিযোগে ফিফটি সেন্টের বিরুদ্ধে ফ্লয়েড মেওয়েদার জুনিয়রের মামলা",
+   "source": "Rolling Stone",
+   "date": "Dec 17, 2026",
+   "time": "5:38 AM",
+   "url": "https://www.rollingstone.com/music/music-news/50-cent-floyd-mayweather-jr-passport-irs-trolling-lawsuit-1235677573/",
+   "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/50-cent-Floyd-Mayweather-sue.jpg?crop=0px%2C0px%2C1800px%2C1014px&resize=1600%2C900",
+   "publishedAt": 1797464313000,
+   "en": [
+    "Floyd Mayweather Jr. filed an invasion of privacy lawsuit against 50 Cent in a Los Angeles federal court.",
+    "The complaint alleges that the rapper unlawfully posted Mayweather's unredacted United States passport and confidential IRS correspondence on Instagram.",
+    "Mayweather's lawsuit asserts that the posts were shared to mock his financial status and generate publicity for a new movie.",
+    "The shared posts collected tens of thousands of likes and thousands of comments before they were taken down.",
+    "The legal filing seeks both compensatory and punitive damages that are to be decided at trial."
+   ],
+   "bn": [
+    "লস অ্যাঞ্জেলেসের একটি ফেডারেল আদালতে ফিফটি সেন্টের বিরুদ্ধে গোপনীয়তা লঙ্ঘনের মামলা দায়ের করেছেন ফ্লয়েড মেওয়েদার জুনিয়র।",
+    "অভিযোগে দাবি করা হয়েছে যে, এই র‍্যাপার ইনস্টাগ্রামে মেওয়েদারের অবিকৃত মার্কিন পাসপোর্ট এবং গোপনীয় আইআরএস চিঠিপত্র বেআইনিভাবে পোস্ট করেছেন।",
+    "মেওয়েদারের মামলায় বলা হয়েছে যে, তার আর্থিক অবস্থা নিয়ে উপহাস করতে এবং একটি নতুন চলচ্চিত্রের প্রচারের জন্য এই পোস্টগুলো শেয়ার করা হয়েছিল।",
+    "পোস্টগুলো সরিয়ে নেওয়ার আগে কয়েক ঘণ্টার মধ্যে হাজার হাজার লাইক এবং হাজার হাজার মন্তব্য সংগ্রহ করেছিল।",
+    "আইনি আবেদনে ক্ষতিপূরণ এবং শাস্তিমূলক ক্ষতিপূরণ চাওয়া হয়েছে যা বিচারের মাধ্যমে নির্ধারিত হবে।"
+   ],
+   "addedAt": 1797489289275
+  },
+  {
+   "id": "n147ani4",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Makoto Shinkai's Next Anime Film Titled Window Between Us",
+   "title_bn": "মাকোতো শিনকাইয়ের পরবর্তী অ্যানিমে চলচ্চিত্রের নাম 'উইন্ডো বিটুইন আস'",
+   "source": "The Hollywood Reporter",
+   "date": "Dec 17, 2026",
+   "time": "11:24 AM",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/crunchyroll-makoto-shinkai-next-anime-feature-title-details-1236779069/",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Window-between-us_Teaser-Key-Visual-2027-Window-between-us-Film-Partners-1.jpg?w=1296&h=730&crop=1",
+   "publishedAt": 1797485084000,
+   "en": [
+    "Crunchyroll announced that director Makoto Shinkai’s next anime feature film will be titled Window Between Us.",
+    "The film is written and directed by Shinkai and is scheduled to release in Japanese theaters in 2027.",
+    "Alongside the title, the distributor unveiled a teaser visual, an official synopsis, and the Japanese voice cast.",
+    "Fifteen-year-old actress Kurumi Inagaki was chosen to voice the lead character, Inaho, after auditioning alongside around 1,400 participants.",
+    "Crunchyroll and Sony Pictures Entertainment will distribute the film worldwide, excluding Asia except for India."
+   ],
+   "bn": [
+    "ক্রাঞ্চিরোল জানিয়েছে যে পরিচালক মাকোতো শিনকাইয়ের পরবর্তী অ্যানিমে পূর্ণদৈর্ঘ্য চলচ্চিত্রের নাম হবে 'উইন্ডো বিটুইন আস' ।",
+    "চলচ্চিত্রটি শিনকাই রচনা ও পরিচালনা করেছেন এবং এটি ২০২৭ সালে জাপানের প্রেক্ষাগৃহে মুক্তি পাওয়ার কথা রয়েছে।",
+    "চলচ্চিত্রটির নামের পাশাপাশি পরিবেশক প্রতিষ্ঠানটি একটি টিজার ভিজ্যুয়াল, অফিশিয়াল সারসংক্ষেপ এবং জাপানি কণ্ঠশিল্পীদের তালিকা প্রকাশ করেছে।",
+    "প্রায় ১,৪০০ জন প্রার্থীর মধ্য থেকে অডিশনের মাধ্যমে ১৫ বছর বয়সী অভিনেত্রী কুরুমি ইনাগাকিকে প্রধান চরিত্র ইনাহো-র কণ্ঠ দেওয়ার জন্য নির্বাচন করা হয়েছে।",
+    "ভারত ছাড়া এশিয়ার অন্যান্য অঞ্চল বাদ দিয়ে ক্রাঞ্চিরোল এবং সনি পিকচার্স এন্টারটেইনমেন্ট বিশ্বব্যাপী এই চলচ্চিত্রটি পরিবেশন করবে।"
+   ],
+   "addedAt": 1797489341950
+  },
+  {
+   "id": "nwkuvy8",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Hook Child Actor Recalls Advice from Robin Williams and Dustin Hoffman",
+   "title_bn": "'হুক' ছবির শিশুশিল্পীর স্মৃতিতে রবিন উইলিয়ামস ও ডাস্টিন হফম্যানের পরামর্শ",
+   "source": "Variety",
+   "date": "Dec 17, 2026",
+   "time": "11:02 AM",
+   "url": "https://variety.com/2026/film/news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236977653/",
+   "image": "https://variety.com/wp-content/uploads/2026/12/MCDHOOK-TR003-1000.jpg",
+   "publishedAt": 1797483768000,
+   "en": [
+    "Former child actor Charlie Korsmo reflected on working with Robin Williams and Dustin Hoffman on the 1991 film Hook.",
+    "In the movie, Korsmo played the role of Jack, the son of an adult Peter Pan.",
+    "Korsmo described Williams as a quiet, kind, and intellectual man who kept in touch with him through letters for a time.",
+    "He later chose to leave the entertainment industry to pursue a career in law.",
+    "Korsmo said this career shift was guided by consistent advice from Williams and Hoffman, who told him to leave Hollywood while he could."
+   ],
+   "bn": [
+    "১৯৯১ সালের 'হুক' চলচ্চিত্রে রবিন উইলিয়ামস এবং ডাস্টিন হফম্যানের সাথে কাজের স্মৃতিচারণ করেছেন প্রাক্তন শিশুশিল্পী চার্লি কর্সমো।",
+    "চলচ্চিত্রটিতে কর্সমো প্রাপ্তবয়স্ক পিটার প্যানের ছেলে জ্যাকের চরিত্রে অভিনয় করেছিলেন।",
+    "কর্সমো উইলিয়ামসকে একজন শান্ত, দয়ালু এবং বিদগ্ধ মানুষ হিসেবে বর্ণনা করেছেন, যিনি কিছুদিন চিঠির মাধ্যমে তাঁর সাথে যোগাযোগ রেখেছিলেন।",
+    "পরবর্তীতে তিনি আইন পেশায় ক্যারিয়ার গড়ার জন্য বিনোদন জগত ছেড়ে চলে যান।",
+    "কর্সমো জানান যে উইলিয়ামস এবং হফম্যানের ক্রমাগত পরামর্শ মেনেই তিনি এই সিদ্ধান্ত নিয়েছিলেন, যাঁরা তাঁকে সময় থাকতে হলিউড ছাড়তে বলেছিলেন।"
+   ],
+   "addedAt": 1797489341951
+  },
+  {
+   "id": "n13o8sq8",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Fred Astaire Biopic Delayed Due to Script Revisions",
+   "title_bn": "চিত্রনাট্যের কাজের কারণে ফ্রেড অ্যাস্টেয়ারের বায়োপিক পিছিয়ে গেল",
+   "source": "Variety",
+   "date": "Dec 17, 2026",
+   "time": "10:21 AM",
+   "url": "https://variety.com/2026/film/news/tom-holland-fred-astaire-biopic-delayed-avengers-1236977638/",
+   "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2287301727.jpg",
+   "publishedAt": 1797481315000,
+   "en": [
+    "Sony Pictures CEO Tom Rothman clarified why the Tom Holland-led Fred Astaire biopic has been delayed until fall 2027.",
+    "Rothman dismissed speculation that Holland's commitments to Avengers: Secret Wars caused the scheduling change.",
+    "He explained that making the movie requires a perfect script, and the creative team is still working on it.",
+    "The film will be directed by Paul King, who co-wrote the script with Steven Levenson based on a book by Kathleen Riley.",
+    "Margaret Qualley and Sabrina Carpenter are set to star alongside Holland as Adele Astaire and Ginger Rogers."
+   ],
+   "bn": [
+    "সনি পিকচার্সের প্রধান নির্বাহী টম রথম্যান ব্যাখ্যা করেছেন কেন টম হল্যান্ড অভিনীত ফ্রেড অ্যাস্টেয়ারের বায়োপিকটি ২০২৭ সালের শরৎকাল পর্যন্ত পিছিয়ে দেওয়া হয়েছে।",
+    "রথম্যান এই ধারণা নাকচ করে দেন যে 'অ্যাভেঞ্জার্স: সিক্রেট ওয়ার্স'-এ হল্যান্ডের ব্যস্ততার কারণে এই বিলম্ব ঘটেছে।",
+    "তিনি জানান যে এমন একটি সিনেমা তৈরির জন্য নিখুঁত চিত্রনাট্য প্রয়োজন এবং পুরো দল এখনও এর ওপর কাজ করছে।",
+    "ক্যাথলিন রিলির একটি বইয়ের ওপর ভিত্তি করে পল কিং এবং স্টিভেন লেভেনসনের যৌথ চিত্রনাট্যে চলচ্চিত্রটি পরিচালনা করবেন পল কিং।",
+    "চলচ্চিত্রটিতে হল্যান্ডের সাথে অ্যাডেল অ্যাস্টেয়ার এবং জিঞ্জার রজার্স চরিত্রে অভিনয় করবেন মার্গারেট কোয়ালি ও সাবরিনা কার্পেন্টার।"
+   ],
+   "addedAt": 1797489341951
+  },
+  {
+   "id": "n1b87zyp",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Second Narnia Trailer Sparks Backlash Over Aslan Casting",
+   "title_bn": "দ্বিতীয় 'নার্নিয়া' ট্রেলারে আসলান চরিত্রের রূপদান নিয়ে বিতর্ক",
+   "source": "The Hollywood Reporter",
+   "date": "Dec 17, 2026",
+   "time": "9:57 AM",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/narnia-trailer-fan-fury-meryl-streep-aslan-1236778990/",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/10/Magicians-Nephew.png?crop=0px%2C11px%2C2936px%2C1643px&resize=1440%2C810",
+   "publishedAt": 1797479824000,
+   "en": [
+    "Netflix released the second trailer for Greta Gerwig's upcoming film Narnia: The Magician's Nephew.",
+    "The preview received mixed reactions, with many fans voicing frustration over Meryl Streep voicing the lion Aslan.",
+    "Multiple fan petitions on Change.org have collectively gathered more than 21,000 signatures concerning the adaptation.",
+    "One petition asks Netflix to recast Aslan with a male actor, citing the Christian foundation of C.S. Lewis's original books.",
+    "Another petition calls on the streaming service to replace Gerwig as director for any future Narnia films."
+   ],
+   "bn": [
+    "গ্রেটা গারউইগের আসন্ন চলচ্চিত্র 'নার্নিয়া: দ্য ম্যাজিশিয়ানস নেফিউ'-এর দ্বিতীয় ট্রেলার প্রকাশ করেছে নেটফ্লিক্স।",
+    "ট্রেলারটি মিশ্র প্রতিক্রিয়া পেয়েছে এবং অনেক ভক্ত সিংহ আসলানের চরিত্রে মেরিল স্ট্রিপের কণ্ঠ দেওয়ার বিষয়ে অসন্তোষ প্রকাশ করেছেন।",
+    "এই রূপান্তর নিয়ে চেঞ্জ ডট ওআরজিতে একাধিক আবেদনে সম্মিলিতভাবে ২১,০০০-এর বেশি স্বাক্ষর জমা পড়েছে।",
+    "একটি আবেদনে সি. এস. লুইসের মূল বইগুলোর খ্রিস্টীয় ভিত্তির কথা উল্লেখ করে কোনো পুরুষ অভিনেতাকে আসলানের চরিত্রে নেওয়ার দাবি জানানো হয়েছে।",
+    "অন্য একটি আবেদনে ভবিষ্যৎ নার্নিয়া চলচ্চিত্রগুলো থেকে পরিচালক হিসেবে গারউইগকে বাদ দেওয়ার আহ্বান জানানো হয়েছে।"
+   ],
+   "addedAt": 1797489341951
+  },
   {
    "id": "ngglvy5",
    "category": "AI & Tech",
@@ -896,566 +1344,6 @@
     "Castillo এর আগে Madrid Noir-এর জন্য এমি পুরস্কার পেয়েছিলেন এবং অস্কারের সংক্ষিপ্ত তালিকায় থাকা The Quinta's Ghost পরিচালনা করেছিলেন।"
    ],
    "addedAt": 1797259926668
-  },
-  {
-   "id": "n177nfhe",
-   "category": "AI & Tech",
-   "fallbackKind": "tech",
-   "title_en": "Dune and Avengers Set for Box Office Battle",
-   "title_bn": "বক্স অফিসে মুখোমুখি হতে চলেছে ডিউন ও অ্যাভেঞ্জার্স",
-   "source": "The Verge",
-   "date": "Dec 13, 2026",
-   "time": "7:00 PM",
-   "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dune-3-promo-image.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "publishedAt": 1797166800000,
-   "en": [
-    "In the summer of 2023, Greta Gerwig’s Barbie and Christopher Nolan’s Oppenheimer released on the exact same day.",
-    "Both movies became huge successes and ranked among the top three highest-grossing films globally that year.",
-    "Now, Avengers: Doomsday and Dune: Part Three are both scheduled to hit theaters on December 18th.",
-    "Unlike the complementary nature of Barbenheimer, these two sci-fi blockbusters are in direct competition.",
-    "Director Denis Villeneuve originally approached Frank Herbert's epic with confidence, naming the first film Dune: Part One."
-   ],
-   "bn": [
-    "২০২৩ সালের গ্রীষ্মে গ্রেটা গারউইগের বার্বি এবং ক্রিস্টোফার নোলানের ওপেনহাইমার একই দিনে মুক্তি পেয়েছিল।",
-    "উভয় সিনেমাই বিশাল সাফল্য অর্জন করেছিল এবং সে বছর বিশ্বব্যাপী শীর্ষ তিনটি সর্বোচ্চ আয়কারী চলচ্চিত্রের মধ্যে স্থান পেয়েছিল।",
-    "এখন, অ্যাভেঞ্জার্স: ডুমসডে এবং ডিউন: পার্ট থ্রি উভয়ই ১৮ ডিসেম্বর প্রেক্ষাগৃহে মুক্তি পাওয়ার কথা রয়েছে।",
-    "বার্বেনহাইমারের পরিপূরক বৈশিষ্ট্যের বিপরীতে, এই দুটি সাই-ফাই ব্লকবাস্টার সরাসরি একে অপরের মুখোমুখি হচ্ছে।",
-    "পরিচালক ডেনিস ভিলেনিউভ অত্যন্ত আত্মবিশ্বাসের সাথে ফ্র্যাঙ্ক হারবার্টের মহাকাব্যের কাজ শুরু করেছিলেন এবং প্রথম ছবিটির নাম দিয়েছিলেন ডিউন: পার্ট ওয়ান।"
-   ],
-   "addedAt": 1797169528849
-  },
-  {
-   "id": "n12m3mh6",
-   "category": "AI & Tech",
-   "fallbackKind": "tech",
-   "title_en": "Twelve South Launches 2026 Holiday Sale",
-   "title_bn": "১২ সাউথের ২০২৬ সালের ছুটির দিনের বিশেষ ছাড় শুরু",
-   "source": "9to5Mac",
-   "date": "Dec 13, 2026",
-   "time": "6:58 PM",
-   "url": "https://9to5mac.com/2026/12/13/twelve-south-holiday-deals-carplay-adapter-magsafe-chargers/",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Twelve-South-holiday-deals.jpg?quality=82&strip=all&w=1600",
-   "publishedAt": 1797166680000,
-   "en": [
-    "Twelve South has officially launched its 2026 holiday sale with discounts reaching up to 60 percent.",
-    "The promotion includes accessories for Apple gear, covering chargers, transmitters, and organizers.",
-    "The Airfly Drive wireless CarPlay adapter has returned to an all-time low price of $32.",
-    "Shoppers can also purchase the Airfly wireless AirPods transmitter starting at $29.",
-    "Additionally, the TimePorter Watch Strap Organizer is featured in the sale at $19."
-   ],
-   "bn": [
-    "টুয়েলভ সাউথ আনুষ্ঠানিকভাবে তাদের ২০২৬ সালের ছুটির দিনের ছাড় চালু করেছে, যেখানে ৬০ শতাংশ পর্যন্ত মূল্যছাড় রয়েছে।",
-    "এই প্রচারের আওতায় চার্জার, ট্রান্সমিটার এবং অর্গানাইজারসহ অ্যাপল ডিভাইসের বিভিন্ন সামগ্রী অন্তর্ভুক্ত রয়েছে।",
-    "এয়ারফ্লাই ড্রাইভ ওয়্যারলেস কারপ্লে অ্যাডাপ্টারটি আগের সব রেকর্ড ভেঙে সর্বনিম্ন ৩২ ডলারে নেমে এসেছে।",
-    "ক্রেতারা এয়ারফ্লাই ওয়্যারলেস এয়ারপডস ট্রান্সমিটারটিও ২৯ ডলার থেকে শুরু হওয়া দামে কিনতে পারবেন।",
-    "তাছাড়া টাইমপোর্টার ওয়াচ স্ট্র্যাপ অর্গানাইজারটি এই ছাড়ে ১৯ ডলারে পাওয়া যাচ্ছে।"
-   ],
-   "addedAt": 1797169528849
-  },
-  {
-   "id": "n1gpzekk",
-   "category": "AI & Tech",
-   "fallbackKind": "tech",
-   "title_en": "Early Weather Predictions Prevent Disease Outbreak in Kenya",
-   "title_bn": "আবহাওয়ার আগাম পূর্বাভাসে কেনিয়ায় রোগ প্রতিরোধ",
-   "source": "Ars Technica",
-   "date": "Dec 13, 2026",
-   "time": "6:05 PM",
-   "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126-1152x648.jpg",
-   "publishedAt": 1797163514000,
-   "en": [
-    "Assaf Anyamba and Kenneth Linthicum investigated mosquito breeding grounds in dambos outside Nairobi, Kenya, in January 2016.",
-    "The amber-brown mosquitoes they documented are primary vectors of Rift Valley Fever, a viral disease common in sub-Saharan Africa.",
-    "Livestock can become infected by drinking water from these dambos, while humans can contract the virus from mosquitoes or infected animal products.",
-    "Five months prior, Anyamba had analyzed El Niño and regional weather patterns to forecast increased rainfall suitable for mosquito breeding.",
-    "The resulting early warnings allowed Kenya's ministries to prevent an outbreak among livestock and humans through early vaccination."
-   ],
-   "bn": [
-    "২০১৬ সালের জানুয়ারিতে আসাফ আনইয়াম্বা এবং কেনেথ লিন্থিকাম কেনিয়ার নাইরোবির বাইরের ড্যাম্বোগুলোতে মশার প্রজনন ক্ষেত্র অনুসন্ধান করেছিলেন।",
-    "তাদের নথিভুক্ত করা বাদামী রঙের মশাগুলো সাব-সাহারান আফ্রিকায় সাধারণ ভাইরাল রোগ রিফ্ট ভ্যালি ফিভারের প্রাথমিক বাহক।",
-    "এই ড্যাম্বো থেকে পানি পান করে গবাদি পশু আক্রান্ত হতে পারে, আর মানুষ মশার কামড়ে বা আক্রান্ত পশুর খাদ্যদ্রব্য থেকে সংক্রমিত হতে পারে।",
-    "পাঁচ মাস আগে, আনইয়াম্বা এল নিনো এবং আঞ্চলিক আবহাওয়া বিশ্লেষণ করে মশা প্রজননের অনুকূল অতিরিক্ত বৃষ্টিপাতের পূর্বাভাস দিয়েছিলেন।",
-    "এই প্রাথমিক পূর্বাভাসের কারণে কেনিয়ার মন্ত্রণালয়গুলো আগাম টিকাদানের মাধ্যমে গবাদি পশু এবং মানুষের মধ্যে রোগের প্রাদুর্ভাব ঠেকাতে সক্ষম হয়।"
-   ],
-   "addedAt": 1797169528849
-  },
-  {
-   "id": "n1hupxi",
-   "category": "AI & Tech",
-   "fallbackKind": "tech",
-   "title_en": "Baseus Introduces PicoGo Air MagSafe Battery for iPhone Duo",
-   "title_bn": "আইফোন ডুওর জন্য বাসিয়াসের নতুন পিকোগো এয়ার ম্যাগসেফ ব্যাটারি",
-   "source": "9to5Mac",
-   "date": "Dec 13, 2026",
-   "time": "3:33 AM",
-   "url": "https://9to5mac.com/2026/12/12/baseus-picogo-air-magsafe-battery-bank-for-iphone-duo/",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04494-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
-   "publishedAt": 1797111201000,
-   "en": [
-    "Baseus has developed the PicoGo Air, a 5000mAh MagSafe battery bank designed specifically for the iPhone Duo.",
-    "The accessory features an aluminum build with a thickness of roughly 0.3 inches and has a near-square shape.",
-    "It sits comfortably below the phone's camera bump and is wider than typical MagSafe batteries.",
-    "The battery charges the iPhone Duo using Qi2 technology at 15W instead of the phone's full 25W capacity.",
-    "The Baseus PicoGo Air is currently available for purchase on Amazon at a price of $79.99."
-   ],
-   "bn": [
-    "বাসিয়াস বিশেষভাবে আইফোন ডুওর জন্য পিকোগো এয়ার নামের একটি ৫০০০ মিলিঅ্যাম্পিয়ারের ম্যাগসেফ ব্যাটারি ব্যাংক তৈরি করেছে।",
-    "অ্যালুমিনিয়ামের তৈরি এই অ্যাকসেসরিটি প্রায় ০.৩ ইঞ্চি পুরু এবং এটি প্রায় একটি বর্গাকার আকারের।",
-    "এটি ফোনের ক্যামেরা বাম্পের ঠিক নিচে নিখুঁতভাবে বসে এবং প্রচলিত ম্যাগসেফ ব্যাটারির তুলনায় কিছুটা চওড়া।",
-    "ব্যাটারিটি কিউআই২ প্রযুক্তি ব্যবহার করে আইফোন ডুওকে ১৫ ওয়াটে চার্জ করে, যদিও ফোনটি পূর্ণ ২৫ ওয়াটে চার্জ হতে সক্ষম।",
-    "বাসিয়াস পিকোগো এয়ার বর্তমানে অ্যামাজনে ৭৯.৯৯ ডলার মূল্যে কেনার জন্য পাওয়া যাচ্ছে।"
-   ],
-   "addedAt": 1797169528850
-  },
-  {
-   "id": "n1vulk4s",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Ricoh Pentax Camera Updates in 2026",
-   "title_bn": "২০২৬ সালে Ricoh Pentax ক্যামেরার নতুন আপডেট",
-   "source": "PetaPixel",
-   "date": "Dec 13, 2026",
-   "time": "7:00 PM",
-   "url": "https://petapixel.com/2026/12/13/ricoh-pentax-in-2026-the-death-of-the-pentax-dslr-casts-a-long-shadow/",
-   "image": "https://petapixel.com/assets/uploads/2026/12/ricoh-pentax-2026-featured-1600x840.jpg",
-   "publishedAt": 1797166827000,
-   "en": [
-    "In early 2026, Ricoh released the GR IV Monochrome as its first dedicated black-and-white camera.",
-    "The GR IV Monochrome costs $600 more than the standard color-filter GR IV.",
-    "Ricoh also launched the GR IV HDF, which replaces the built-in ND filter with a Highlight Diffusion Filter.",
-    "In late August, Ricoh announced the development of the GR IVx variant featuring a 40mm equivalent lens.",
-    "In early September, Ricoh Imaging announced that it is discontinuing all current K-series digital SLR cameras."
-   ],
-   "bn": [
-    "২০২৬ সালের শুরুর দিকে Ricoh তাদের প্রথম ডেডিকেটেড সাদা-কালো ক্যামেরা হিসেবে GR IV Monochrome বাজারে আনে।",
-    "এই GR IV Monochrome-এর দাম সাধারণ কালার-ফিল্টার যুক্ত GR IV-এর চেয়ে ৬০০ ডলার বেশি।",
-    "Ricoh তাদের GR IV HDF মডেলটিও চালু করেছে, যেখানে বিল্ট-ইন ND ফিল্টারের বদলে একটি Highlight Diffusion Filter ব্যবহার করা হয়েছে।",
-    "আগস্টের শেষের দিকে Ricoh ৪০ মিমি সমমানের লেন্সযুক্ত একটি নতুন GR IVx সংস্করণ তৈরির ঘোষণা দেয়।",
-    "সেপ্টেম্বরের শুরুর দিকে Ricoh Imaging তাদের বর্তমান সব K-সিরিজের ডিজিটাল এসএলআর ক্যামেরা বন্ধ করার ঘোষণা দেয়।"
-   ],
-   "addedAt": 1797169701296
-  },
-  {
-   "id": "nmw1mrn",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Leica Celebrates a Century of Photography",
-   "title_bn": "ফটোগ্রাফির এক শতাব্দী উদযাপন করছে Leica",
-   "source": "PetaPixel",
-   "date": "Dec 13, 2026",
-   "time": "6:00 PM",
-   "url": "https://petapixel.com/2026/12/13/leica-documentary-celebrates-a-century-of-photography-and-the-people-behind-the-camera/",
-   "image": "https://petapixel.com/assets/uploads/2026/12/Leica-A-Century-of-Vision-PetaPixel-Cover.jpg",
-   "publishedAt": 1797163253000,
-   "en": [
-    "Leica is celebrating a century of photography with a documentary titled Leica – A Century of Vision.",
-    "The documentary is directed and produced by Reiner Holzemer using interviews, archival footage, and iconic photographs.",
-    "The film highlights legendary photographers including Henri Cartier-Bresson, Robert Capa, and Eve Arnold.",
-    "Contemporary photographers such as Steve McCurry, Sebastião Salgado, and Gabriele Micalizzi also appear in the documentary.",
-    "Gabriele Micalizzi shares how his Leica camera helped shield him after he was wounded in Syria."
-   ],
-   "bn": [
-    "Leica – A Century of Vision শিরোনামের একটি প্রামাণ্যচিত্রের মাধ্যমে Leica তাদের ফটোগ্রাফির এক শতাব্দী উদযাপন করছে।",
-    "সাক্ষাৎকার, আর্কাইভ ফুটেজ এবং বিখ্যাত আলোকচিত্রের সমন্বয়ে প্রামাণ্যচিত্রটি পরিচালনা ও প্রযোজনা করেছেন Reiner Holzemer।",
-    "এই চলচ্চিত্রে Henri Cartier-Bresson, Robert Capa এবং Eve Arnold-এর মতো কিংবদন্তি আলোকচিত্রীদের তুলে ধরা হয়েছে।",
-    "সমসাময়িক আলোকচিত্রী যেমন Steve McCurry, Sebastião Salgado এবং Gabriele Micalizzi-ও এই প্রামাণ্যচিত্রে অংশ নিয়েছেন।",
-    "সিরিয়ায় আহত হওয়ার পর কীভাবে তাঁর Leica ক্যামেরাটি তাঁকে সুরক্ষা দিয়েছিল, সেই ঘটনা Gabriele Micalizzi শেয়ার করেছেন।"
-   ],
-   "addedAt": 1797169701296
-  },
-  {
-   "id": "n1kcv79r",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Overview of Home Cinema AV Receivers in 2026",
-   "title_bn": "২০২৬ সালে হোম সিনেমা এভি রিসিভারের সামগ্রিক চিত্র",
-   "source": "What Hi-Fi?",
-   "date": "Dec 13, 2026",
-   "time": "3:00 PM",
-   "url": "https://www.whathifi.com/tv-home-cinema/av-receivers/forget-tvs-soundbars-and-projectors-this-is-the-home-cinema-product-category-that-deserves-more-love-in-2027",
-   "image": "https://cdn.mos.cms.futurecdn.net/HtaJAMUwYeAr5PBueS45am-1920-80.jpg",
-   "publishedAt": 1797152400000,
-   "en": [
-    "In 2026, Denon was one of the few brands to launch new AV receivers, including the AVR-X2900H.",
-    "Yamaha launched a pair of budget models during the year.",
-    "Marantz refreshed several of its AV amplifiers with a new Series 2 lineup.",
-    "Arcam introduced its new Radia series of AV amplifiers with prices starting at £2599, $3000, or AU$6995.",
-    "Looking ahead to 2027, the author hopes for newer replacement models from brands like Sony and Yamaha."
-   ],
-   "bn": [
-    "২০২৬ সালে নতুন এভি রিসিভার বাজারে আনা হাতে গোনা কয়েকটি ব্র্যান্ডের মধ্যে Denon ছিল অন্যতম, যার মধ্যে AVR-X2900H অন্তর্ভুক্ত।",
-    "এই বছরে Yamaha দুটি বাজেট মডেলের এভি রিসিভার বাজারে নিয়ে এসেছে।",
-    "Marantz তাদের বেশ কিছু এভি অ্যামপ্লিফায়ারকে একটি নতুন Series 2 লাইনআপে হালনাগাদ করেছে।",
-    "Arcam তাদের নতুন Radia সিরিজের এভি অ্যামপ্লিফায়ার বাজারে এনেছে, যার প্রারম্ভিক মূল্য £২৫৯৯, $৩০০০ বা AU$৬৯৯৫।",
-    "২০২৭ সালের দিকে তাকিয়ে লেখক Sony এবং Yamaha-এর মতো ব্র্যান্ডগুলো থেকে নতুন বিকল্প মডেলের আশা প্রকাশ করেছেন।"
-   ],
-   "addedAt": 1797169701296
-  },
-  {
-   "id": "n1n87ovq",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Comparing Options for Selling Used Camera Gear",
-   "title_bn": "ব্যবহৃত ক্যামেরা গিয়ার বিক্রির বিভিন্ন মাধ্যমের তুলনা",
-   "source": "Fstoppers",
-   "date": "Dec 13, 2026",
-   "time": "4:03 AM",
-   "url": "https://fstoppers.com/gear/where-sell-used-camera-gear-2026-5-options-compared-what-keep-905351?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/11/where-to-sell-used-camera-gear-2026-lead.jpg.webp?itok=MGrzwPf6",
-   "publishedAt": 1797112981000,
-   "en": [
-    "An online dealer listed a Sony a7 III and a Sony FE 24-105mm f/4 G OSS lens for a combined total of $1,838.",
-    "Selling the gear locally for cash allows the seller to keep the entire $1,838 without any fee deductions.",
-    "Using a major payment service's goods-and-services option incurs a 2.99% fee, leaving the seller with $1,783.",
-    "Selling through a large online auction marketplace results in $269.19 in fees on the $1,838 kit with sales tax.",
-    "Offering free shipping with a Postal Service Priority Mail box and insurance leaves the seller with about $1,504."
-   ],
-   "bn": [
-    "একটি অনলাইন ডিলার একটি Sony a7 III এবং একটি Sony FE 24-105mm f/4 G OSS লেন্সের মোট দাম ধরেছে $১,৮৩৮।",
-    "স্থানীয়ভাবে নগদ টাকায় গিয়ার বিক্রি করলে কোনো ফি ছাড়াই বিক্রেতা পুরো $১,৮৩৮ নিজের কাছে রাখতে পারেন।",
-    "একটি প্রধান পেমেন্ট সার্ভিসের গুডস-অ্যান্ড-সার্ভিসেস বিকল্প ব্যবহার করলে ২.৯৯% ফি কেটে বিক্রেতার কাছে $১,৭৮৩ অবশিষ্ট থাকে।",
-    "বড় অনলাইন নিলাম মার্কেটপ্লেসে বিক্রি করলে সেলস ট্যাক্সসহ $১,৮৩৮-এর কিটের জন্য $২৬৯.১৯ ফি দিতে হয়।",
-    "পোস্টাল সার্ভিসের প্রায়োরিটি মেইল বক্স এবং বিমাসহ বিনামূল্যে শিপিং দিলে বিক্রেতা প্রায় $১,৫০৪ নিজের কাছে রাখতে পারেন।"
-   ],
-   "addedAt": 1797169701296
-  },
-  {
-   "id": "n1xord3e",
-   "category": "Music & Guitars",
-   "fallbackKind": "guitar",
-   "title_en": "Jingle Ball 2026 Features Performances by Star Lineup",
-   "title_bn": "জিঙ্গেল বল ২০২৬-এ তারকাদের নানা পরিবেশনা",
-   "source": "Rolling Stone",
-   "date": "Dec 13, 2026",
-   "time": "7:37 PM",
-   "url": "https://www.rollingstone.com/music/music-pictures/jingle-ball-2026-all-the-action-onstage-and-backstage-1235675037/",
-   "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/DSC00926_e10922.jpg?crop=475px%2C86px%2C1325px%2C745px&resize=1600%2C900",
-   "publishedAt": 1797169054000,
-   "en": [
-    "Sombr kicked off his Jingle Ball set wearing a leather jacket and sunglasses.",
-    "Hilary Duff celebrated her return to touring after taking a 20-year break.",
-    "Freya Skye played an energetic four-song set featuring her new single \"Srushed.\"",
-    "Charlie Puth performed hits like \"Attention\" alongside new tracks while celebrating a Grammy nomination.",
-    "Jasmine Yen made history as the first Chinese independent artist to perform at the event's pre-show lounge."
-   ],
-   "bn": [
-    "সোম্বর একটি চামড়ার জ্যাকেট এবং সানগ্লাস পরে তার জিঙ্গেল বল পরিবেশনা শুরু করেছিলেন।",
-    "হিলারি ডাফ ২০ বছরের বিরতির পর আবার ট্যুরে ফিরে আসার আনন্দ উদযাপন করেছেন।",
-    "ফ্রেয়া স্কাই তার নতুন একক গান \"Srushed\" সহ চার গানের একটি উদ্যমী সেট পরিবেশন করেন।",
-    "চার্লি পুথ একটি গ্র্যামি মনোনয়ন উদযাপনের পাশাপাশি \"Attention\"-এর মতো হিট গান পরিবেশন করেন।",
-    "জেসমিন ইয়েন এই অনুষ্ঠানের প্রি-শো লাউঞ্জে পারফর্ম করা প্রথম চীনা স্বাধীন শিল্পী হিসেবে ইতিহাস তৈরি করেছেন।"
-   ],
-   "addedAt": 1797169753723
-  },
-  {
-   "id": "nubtnqx",
-   "category": "Music & Guitars",
-   "fallbackKind": "guitar",
-   "title_en": "Mick Jagger Makes Surprise Appearance on SNL",
-   "title_bn": "এসএনএল-এ মিক জ্যাগারের আকস্মিক উপস্থিতি",
-   "source": "Billboard",
-   "date": "Dec 13, 2026",
-   "time": "7:24 PM",
-   "url": "https://www.billboard.com/culture/tv-film/mick-jagger-snl-cameo-robert-de-niro-nativity-sketch-1236404996/",
-   "image": "https://www.billboard.com/wp-content/uploads/2026/12/robert-de-niro-mick-jagger-e1797163282949.png?w=835",
-   "publishedAt": 1797168281000,
-   "en": [
-    "Mick Jagger made a surprise appearance on Saturday Night Live in a nativity sketch alongside host Robert De Niro.",
-    "In the sketch, Jagger dressed in drag as the Virgin Mary's mother while De Niro played her father.",
-    "Hours earlier, Jagger appeared as a surprise guest at an all-star jam at Irving Plaza in New York.",
-    "During that concert, he sang Rolling Stones classics and shared the stage with Bruce Springsteen and Michael Stipe.",
-    "The television appearance marked Jagger's latest return to the sketch comedy show since his previous cameos in 2023."
-   ],
-   "bn": [
-    "মিক জ্যাগার হোস্ট রবার্ট ডি নিরোর সাথে একটি কমেডি স্কেচে স্যাটারডে নাইট লাইভ-এ আকস্মিক উপস্থিতি জানান।",
-    "এই স্কেচে জ্যাগার কুমারী মেরির মা সেজেছিলেন এবং ডি নিরো তাঁর বাবার চরিত্রে অভিনয় করেছিলেন।",
-    "এর কয়েক ঘণ্টা আগে জ্যাগার নিউ ইয়র্কের আরভিং প্লাজায় একটি জমকালো কনসার্টে চমকপ্রদ অতিথি হিসেবে উপস্থিত হয়েছিলেন।",
-    "সেই কনসার্টে তিনি রোলিং স্টোনসের কালজয়ী গান গেয়েছিলেন এবং ব্রুস স্প্রিংস্টিন ও মাইকেল স্টাইপের সাথে মঞ্চ ভাগ করেছিলেন।",
-    "২০২৩ সালে তাঁর আগের বিশেষ উপস্থিতির পর এই টেলিভিশন শোতে এটি ছিল জ্যাগারের নতুন প্রত্যাবর্তন।"
-   ],
-   "addedAt": 1797169753723
-  },
-  {
-   "id": "nykuf0u",
-   "category": "Music & Guitars",
-   "fallbackKind": "guitar",
-   "title_en": "Taylor Swift Marks Milestone Year as She Turns 37",
-   "title_bn": "৩৭ বছরে পা রেখে টেলর সুইফটের আরেকটি মাইলফলক বছর",
-   "source": "Billboard",
-   "date": "Dec 13, 2026",
-   "time": "7:00 PM",
-   "url": "https://www.billboard.com/lists/taylor-swift-birthday-2026-highlights/",
-   "image": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8FX-e1796242614935.jpg?w=237&h=147&crop=1",
-   "publishedAt": 1797166800000,
-   "en": [
-    "Taylor Swift reached her 37th birthday following a remarkably successful year in her career.",
-    "She has earned 15 number-one albums on the Billboard 200, a number surpassed only by The Beatles.",
-    "On the Billboard Hot 100 chart, Swift has accumulated 16 number-one singles so far.",
-    "Throughout her career, she has won the Album of the Year Grammy award a record four times.",
-    "Swift is also nominated for Song of the Year at the upcoming ceremony for \"I Knew It, I Knew You.\""
-   ],
-   "bn": [
-    "নিজের ক্যারিয়ারে একটি অত্যন্ত সফল বছরের পর টেলর সুইফট ৩৭তম জন্মদিনে পা রেখেছেন।",
-    "তিনি বিলবোর্ড ২০০ চার্টে ১৫টি এক নম্বর অ্যালবাম অর্জন করেছেন, যা কেবল দ্য বিটলসের চেয়ে কম।",
-    "বিলবোর্ড হট ১০০ চার্টে সুইফট এখন পর্যন্ত ১৬টি এক নম্বর একক গান জমা করেছেন।",
-    "নিজের ক্যারিয়ারজুড়ে তিনি রেকর্ড চারবার অ্যালবামের জন্য প্রধান গ্র্যামি পুরস্কার জিতেছেন।",
-    "আসন্ন গ্র্যামি অনুষ্ঠানে \"I Knew It, I Knew You\" গানের জন্য তিনি সং অব দ্য ইয়ার বিভাগেও মনোনীত হয়েছেন।"
-   ],
-   "addedAt": 1797169753723
-  },
-  {
-   "id": "n1u3t25c",
-   "category": "Music & Guitars",
-   "fallbackKind": "guitar",
-   "title_en": "Trinity Labs Introduces Artemis Touchscreen Loop Switcher",
-   "title_bn": "ট্রিনিটি ল্যাবস নিয়ে এলো আর্টেমিস টাচস্ক্রিন লুপ সুইচার",
-   "source": "Guitar World",
-   "date": "Dec 13, 2026",
-   "time": "5:00 PM",
-   "url": "https://www.guitarworld.com/gear/amp-modeler-pedals/trinity-labs-artemis",
-   "image": "https://cdn.mos.cms.futurecdn.net/n6B9oto92LpEjkJWSoGVcW-1920-80.jpg",
-   "publishedAt": 1797159600000,
-   "en": [
-    "UK startup Trinity Labs has developed the Artemis touchscreen loop switcher for guitarists.",
-    "The device allows musicians to manage their entire pedalboard rig directly from a single touchscreen.",
-    "Players can reorder five physical pedal loops and store their setups using five footswitches.",
-    "Artemis integrates with TONE3000, a free library of modeled tones trained in the cloud.",
-    "Created by three former Leeds University students, the unit is available to purchase for £589."
-   ],
-   "bn": [
-    "যুক্তরাজ্যের স্টার্টআপ ট্রিনিটি ল্যাবস গিটারিস্টদের জন্য আর্টেমিস টাচস্ক্রিন লুপ সুইচার তৈরি করেছে।",
-    "এই ডিভাইসটির সাহায্যে মিউজিশিয়ানরা একটিমাত্র টাচস্ক্রিন থেকে তাদের পুরো প্যাডেলবোর্ড রিগ নিয়ন্ত্রণ করতে পারেন।",
-    "বাদকরা পাঁচটি ফিজিক্যাল প্যাডেল লুপের ক্রম পরিবর্তন করতে পারেন এবং পাঁচটি ফুটসুইচের মাধ্যমে সেটআপ সংরক্ষণ করতে পারেন।",
-    "আর্টেমিস টোন৩০০০-এর সাথে যুক্ত হতে পারে, যা ক্লাউডে প্রশিক্ষিত মডেল করা টোনের একটি বিনামূল্যের লাইব্রেরি।",
-    "লিডস বিশ্ববিদ্যালয়ের তিনজন প্রাক্তন শিক্ষার্থীর তৈরি এই যন্ত্রটি ৫৮৯ পাউন্ডে কেনার সুযোগ রয়েছে।"
-   ],
-   "addedAt": 1797169753723
-  },
-  {
-   "id": "n7bgbbm",
-   "category": "Cinema & Gaming",
-   "fallbackKind": "cinema",
-   "title_en": "Eve Online Developer Confirms Data Breach Exposing Player Information",
-   "title_bn": "খেলোয়াড়দের তথ্য ফাঁসের কথা নিশ্চিত করল Eve Online-এর নির্মাতা",
-   "source": "Eurogamer",
-   "date": "Dec 13, 2026",
-   "time": "7:32 PM",
-   "url": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
-   "image": "https://assetsio.gnwcdn.com/eve-online-ship_y3b6jAZ.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "publishedAt": 1797168720000,
-   "en": [
-    "Eve Online developer Fenris Creations confirmed a security breach that exposed account information for most players.",
-    "An unauthorized third party obtained internal login credentials on 5 December, and the studio resolved the issue on 9 December.",
-    "The breach exposed email addresses, usernames, and character names, along with full names and dates of birth for certain older accounts.",
-    "Passwords, payment information, characters, and in-game assets remained unaffected by the incident.",
-    "Fenris Creations notified the Icelandic Data Protection Authority and urged players to activate two-factor authentication."
-   ],
-   "bn": [
-    "Eve Online-এর নির্মাতা প্রতিষ্ঠান Fenris Creations একটি নিরাপত্তা লঙ্ঘনের ঘটনা নিশ্চিত করেছে, যার মাধ্যমে বেশিরভাগ খেলোয়াড়ের অ্যাকাউন্টের তথ্য ফাঁস হয়েছে।",
-    "৫ ডিসেম্বর একটি অননুমোদিত তৃতীয় পক্ষ অভ্যন্তরীণ লগইন তথ্য সংগ্রহ করে এবং ৯ ডিসেম্বর স্টুডিওটি এই সমস্যার সমাধান করে।",
-    "এই ঘটনার ফলে ইমেইল ঠিকানা, ব্যবহারকারীর নাম এবং চরিত্রের নাম প্রকাশের পাশাপাশি কিছু পুরোনো অ্যাকাউন্টের পুরো নাম ও জন্মতারিখ ফাঁস হয়েছে।",
-    "তবে পাসওয়ার্ড, অর্থপ্রদানের তথ্য, ইন-গেম চরিত্র এবং অভ্যন্তরীণ সম্পদ এই ঘটনায় অপ্রভাবিত ছিল।",
-    "Fenris Creations আইসল্যান্ডের ডেটা সুরক্ষা কর্তৃপক্ষকে বিষয়টি জানিয়েছে এবং খেলোয়াড়দের দ্বি-স্তরবিশিষ্ট প্রমাণীকরণ চালু করার আহ্বান জানিয়েছে।"
-   ],
-   "addedAt": 1797169854239
-  },
-  {
-   "id": "n3xgt51",
-   "category": "Cinema & Gaming",
-   "fallbackKind": "cinema",
-   "title_en": "Sega Launches Fan Vote to Revive Classic Titles for 2027",
-   "title_bn": "২০২৭ সালের জন্য ক্লাসিক গেম বেছে নিতে ভক্তদের ভোটের আয়োজন করল Sega",
-   "source": "Eurogamer",
-   "date": "Dec 13, 2026",
-   "time": "7:04 PM",
-   "url": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
-   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-13-at-13.01.08.png?width=690&quality=85&format=jpg&auto=webp",
-   "publishedAt": 1797167060000,
-   "en": [
-    "Sega is running a voting event called the Sega Universe 2027 Selected Titles Vote featuring 36 classic series and titles.",
-    "The 10 titles that receive the most votes will become the primary focus of the Sega Universe project for 2027.",
-    "Contenders for the vote include Shenmue, Golden Axe, Shinobi, Alex Kidd, and The House of the Dead.",
-    "Participants must log in to a Sega account and may cast up to three votes per day until 5 January.",
-    "Sega Universe launched in April under the tagline \"No Old, Stay Gold\" with an initial lineup of nine games celebrating anniversaries."
-   ],
-   "bn": [
-    "Sega তাদের 'Sega Universe 2027 Selected Titles Vote' শীর্ষক একটি ভোটাভুটির আয়োজন করছে, যেখানে ৩৬টি ক্লাসিক সিরিজ ও গেম অন্তর্ভুক্ত রয়েছে।",
-    "সর্বোচ্চ ভোট পাওয়া ১০টি গেম ২০২৭ সালের জন্য Sega Universe প্রকল্পের মূল আকর্ষণ হিসেবে নির্ধারিত হবে।",
-    "ভোটাভুটির তালিকায় থাকা উল্লেখযোগ্য গেমগুলোর মধ্যে রয়েছে Shenmue, Golden Axe, Shinobi, Alex Kidd এবং The House of the Dead।",
-    "অংশ নিতে খেলোয়াড়দের একটি Sega অ্যাকাউন্টে লগইন করতে হবে এবং ৫ জানুয়ারি পর্যন্ত প্রতিদিন সর্বোচ্চ তিনটি ভোট দেওয়া যাবে।",
-    "এপ্রিল মাসে \"No Old, Stay Gold\" স্লোগান নিয়ে Sega Universe চালু হয়েছিল, যেখানে প্রতিষ্ঠাবার্ষিকী উদযাপনী নয়টি গেমের প্রথম তালিকা ছিল।"
-   ],
-   "addedAt": 1797169854239
-  },
-  {
-   "id": "naeauc0",
-   "category": "Cinema & Gaming",
-   "fallbackKind": "cinema",
-   "title_en": "Audrey Tautou Writing Animated Film and Seeking Chinese Collaborators",
-   "title_bn": "অ্যানিমেটেড চলচ্চিত্রের চিত্রনাট্য লিখছেন অড্রে তোতু, খুঁজছেন চীনা সহযোগী",
-   "source": "Variety",
-   "date": "Dec 13, 2026",
-   "time": "6:42 PM",
-   "url": "https://variety.com/2026/film/festivals/amelie-star-audrey-tautou-animated-feature-china-1236973362/",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Audrey-Tautout-at-Hainan.jpg",
-   "publishedAt": 1797165746000,
-   "en": [
-    "French actress Audrey Tautou announced she is writing the screenplay for an animated feature film.",
-    "Speaking at the 8th Hainan Island International Film Festival, Tautou expressed interest in collaborating with Chinese producers and directors.",
-    "She is currently developing the script with her team and a producer, noting that animation is new territory for her.",
-    "Due to her work on the animated feature, Tautou has temporarily put aside a documentary project about her grandmother.",
-    "She also intends to write a book and take her photography exhibition, \"Superfacial,\" on an international tour."
-   ],
-   "bn": [
-    "ফরাসি অভিনেত্রী Audrey Tautou জানিয়েছেন যে তিনি একটি পূর্ণদৈর্ঘ্য অ্যানিমেটেড চলচ্চিত্রের চিত্রনাট্য লিখছেন।",
-    "অষ্টম Hainan Island International Film Festival-এ বক্তব্য রাখার সময় Tautou চীনা প্রযোজক ও পরিচালকদের সঙ্গে কাজ করার আগ্রহ প্রকাশ করেন।",
-    "তিনি বর্তমানে নিজের দল ও একজন প্রযোজকের সাথে চিত্রনাট্য তৈরি করছেন এবং উল্লেখ করেছেন যে অ্যানিমেশন তার জন্য সম্পূর্ণ নতুন একটি ক্ষেত্র।",
-    "অ্যানিমেটেড চলচ্চিত্রের কাজের কারণে Tautou আপাতত তার দাদিকে নিয়ে পরিকল্পিত একটি প্রামাণ্যচিত্রের কাজ স্থগিত রেখেছেন।",
-    "এ ছাড়া তিনি একটি বই লেখার এবং তার আলোকচিত্র প্রদর্শনী \"Superfacial\" আন্তর্জাতিকভাবে উপস্থাপনের পরিকল্পনা করছেন।"
-   ],
-   "addedAt": 1797169854239
-  },
-  {
-   "id": "n1vz87eu",
-   "category": "Cinema & Gaming",
-   "fallbackKind": "cinema",
-   "title_en": "Grand Theft Auto 6 Features MLM Side Quest with Lucia",
-   "title_bn": "Grand Theft Auto 6-এ লুসিয়াকে ঘিরে যুক্ত হয়েছে এমএলএম সাইড কোয়েস্ট",
-   "source": "IGN",
-   "date": "Dec 13, 2026",
-   "time": "6:30 PM",
-   "url": "https://www.ign.com/articles/one-of-gta-6s-best-side-quest-could-not-happen-without-lucia-in-the-drivers-seat",
-   "image": "https://assets-prd.ignimgs.com/2026/12/12/gta-6-cellerica-1797068867499.webp",
-   "publishedAt": 1797165000000,
-   "en": [
-    "Grand Theft Auto 6 features a side quest centered on a multi-level marketing company named Cellerica.",
-    "In the quest line, protagonist Lucia learns about Cellerica from her best friend Andy, who began selling products to earn extra income.",
-    "Andy and her mentor Bailey attempt to recruit Lucia into the company's sales network.",
-    "To become a full member of Cellerica, recruits must make required sales, pay a 5,000-dollar initiation fee, and undergo an initiation ritual.",
-    "During the initiation, Lucia wears athleisure clothing and gets a haircut resembling company CEO Cecilia Richardson."
-   ],
-   "bn": [
-    "Grand Theft Auto 6 গেমটিতে Cellerica নামের একটি মাল্টি-লেভেল মার্কেটিং সংস্থাকে কেন্দ্র করে একটি সাইড কোয়েস্ট অন্তর্ভুক্ত করা হয়েছে।",
-    "এই কোয়েস্টে প্রধান চরিত্র Lucia তার ঘনিষ্ঠ বন্ধু Andy-এর কাছ থেকে Cellerica সম্পর্কে জানতে পারে, যে অতিরিক্ত আয়ের জন্য পণ্য বিক্রি শুরু করে।",
-    "Andy এবং তার পরামর্শদাতা Bailey প্রতিষ্ঠানটির বিক্রয় নেটওয়ার্কে Lucia-কে যুক্ত করার চেষ্টা করে।",
-    "Cellerica-র পূর্ণ সদস্য হতে হলে নির্দিষ্ট পরিমাণ বিক্রি সম্পন্ন করতে হয়, ৫,০০০ ডলার ফি দিতে হয় এবং একটি দীক্ষা প্রক্রিয়ার মধ্য দিয়ে যেতে হয়।",
-    "সেই আনুষ্ঠানিকতার অংশ হিসেবে Lucia অ্যাথলেজার পোশাক পরে এবং সংস্থার প্রধান নির্বাহী Cecilia Richardson-এর মতো করে চুল কাটে।"
-   ],
-   "addedAt": 1797169854240
-  },
-  {
-   "id": "ne0w5c2",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "The Origins and Production of Mars Attacks!",
-   "title_bn": "Mars Attacks! চলচ্চিত্রের উৎপত্তি ও নির্মাণ",
-   "source": "Space.com",
-   "date": "Dec 13, 2026",
-   "time": "7:00 PM",
-   "url": "https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast",
-   "image": "https://cdn.mos.cms.futurecdn.net/q72LkVCiUEiVAPVxp859zQ-1920-80.jpg",
-   "publishedAt": 1797166800000,
-   "en": [
-    "The comedic sci-fi film \"Mars Attacks!\", directed by Tim Burton, was released in 1996.",
-    "The movie was inspired by a 1962 collectible trading card series created by Len Brown and Woody Gelman for Topps.",
-    "The original trading card set had been banned because of its graphic and violent depictions of an alien invasion.",
-    "Tim Burton collaborated with British screenwriter Jonathan Gems to develop the script for the film.",
-    "Writers Scott Alexander and Larry Karaszewski were later hired to rewrite the script to lower the projected budget to around $70-75 million."
-   ],
-   "bn": [
-    "Tim Burton পরিচালিত কমেডি ঘরানার কল্পবিজ্ঞান চলচ্চিত্র \"Mars Attacks!\" ১৯৯৬ সালে মুক্তি পায়।",
-    "চলচ্চিত্রটি Topps-এর জন্য Len Brown এবং Woody Gelman-এর তৈরি ১৯৬২ সালের একটি সংগ্রাহ্য ট্রেডিং কার্ড সিরিজ দ্বারা অনুপ্রাণিত হয়েছিল।",
-    "ভিনগ্রহের প্রাণীদের আক্রমণের গ্রাফিক ও সহিংস চিত্রায়নের কারণে মূল ট্রেডিং কার্ডের সেটটি একসময় নিষিদ্ধ করা হয়েছিল।",
-    "চলচ্চিত্রটির চিত্রনাট্য তৈরির জন্য Tim Burton ব্রিটিশ চিত্রনাট্যকার Jonathan Gems-এর সঙ্গে কাজ করেছিলেন।",
-    "পরবর্তীতে সম্ভাব্য বাজেট কমিয়ে প্রায় ৭০ থেকে ৭৫ মিলিয়ন ডলারে নামিয়ে আনতে লেখক Scott Alexander এবং Larry Karaszewski-কে চিত্রনাট্য পুনর্লিখনের জন্য নিয়োগ দেওয়া হয়।"
-   ],
-   "addedAt": 1797169977375
-  },
-  {
-   "id": "nt7t2o7",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "Delays on Nepal's Mid-Hill Highway Section",
-   "title_bn": "নেপালের Mid-Hill Highway অংশে কাজের দীর্ঘসূত্রতা",
-   "source": "The Himalayan Times",
-   "date": "Dec 13, 2026",
-   "time": "5:22 PM",
-   "url": "https://thehimalayantimes.com/nepal/mid-hill-highway-remains-dusty-and-unfinished-after-decades-of-delays",
-   "image": "https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/12/13/52258.jpg",
-   "publishedAt": 1797160954000,
-   "en": [
-    "The 13-kilometre Bihun-Ghodabandhe section of the Mid-Hill Highway in Baglung remains incomplete after more than a decade.",
-    "Authorities terminated the original agreement after the first contractor failed to finish the project despite five deadline extensions.",
-    "In June 2024, a new contract worth Rs 214.9 million was signed with Tamang/Rijal Bhagwati JV to complete the remaining work.",
-    "The replacement contractor has completed about 60 percent of the remaining work, and the deadline has been extended to March 2027.",
-    "Local residents say the prolonged delays have caused dust and mud, which negatively affect their health, travel, and farming."
-   ],
-   "bn": [
-    "এক দশকেরও বেশি সময় পার হলেও Baglung-এ Mid-Hill Highway-এর ১৩ কিলোমিটার দীর্ঘ Bihun-Ghodabandhe অংশটি এখনও অসম্পূর্ণ রয়ে গেছে।",
-    "পাঁচবার সময়সীমা বাড়ানো সত্ত্বেও প্রথম ঠিকাদার কাজ শেষ করতে ব্যর্থ হওয়ায় কর্তৃপক্ষ মূল চুক্তিটি বাতিল করে।",
-    "২০২৪ সালের জুন মাসে বাকি কাজ সম্পন্ন করতে Tamang/Rijal Bhagwati JV-এর সাথে ২১৪.৯ মিলিয়ন রুপির একটি নতুন চুক্তি স্বাক্ষরিত হয়।",
-    "নতুন ঠিকাদার বাকি কাজের প্রায় ৬০ শতাংশ সম্পন্ন করেছে এবং প্রকল্পের সময়সীমা ২০২৭ সালের মার্চ পর্যন্ত বাড়ানো হয়েছে।",
-    "স্থানীয় বাসিন্দারা জানিয়েছেন যে দীর্ঘস্থায়ী বিলম্বের কারণে সৃষ্ট ধুলো ও কাদা তাদের স্বাস্থ্য, যাতায়াত এবং কৃষিকাজকে ক্ষতিগ্রস্ত করছে।"
-   ],
-   "addedAt": 1797169977375
-  },
-  {
-   "id": "n1kfk926",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "Former Nepal Minister Retains Official Vehicle",
-   "title_bn": "নেপালের সাবেক মন্ত্রীর সরকারি গাড়ি ধরে রাখার ঘটনা",
-   "source": "The Himalayan Times",
-   "date": "Dec 13, 2026",
-   "time": "5:13 PM",
-   "url": "https://thehimalayantimes.com/nepal/ex-madhesh-health-minister-continues-using-official-vehicle-after-leaving-office",
-   "image": "https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/12/13/52257.jpg",
-   "publishedAt": 1797160407000,
-   "en": [
-    "Former Madhesh Province Minister for Health and Population Nagendra Sah has not returned the government vehicle allotted to him.",
-    "Sah continues to use the vehicle despite a provincial government change from former chief minister Krishna Prasad Yadav to Saroj Kumar Yadav.",
-    "The vehicle in question carries the registration number Madhesh Province 02-001 Jha 0318.",
-    "In response to questions, Sah stated that he was not operating the vehicle with a ministerial flag.",
-    "Sah also argued that other former ministers continue using government vehicles and questioned why he was being singled out."
-   ],
-   "bn": [
-    "Madhesh Province-এর স্বাস্থ্য ও জনসংখ্যা বিষয়ক সাবেক মন্ত্রী Nagendra Sah তাকে বরাদ্দ দেওয়া সরকারি গাড়িটি এখনও ফেরত দেননি।",
-    "সাবেক মুখ্যমন্ত্রী Krishna Prasad Yadav-এর পর Saroj Kumar Yadav দায়িত্ব গ্রহণ করলেও Sah গাড়িটি ব্যবহার করে চলেছেন।",
-    "সংশ্লিষ্ট গাড়িটির নিবন্ধন নম্বর হলো Madhesh Province 02-001 Jha 0318।",
-    "বিভিন্ন প্রশ্নের জবাবে Sah জানিয়েছেন যে তিনি মন্ত্রীর পতাকা লাগিয়ে গাড়িটি ব্যবহার করছেন না।",
-    "Sah আরও দাবি করেন যে অন্যান্য সাবেক মন্ত্রীরাও সরকারি গাড়ি ব্যবহার করছেন এবং শুধু তাকেই কেন গাড়ি ফেরত দিতে বলা হচ্ছে তা নিয়ে প্রশ্ন তোলেন।"
-   ],
-   "addedAt": 1797169977375
-  },
-  {
-   "id": "n3xq219",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "Distant Star System Mirrors Early Solar System",
-   "title_bn": "আদি সৌরজগতের প্রতিচ্ছবি দেখাচ্ছে দূরবর্তী নক্ষত্র ব্যবস্থা",
-   "source": "Space.com",
-   "date": "Dec 13, 2026",
-   "time": "5:00 PM",
-   "url": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby",
-   "image": "https://cdn.mos.cms.futurecdn.net/xa7DiEqWQKMgcq4q6ExwRF-1920-80.png",
-   "publishedAt": 1797159600000,
-   "en": [
-    "Astronomers studying the young star PDS 70 believe it may represent the closest observed analog to our early solar system.",
-    "Located about 370 light-years from Earth, PDS 70 is estimated to be roughly 5.4 million years old.",
-    "Two giant planets, named PDS 70b and PDS 70c, have been confirmed orbiting the star.",
-    "Recent observations with the James Webb Space Telescope suggest PDS 70c has its own disk of heated material that may form moons.",
-    "Computer models by scientist Rogerio Deienno indicate that collisions between growing planets generate substantial amounts of dust."
-   ],
-   "bn": [
-    "তরুণ নক্ষত্র PDS 70 পর্যবেক্ষণকারী জ্যোতির্বিজ্ঞানীরা বিশ্বাস করেন যে এটি আমাদের আদি সৌরজগতের সবচেয়ে কাছাকাছি পর্যবেক্ষণকৃত রূপ হতে পারে।",
-    "পৃথিবী থেকে প্রায় ৩৭০ আলোকবর্ষ দূরে অবস্থিত PDS 70 নক্ষত্রটির বয়স আনুমানিক ৫.৪ মিলিয়ন বছর।",
-    "PDS 70b এবং PDS 70c নামের দুটি বিশালাকার গ্রহ এই নক্ষত্রটিকে প্রদক্ষিণ করছে বলে নিশ্চিত হওয়া গেছে।",
-    "James Webb Space Telescope-এর সাম্প্রতিক পর্যবেক্ষণ ইঙ্গিত দেয় যে PDS 70c-এর নিজস্ব উত্তপ্ত পদার্থের একটি ডিস্ক রয়েছে যা উপগ্রহ তৈরি করতে পারে।",
-    "বিজ্ঞানী Rogerio Deienno-এর কম্পিউটার মডেল নির্দেশ করে যে বেড়ে ওঠা গ্রহগুলোর মধ্যকার সংঘর্ষ প্রচুর পরিমাণে ধূলিকণা তৈরি করে।"
-   ],
-   "addedAt": 1797169977376
   }
  ]
 }
