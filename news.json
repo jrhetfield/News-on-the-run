@@ -1,6 +1,454 @@
 {
- "updated": "2026-12-21T06:14:06.474Z",
+ "updated": "2026-12-22T07:12:43.591Z",
  "stories": [
+  {
+   "id": "n1826xvp",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "SpaceX Prepares Florida Facility for Starship Flights",
+   "title_bn": "স্টারশিপ উৎক্ষেপণের জন্য ফ্লোরিডার কেন্দ্র প্রস্তুত করছে স্পেসএক্স",
+   "source": "Ars Technica",
+   "date": "Dec 22, 2026",
+   "time": "9:49 AM",
+   "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg",
+   "publishedAt": 1797911379000,
+   "en": [
+    "SpaceX's vice president of launch, Kiko Dontchev, participated in an interview during a Starship broadcast.",
+    "At Launch Complex 39A in Florida, a Super Heavy booster underwent tests ahead of the program's first flight from the state early next year.",
+    "The rocket's Starship upper stage will arrive in Florida from its Texas factory in the coming weeks.",
+    "SpaceX also prepared to launch the final Starship flight of 2026 from Starbase, Texas.",
+    "While all 16 flights to date have launched from Texas, SpaceX's 2027 Starship campaign will begin in Florida."
+   ],
+   "bn": [
+    "স্টারশিপের একটি সম্প্রচার চলাকালীন স্পেসএক্সের উৎক্ষেপণ বিষয়ক ভাইস প্রেসিডেন্ট কিকো ডোন্টচেভ একটি সাক্ষাৎকারে অংশ নেন।",
+    "ফ্লোরিডার লঞ্চ কমপ্লেক্স ৩৯এ-তে আগামী বছরের শুরুতে প্রথম উড্ডয়নের আগে একটি সুপার হেভি বুস্টারের পরীক্ষা চালানো হয়।",
+    "রকেটের স্টারশিপ আপার স্টেজটি আগামী কয়েক সপ্তাহের মধ্যে টেক্সাসের কারখানা থেকে ফ্লোরিডায় পৌঁছাবে।",
+    "একই সাথে স্পেসএক্স টেক্সাসের স্টারবেস থেকে ২০২৬ সালের শেষ স্টারশিপ ফ্লাইটটি উৎক্ষেপণের প্রস্তুতি নেয়।",
+    "এ পর্যন্ত হওয়া সব ১৬টি ফ্লাইট টেক্সাস থেকে পরিচালিত হলেও, স্পেসএক্সের ২০২৭ সালের স্টারশিপ অভিযান শুরু হবে ফ্লোরিডা থেকে।"
+   ],
+   "addedAt": 1797922641831
+  },
+  {
+   "id": "n13bgcbx",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "WhatsApp Tests Email Alerts for Undelivered Messages",
+   "title_bn": "না পৌঁছানো বার্তার জন্য ইমেইল সতর্কবার্তা পরীক্ষা করছে হোয়াটসঅ্যাপ",
+   "source": "9to5Mac",
+   "date": "Dec 22, 2026",
+   "time": "5:27 AM",
+   "url": "https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-05.jpg?quality=82&strip=all&w=1600",
+   "publishedAt": 1797895675000,
+   "en": [
+    "WhatsApp is testing a new feature that sends users email notifications about undelivered messages and calls.",
+    "Discovered by WABetaInfo on iOS and Android, this optional feature alerts users about messages waiting to reach their device.",
+    "The email reminders show the count of missed calls and chats with new messages, but omit message content, names, and photos.",
+    "Users with a linked email address can enable or disable these reminders within the app's notification settings.",
+    "The feature is currently rolling out to select beta testers, with no confirmed date for a wider release."
+   ],
+   "bn": [
+    "হোয়াটসঅ্যাপ একটি নতুন ফিচার পরীক্ষা করছে, যা ব্যবহারকারীদের কাছে না পৌঁছানো বার্তা ও কলের বিষয়ে ইমেইল বিজ্ঞপ্তি পাঠাবে।",
+    "আইওএস এবং অ্যান্ড্রয়েডে ডাব্লিউএবেটাইনফো কর্তৃক চিহ্নিত এই ঐচ্ছিক ফিচারটি ডিভাইসে আসার অপেক্ষায় থাকা বার্তাগুলো সম্পর্কে সতর্ক করে।",
+    "এই ইমেইল স্মারকগুলোতে মিসড কল এবং নতুন বার্তা থাকা চ্যাটের সংখ্যা দেখানো হয়, তবে বার্তার বিষয়বস্তু, নাম বা ছবি বাদ রাখা হয়।",
+    "সংযুক্ত ইমেইল ঠিকানা থাকা ব্যবহারকারীরা অ্যাপের নোটিফিকেশন সেটিংস থেকে এই সুবিধাটি চালু বা বন্ধ করতে পারবেন।",
+    "ফিচারটি বর্তমানে নির্বাচিত বেটা পরীক্ষকদের জন্য চালু করা হচ্ছে এবং সবার জন্য উন্মুক্ত করার কোনো নির্দিষ্ট তারিখ জানানো হয়নি।"
+   ],
+   "addedAt": 1797922641831
+  },
+  {
+   "id": "nu1ishi",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "US Congress Passes Bills to Restrict AI Chip Exports",
+   "title_bn": "এআই চিপ রপ্তানি সীমিত করতে মার্কিন কংগ্রেসে বিল পাস",
+   "source": "The Verge",
+   "date": "Dec 22, 2026",
+   "time": "5:05 AM",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "publishedAt": 1797894326000,
+   "en": [
+    "Both chambers of the US Congress have passed legislation restricting the international sale of advanced AI chips.",
+    "The House voted 331-0 to send the package, which includes the AI OVERWATCH Act and Chip Security Act, to President Donald Trump.",
+    "The bills grant Congress stronger oversight, increase restrictions on manufacturing equipment, and require location checks on chips before export.",
+    "The legislative push followed a security scandal involving Nvidia CEO Jensen Huang and an executive suspected of ties to Chinese intelligence.",
+    "Incoming Senate Majority Leader Chuck Schumer stated that this legislation is only the first step in actions against Nvidia."
+   ],
+   "bn": [
+    "উন্নত এআই চিপের আন্তর্জাতিক বিক্রয় সীমিত করতে মার্কিন কংগ্রেসের উভয় কক্ষেই আইন পাস হয়েছে।",
+    "প্রতিনিধি পরিষদ ৩৩১-০ ভোটে এআই ওভারওয়াচ অ্যাক্ট এবং চিপ সিকিউরিটি অ্যাক্টসহ এই বিলের প্যাকেজটি প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের কাছে পাঠায়।",
+    "এই বিলগুলো কংগ্রেসকে কঠোর তদারকির ক্ষমতা দেয়, উৎপাদন সরঞ্জামের ওপর বিধিনিষেধ বাড়ায় এবং রপ্তানির আগে চিপের অবস্থান যাচাই বাধ্যতামূলক করে।",
+    "এনভিডিয়ার সিইও জেনসেন হুয়াং এবং চীনা গোয়েন্দা সংস্থার সাথে যুক্ত সন্দেহে থাকা এক নির্বাহীকে ঘিরে সৃষ্ট নিরাপত্তা কেলেঙ্কারির পর এই পদক্ষেপ নেওয়া হয়।",
+    "আসন্ন সিনেট মেজরিটি লিডার চাক শুমার জানিয়েছেন যে এনভিডিয়ার বিরুদ্ধে গৃহীত পদক্ষেপগুলোর মধ্যে এই আইনটি কেবল প্রথম পদক্ষেপ।"
+   ],
+   "addedAt": 1797922641831
+  },
+  {
+   "id": "n2sxn4f",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "US Senate Renews Warrantless Surveillance Under Section 702",
+   "title_bn": "ধারা ৭০২-এর অধীনে পরোয়ানা ছাড়া নজরদারি নবায়ন করল মার্কিন সিনেট",
+   "source": "The Verge",
+   "date": "Dec 22, 2026",
+   "time": "4:37 AM",
+   "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "publishedAt": 1797892621000,
+   "en": [
+    "The US Senate passed an extension of Section 702 of the Foreign Intelligence Surveillance Act in a late-night vote.",
+    "The controversial surveillance authority allows the federal government to intercept foreigners' communications without a warrant.",
+    "The Senate approved the measure by a 73-25 vote, and President Donald Trump is expected to sign it.",
+    "The reauthorization extends the spying authority only until mid-June without adding the warrant requirements demanded by privacy advocates.",
+    "Senator Mike Lee withdrew his initial objection to the vote after speaking with FBI director Kash Patel and Jay Clayton."
+   ],
+   "bn": [
+    "মার্কিন সিনেট গভীর রাতের এক ভোটাভুটিতে ফরেন ইন্টেলিজেন্স সার্ভিল্যান্স অ্যাক্টের ধারা ৭০২-এর মেয়াদ বৃদ্ধি করেছে।",
+    "এই বিতর্কিত নজরদারি ক্ষমতা মার্কিন সরকারকে পরোয়ানা ছাড়াই বিদেশিদের যোগাযোগে নজরদারি করার সুযোগ দেয়।",
+    "সিনেট ৭৩-২৫ ভোটে ব্যবস্থাটি অনুমোদন করে এবং প্রেসিডেন্ট ডোনাল্ড ট্রাম্প এতে স্বাক্ষর করবেন বলে আশা করা হচ্ছে।",
+    "এই পুনর্নবীকরণ নজরদারি ব্যবস্থার মেয়াদ কেবল মধ্য জুন পর্যন্ত বাড়িয়েছে, যাতে গোপনীয়তা সমর্থকদের দাবিকৃত পরোয়ানা সংক্রান্ত শর্ত যুক্ত করা হয়নি।",
+    "এফবিআই পরিচালক কাশ প্যাটেল এবং জে ক্লেটনের সাথে কথা বলার পর সিনেটর মাইক লি ভোটের বিরুদ্ধে তার প্রাথমিক আপত্তি প্রত্যাহার করেন।"
+   ],
+   "addedAt": 1797922641831
+  },
+  {
+   "id": "n10v49nm",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "Samsung Announces Flagship HW-Q1000J Soundbar System",
+   "title_bn": "Samsung-এর নতুন ফ্ল্যাগশিপ HW-Q1000J সাউন্ডবার উন্মোচন",
+   "source": "What Hi-Fi?",
+   "date": "Dec 22, 2026",
+   "time": "5:00 AM",
+   "url": "https://www.whathifi.com/tv-home-cinema/soundbars/samsungs-new-flagship-dolby-atmos-soundbar-system-comes-with-two-subwoofers-with-full-range-drivers-for-floor-level-sound",
+   "image": "https://cdn.mos.cms.futurecdn.net/xBKR2bSNCSwkdJxaqyFe7D-1920-80.jpg",
+   "publishedAt": 1797894000000,
+   "en": [
+    "Samsung has introduced its new flagship HW-Q1000J soundbar system featuring two subwoofers.",
+    "Both subwoofers include 2.6-inch front-facing full-range drivers designed to reproduce ground-level sounds.",
+    "The system relies on artificial intelligence to extract ground-level audio details from soundtracks.",
+    "According to Samsung, the dual subwoofers add 300W of total system power and reach down to 28Hz.",
+    "Samsung is also launching lifestyle models HW-S800J and HW-S60J, alongside new budget B-series soundbars."
+   ],
+   "bn": [
+    "Samsung তাদের নতুন ফ্ল্যাগশিপ HW-Q1000J সাউন্ডবার সিস্টেম উন্মোচন করেছে, যাতে দুটি সাবউফার রয়েছে।",
+    "উভয় সাবউফারে ২.৬ ইঞ্চির ফ্রন্ট-ফেসিং ফুল-রেঞ্জ ড্রাইভার রয়েছে, যা মেঝে স্তরের শব্দ তৈরির জন্য ডিজাইন করা হয়েছে।",
+    "সাউন্ডট্র্যাক থেকে এই গ্রাউন্ড-লেভেল অডিও উপাদানগুলো আলাদা করতে সিস্টেমটি কৃত্রিম বুদ্ধিমত্তা ব্যবহার করে।",
+    "Samsung-এর মতে, দুটি সাবউফার মিলে মোট ৩০০ ওয়াট পাওয়ার যোগ করে এবং ২৮ হার্জ পর্যন্ত পৌঁছাতে পারে।",
+    "এর পাশাপাশি Samsung তাদের লাইফস্টাইল মডেল HW-S800J ও HW-S60J এবং বাজেট-বান্ধব নতুন B-সিরিজের সাউন্ডবারও বাজারে আনছে।"
+   ],
+   "addedAt": 1797922792251
+  },
+  {
+   "id": "n1rm73pl",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "The Story Behind Rosa Parks's 1956 Bus Photograph",
+   "title_bn": "১৯৫৬ সালের বাসে রোজা পার্কসের বিখ্যাত ছবির পেছনের গল্প",
+   "source": "Fstoppers",
+   "date": "Dec 22, 2026",
+   "time": "4:03 AM",
+   "url": "https://fstoppers.com/historical/rosa-parks-posed-her-famous-bus-photo-december-21-1956-first-day-integrated-905366?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/11/rosa-parks-bus-photo-1956-lead.jpg.webp?itok=q2OlJ5Vd",
+   "publishedAt": 1797890582000,
+   "en": [
+    "Rosa Parks was photographed sitting near the front of a Montgomery bus on December 21, 1956.",
+    "The image was a staged photograph organized by Look magazine to mark the Supreme Court ruling against segregated buses.",
+    "The man sitting behind Parks in the picture was United Press reporter Nicholas C. Chriss.",
+    "Parks's original arrest on the bus occurred over a year earlier, on the evening of December 1, 1955.",
+    "No cameras or reporters were present on the night of her actual arrest."
+   ],
+   "bn": [
+    "১৯৫৬ সালের ২১ ডিসেম্বর মন্টগোমারির একটি বাসের সামনের দিকে বসে থাকা অবস্থায় রোজা পার্কসের একটি ছবি তোলা হয়।",
+    "বাসে বর্ণবৈষম্য নিষিদ্ধ করে সুপ্রিম কোর্টের রায় উদযাপনের জন্য Look ম্যাগাজিন এই পরিকল্পিত ছবিটি তোলার ব্যবস্থা করেছিল।",
+    "ছবিতে পার্কসের পেছনের সারিতে বসে থাকা ব্যক্তিটি ছিলেন United Press-এর সাংবাদিক নিকোলাস সি. ক্রিস।",
+    "বাসের ভেতর পার্কসের মূল গ্রেপ্তারের ঘটনাটি ঘটেছিল এর এক বছরেরও বেশি আগে, ১৯৫৫ সালের ১ ডিসেম্বর সন্ধ্যায়।",
+    "প্রকৃত গ্রেপ্তারের সেই রাতে সেখানে কোনো সাংবাদিক বা ক্যামেরা উপস্থিত ছিল না।"
+   ],
+   "addedAt": 1797922792251
+  },
+  {
+   "id": "n1b86lbt",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "The New York Times Permits Photoshop With AI Disabled",
+   "title_bn": "এআই বন্ধ রেখে ফটোশপ ব্যবহারের অনুমতি দিল দ্য নিউ ইয়র্ক টাইমস",
+   "source": "Fstoppers",
+   "date": "Dec 22, 2026",
+   "time": "4:02 AM",
+   "url": "https://fstoppers.com/artificial-intelligence/new-york-times-now-allows-freelancers-use-latest-photoshop-and-lightroom-906121?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/nyt-building-eighth-avenue-lead.jpg.webp?itok=DaLsPiwK",
+   "publishedAt": 1797890553000,
+   "en": [
+    "The New York Times is now permitting its freelance photographers to use the latest versions of Photoshop and Lightroom.",
+    "Photographers may only use these applications if every generative AI feature is switched off.",
+    "Adobe added the option to disable all generative AI features in an update on December 16.",
+    "The newspaper previously asked contributors in November to avoid Photoshop 2027 due to generative AI concerns.",
+    "When the generative setting is disabled, tools like Generative Fill and AI Denoise are turned off."
+   ],
+   "bn": [
+    "দ্য নিউ ইয়র্ক টাইমস এখন তাদের ফ্রিল্যান্স আলোকচিত্রীদের Photoshop এবং Lightroom-এর সর্বশেষ সংস্করণ ব্যবহারের অনুমতি দিচ্ছে।",
+    "আলোকচিত্রীরা এই অ্যাপ্লিকেশনগুলো কেবল তখনই ব্যবহার করতে পারবেন, যদি সমস্ত জেনারেটিভ এআই সুবিধা বন্ধ রাখা হয়।",
+    "Adobe গত ১৬ ডিসেম্বরের একটি আপডেটে সমস্ত জেনারেটিভ এআই ফিচার বন্ধ করার সুবিধা যুক্ত করেছে।",
+    "জেনারেটিভ এআই সংক্রান্ত উদ্বেগের কারণে পত্রিকাটি এর আগে নভেম্বরে ফ্রিল্যান্সারদের Photoshop 2027 এড়িয়ে চলতে বলেছিল।",
+    "জেনারেটিভ সুবিধাগুলো নিষ্ক্রিয় করা হলে Generative Fill এবং AI Denoise-এর মতো টুলগুলো বন্ধ হয়ে যায়।"
+   ],
+   "addedAt": 1797922792251
+  },
+  {
+   "id": "n1f4crur",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "The New York Times Revises Guidance on Adobe Photoshop",
+   "title_bn": "অ্যাডোবি ফটোশপ সংক্রান্ত নির্দেশিকা সংশোধন করল দ্য নিউ ইয়র্ক টাইমস",
+   "source": "PetaPixel",
+   "date": "Dec 22, 2026",
+   "time": "1:41 AM",
+   "url": "https://petapixel.com/2026/12/21/the-new-york-times-lifts-its-photoshop-ban/",
+   "image": "https://petapixel.com/assets/uploads/2026/12/nyt-ps-header.jpg",
+   "publishedAt": 1797882108000,
+   "en": [
+    "Adobe recently introduced an update allowing users to disable generative AI tools in Photoshop and Lightroom.",
+    "In response to this change, The New York Times revised its guidance and permitted contributors to use the software.",
+    "The publication had previously advised photographers to avoid Photoshop 2027 because of concerns regarding generative AI.",
+    "A Times email confirmed that users must keep all generative AI features turned off while working on assignments.",
+    "Contributors are also permitted to use other photo editing software like Capture One and Photo Mechanic."
+   ],
+   "bn": [
+    "Adobe সম্প্রতি একটি আপডেট এনেছে, যা ব্যবহারকারীদের Photoshop ও Lightroom-এ জেনারেটিভ এআই টুলগুলো নিষ্ক্রিয় করার সুযোগ দেয়।",
+    "এই পরিবর্তনের পর দ্য নিউ ইয়র্ক টাইমস তাদের নির্দেশিকা সংশোধন করে ফ্রিল্যান্সারদের এই সফটওয়্যার ব্যবহারের অনুমতি দিয়েছে।",
+    "জেনারেটিভ এআই নিয়ে উদ্বেগের কারণে প্রকাশনাটি পূর্বে আলোকচিত্রীদের Photoshop 2027 ব্যবহার না করার পরামর্শ দিয়েছিল।",
+    "টাইমস-এর একটি ইমেইলে নিশ্চিত করা হয়েছে যে অ্যাসাইনমেন্টে কাজ করার সময় সমস্ত জেনারেটিভ এআই ফিচার বন্ধ রাখতে হবে।",
+    "এর পাশাপাশি আলোকচিত্রীদের Capture One এবং Photo Mechanic-এর মতো অন্যান্য ছবি সম্পাদনা সফটওয়্যার ব্যবহারেরও অনুমতি রয়েছে।"
+   ],
+   "addedAt": 1797922792251
+  },
+  {
+   "id": "n1t8c9mi",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Jay-Z's Super Bowl Halftime Show Teaser Released",
+   "title_bn": "জে-জি'র সুপার বোল হাফটাইম শোয়ের টিজার প্রকাশ",
+   "source": "Billboard",
+   "date": "Dec 22, 2026",
+   "time": "12:04 PM",
+   "url": "https://www.billboard.com/music/rb-hip-hop/jay-z-super-bowl-halftime-trailer-rumi-carter-1236411773/",
+   "image": "https://www.billboard.com/wp-content/uploads/2024/03/rumi-carter-jay-z-blue-ivy-2023-billboard-1548.jpg?w=1024",
+   "publishedAt": 1797919443000,
+   "en": [
+    "Apple Music released a black-and-white trailer titled \"The Distance\" for Jay-Z's Super Bowl LXI halftime show.",
+    "The short film is narrated by his nine-year-old daughter, Rumi Carter.",
+    "It was filmed at Brooklyn's Marcy Projects, the public housing complex where the rapper grew up.",
+    "Melina Matsoukas directed the clip, which features an instrumental of Jay-Z's track \"Dead Presidents.\"",
+    "The Super Bowl game is scheduled to take place on February 14, 2027, at SoFi Stadium in Inglewood, California."
+   ],
+   "bn": [
+    "অ্যাপল মিউজিক জে-জি'র সুপার বোল এলএক্সআই হাফটাইম শোয়ের জন্য \"দ্য ডিস্টেন্স\" শিরোনামের একটি সাদা-কালো ট্রেলার প্রকাশ করেছে।",
+    "এই স্বল্পদৈর্ঘ্য চলচ্চিত্রটিতে কণ্ঠ দিয়েছেন তার নয় বছর বয়সী মেয়ে রুমি কার্টার।",
+    "এটি ব্রুকলিনের মার্সি প্রজেক্টসে চিত্রায়িত হয়েছে, যা এমন একটি পাবলিক হাউজিং এলাকা যেখানে এই র‍্যাপার বড় হয়েছেন।",
+    "মেলিনা মাতসৌকাস এই ক্লিপটি পরিচালনা করেছেন, যাতে জে-জি'র \"ডেড প্রেসিডেন্টস\" গানের একটি যন্ত্রসঙ্গীত ব্যবহার করা হয়েছে।",
+    "সুপার বোল খেলাটি ২০২৭ সালের ১৪ ফেব্রুয়ারি ক্যালিফোর্নিয়ার ইংলউডের সোফাই স্টেডিয়ামে অনুষ্ঠিত হওয়ার কথা রয়েছে।"
+   ],
+   "addedAt": 1797922860125
+  },
+  {
+   "id": "n1ztszo",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Rumi Carter Narrates Jay-Z's Super Bowl Halftime Trailer",
+   "title_bn": "জে-জি'র সুপার বোল হাফটাইম ট্রেলারে কণ্ঠ দিলেন রুমি কার্টার",
+   "source": "Rolling Stone",
+   "date": "Dec 22, 2026",
+   "time": "10:31 AM",
+   "url": "https://www.rollingstone.com/music/music-news/jay-z-beyonce-daughter-rumi-carter-super-bowl-trailer-1235681520/",
+   "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/Rumi-Carter-jay-z-super-bowl-trailer.jpg?w=1600&h=900&crop=1",
+   "publishedAt": 1797913872000,
+   "en": [
+    "Nine-year-old Rumi Carter narrates the new trailer promoting her father Jay-Z's Super Bowl LXI halftime performance.",
+    "Titled \"The Distance,\" the black-and-white video was directed by Melina Matsoukas.",
+    "The footage was filmed at Marcy Projects in Brooklyn, where Jay-Z grew up.",
+    "The trailer is soundtracked by an instrumental version of his song \"Dead Presidents.\"",
+    "Super Bowl LXI is scheduled to take place on February 14 at SoFi Stadium in Los Angeles."
+   ],
+   "bn": [
+    "নয় বছর বয়সী রুমি কার্টার তার বাবা জে-জি'র আসন্ন সুপার বোল এলএক্সআই হাফটাইম পরিবেশনার নতুন ট্রেলারে কণ্ঠ দিয়েছে।",
+    "\"দ্য ডিস্টেন্স\" শিরোনামের এই সাদা-কালো ভিডিওটি পরিচালনা করেছেন মেলিনা মাতসৌকাস।",
+    "এই দৃশ্যগুলো ব্রুকলিনের মার্সি প্রজেক্টসে চিত্রায়িত করা হয়েছে, যেখানে জে-জি বড় হয়েছেন।",
+    "ট্রেলারটির আবহসঙ্গীতে তার \"ডেড প্রেসিডেন্টস\" গানের একটি যন্ত্রসঙ্গীত সংস্করণ ব্যবহৃত হয়েছে।",
+    "সুপার বোল এলএক্সআই আগামী ১৪ ফেব্রুয়ারি লস অ্যাঞ্জেলেসের সোফাই স্টেডিয়ামে অনুষ্ঠিত হওয়ার কথা রয়েছে।"
+   ],
+   "addedAt": 1797922860125
+  },
+  {
+   "id": "n1qlszz7",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Britney Spears Defends Justin Timberlake on Instagram",
+   "title_bn": "ইনস্টাগ্রামে জাস্টিন টিম্বারলেকের পক্ষে কথা বললেন ব্রিটনি স্পিয়ার্স",
+   "source": "Rolling Stone",
+   "date": "Dec 22, 2026",
+   "time": "8:53 AM",
+   "url": "https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-docuseries-defense-1235681413/",
+   "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/britney-spears-justin-timberlake-doc-1.jpg?w=1600&h=900&crop=1",
+   "publishedAt": 1797907991000,
+   "en": [
+    "Britney Spears defended Justin Timberlake on social media after the release of his Apple TV documentary series.",
+    "The docuseries addressed past cheating allegations and an abortion Spears detailed in her 2023 memoir.",
+    "Spears posted on Instagram that she loves Timberlake's family and his mother.",
+    "She questioned the media's efforts to pit them against each other and said it was not funny.",
+    "In a since-deleted comment, Spears asked people to leave Timberlake alone and stop hating on him."
+   ],
+   "bn": [
+    "অ্যাপল টিভির তথ্যচিত্র সিরিজটি প্রকাশের পর সামাজিক যোগাযোগমাধ্যমে জাস্টিন টিম্বারলেকের পক্ষে কথা বলেছেন ব্রিটনি স্পিয়ার্স।",
+    "এই তথ্যচিত্রে অতীতের প্রতারণার অভিযোগ এবং স্পিয়ার্সের ২০২৩ সালের স্মৃতিকথায় বিস্তারিত একটি গর্ভপাতের বিষয়টি তুলে ধরা হয়েছে।",
+    "স্পিয়ার্স ইনস্টাগ্রামে পোস্ট করে জানান যে তিনি টিম্বারলেকের পরিবার এবং তার মাকে ভালোবাসেন।",
+    "তাদের একে অপরের বিরুদ্ধে দাঁড় করানোর গণমাধ্যমের প্রচেষ্টাকে তিনি অর্থহীন বলে উল্লেখ করেন।",
+    "পরে মুছে ফেলা একটি মন্তব্যে স্পিয়ার্স জনগণকে টিম্বারলেককে শান্তিতে থাকতে দিতে এবং তার প্রতি বিদ্বেষ বন্ধ করতে অনুরোধ করেছিলেন।"
+   ],
+   "addedAt": 1797922860125
+  },
+  {
+   "id": "n10p07u3",
+   "category": "Music & Guitars",
+   "fallbackKind": "guitar",
+   "title_en": "Guests Share Photos of TINI and Rodrigo De Paul's Wedding",
+   "title_bn": "টিনি এবং রদ্রিগো ডি পলের বিয়ের ছবি শেয়ার করলেন অতিথিরা",
+   "source": "Billboard",
+   "date": "Dec 22, 2026",
+   "time": "8:05 AM",
+   "url": "https://www.billboard.com/music/latin/tini-rodrigo-de-paul-wedding-photos-lele-pons-greeicy-1236411708/",
+   "image": "https://www.billboard.com/wp-content/uploads/2026/12/GettyImages-2249106548-e1797904934683.jpg?w=1024",
+   "publishedAt": 1797905152000,
+   "en": [
+    "Guests shared photos of singer TINI and soccer star Rodrigo De Paul's wedding on social media.",
+    "The celebration was held at Dok Haras, a luxury ranch in Exaltación de la Cruz, Buenos Aires.",
+    "Around 300 guests attended the ceremony, including figures from the worlds of music and sports.",
+    "The couple had the ceremony officiated by Guido de Paul, the footballer's brother.",
+    "The event's decorations were reported to be inspired by the animated Disney movie Tangled."
+   ],
+   "bn": [
+    "গায়িকা টিনি এবং ফুটবল তারকা রদ্রিগো ডি পলের বিয়ের ছবি সামাজিক যোগাযোগমাধ্যমে শেয়ার করেছেন অতিথিরা।",
+    "বুয়েনস আইরেসের এক্সালতাসিওন দে লা ক্রুজের একটি বিলাসবহুল র‍্যাঞ্চ ডক হারাসে এই অনুষ্ঠানটি অনুষ্ঠিত হয়েছিল।",
+    "সংগীত ও ক্রীড়া জগতের ব্যক্তিত্বসহ প্রায় ৩০০ জন অতিথি এই অনুষ্ঠানে উপস্থিত ছিলেন।",
+    "এই ঘরোয়া আনুষ্ঠানিকতা সম্পন্ন করেছিলেন ফুটবলারের ভাই গিদো ডি পল।",
+    "অনুষ্ঠানের সাজসজ্জা ডিজনি অ্যানিমেটেড সিনেমা ট্যাঙ্গেল্ড দ্বারা অনুপ্রাণিত ছিল বলে জানা গেছে।"
+   ],
+   "addedAt": 1797922860125
+  },
+  {
+   "id": "ng29nk0",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "David Corenswet Teases Superman and Lex Luthor Rivalry in Sequel",
+   "title_bn": "সিক্যুয়েলে সুপারম্যান ও লেক্স লুথরের দ্বন্দ্ব নিয়ে ডেভিড কোরেনসোয়েট",
+   "source": "Variety",
+   "date": "Dec 22, 2026",
+   "time": "11:59 AM",
+   "url": "https://variety.com/2026/film/news/david-corenswet-man-of-tomorrow-superman-lex-luthor-rivalry-1236982294/",
+   "image": "https://variety.com/wp-content/uploads/2026/12/superman_4752fc.webp",
+   "publishedAt": 1797919150000,
+   "en": [
+    "David Corenswet shared that the upcoming sequel Man of Tomorrow will further explore the relationship between Clark Kent and Lex Luthor.",
+    "The film will center on Superman teaming up with Nicholas Hoult's Luthor to fight the villain Brainiac.",
+    "Corenswet said he was glad director James Gunn kept Luthor as a central character rather than leaving him in prison.",
+    "Several actors from the first film are returning, while Aaron Pierre will join the cast as John Stewart.",
+    "Superman: Man of Tomorrow is scheduled to be released in theaters on July 9, 2027."
+   ],
+   "bn": [
+    "ডেভিড কোরেনসোয়েট জানিয়েছেন যে আসন্ন সিক্যুয়েল Man of Tomorrow-তে ক্লার্ক কেন্ট ও লেক্স লুথরের সম্পর্ক আরও গভীর হবে।",
+    "এই ছবিতে খলনায়ক ব্রেনিয়াককে হারাতে নিকোলাস হল্ট অভিনীত লুথরের সাথে সুপারম্যানের জোট বাঁধার গল্প দেখানো হবে।",
+    "কোরেনসোয়েট বলেন, পরিচালক জেমস গান লুথরকে কারাগারে ফেলে না রেখে কেন্দ্রীয় চরিত্র হিসেবে ফিরিয়ে আনায় তিনি আনন্দিত।",
+    "প্রথম ছবির বেশ কয়েকজন অভিনেতা এতে ফিরছেন এবং অ্যারন পিয়েরে জন স্টুয়ার্ট হিসেবে যুক্ত হচ্ছেন।",
+    "Superman: Man of Tomorrow ছবিটি ২০২৭ সালের ৯ জুলাই প্রেক্ষাগৃহে মুক্তি পাওয়ার কথা রয়েছে।"
+   ],
+   "addedAt": 1797922940956
+  },
+  {
+   "id": "n7ziur0",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Liam Neeson Doubts a Fourth Taken Film Will Happen",
+   "title_bn": "চতুর্থ টেকেন চলচ্চিত্র হওয়ার সম্ভাবনা নাকচ করলেন লিয়াম নিসন",
+   "source": "Variety",
+   "date": "Dec 22, 2026",
+   "time": "11:24 AM",
+   "url": "https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285/",
+   "image": "https://variety.com/wp-content/uploads/2026/12/MCDTAKE_FE010.jpg",
+   "publishedAt": 1797917058000,
+   "en": [
+    "Liam Neeson stated that a fourth Taken film is unlikely to happen because the storyline has been exhausted.",
+    "He noted that there have been no discussions regarding a potential revival of the action franchise.",
+    "Neeson added that a continuation would only make sense if the plot involved his character's grandchild being kidnapped.",
+    "The original film debuted in 2008 and earned over $226 million worldwide on a $25 million budget.",
+    "Neeson also pointed to his planned retirement from action roles at age 72 as another reason against returning."
+   ],
+   "bn": [
+    "লিয়াম নিসন জানিয়েছেন যে গল্পের ইতি ঘটায় চতুর্থ Taken সিনেমাটি হওয়ার সম্ভাবনা খুবই কম।",
+    "তিনি উল্লেখ করেন যে এই অ্যাকশন ফ্র্যাঞ্চাইজিটি পুনরায় চালু করার ব্যাপারে কোনো আলোচনা হয়নি।",
+    "নিসন যোগ করেন, কেবল তার চরিত্রের নাতি বা নাতনি অপহরণের ঘটনা থাকলেই নতুন গল্প তৈরি হতে পারে।",
+    "মূল সিনেমাটি ২০০৮ সালে মুক্তি পায় এবং ২৫ মিলিয়ন ডলার বাজেটে বিশ্বব্যাপী ২২৬ মিলিয়ন ডলারেরও বেশি আয় করে।",
+    "অ্যাকশন ঘরানার চলচ্চিত্রে অভিনয় থেকে ৭২ বছর বয়সে অবসর নেওয়ার ইচ্ছাকেও ফিরে না আসার আরেকটি কারণ হিসেবে নিসন উল্লেখ করেন।"
+   ],
+   "addedAt": 1797922940957
+  },
+  {
+   "id": "nampifa",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "Cinema Employee Makes Viral Post-Credits Re-Creation",
+   "title_bn": "সিনেমাহলের কর্মীর তৈরি পোস্ট-ক্রেডিট দৃশ্যের অনুকরণ ভাইরাল",
+   "source": "The Hollywood Reporter",
+   "date": "Dec 22, 2026",
+   "time": "8:42 AM",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/creator-funny-avengers-doomsday-post-credits-scene-revealed-1236781870/",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/DOM3250_comp_FRA_v0177.1050-H-2026.jpg?w=1296&h=730&crop=1",
+   "publishedAt": 1797907340000,
+   "en": [
+    "Joshua Mekeel, an employee at Crown City Cinemas in New York, made a DIY re-creation of the Avengers: Doomsday post-credits scene.",
+    "His video used color prints and paper cutouts to recreate the scene for local moviegoers.",
+    "Mekeel crafted the spoof after Disney initially limited the scene exclusively to Infinity Vision screenings.",
+    "The video shared on Instagram gained more than 9.8 million views and over 1.2 million likes.",
+    "Following customer outcry, Disney decided to include the post-credits scene in all movie screenings nationwide."
+   ],
+   "bn": [
+    "নিউ ইয়র্কের Crown City Cinemas-এর কর্মী জোশুয়া মিকেল Avengers: Doomsday ছবির পোস্ট-ক্রেডিট দৃশ্যের একটি মজার অনুকরণ তৈরি করেন।",
+    "স্থানীয় দর্শকদের জন্য দৃশ্যটি ফুটিয়ে তুলতে তিনি রঙিন প্রিন্ট এবং কাগজের কাটআউট ব্যবহার করেছিলেন।",
+    "ডিজনি দৃশ্যটি কেবল ইনফিনিটি ভিশন স্ক্রিনিংয়ের মধ্যে সীমাবদ্ধ রাখার প্রতিবাদ হিসেবে মিকেল এই ভিডিওটি বানান।",
+    "ইনস্টাগ্রামে শেয়ার করা ভিডিওটি ৯.৮ মিলিয়নেরও বেশি ভিউ এবং ১.২ মিলিয়নেরও বেশি লাইক লাভ করে।",
+    "দর্শকদের ক্ষোভের মুখে ডিজনি দেশজুড়ে সব প্রেক্ষাগৃহে পোস্ট-ক্রেডিট দৃশ্যটি যুক্ত করার সিদ্ধান্ত নেয়।"
+   ],
+   "addedAt": 1797922940957
+  },
+  {
+   "id": "n1tlt9cz",
+   "category": "Cinema & Gaming",
+   "fallbackKind": "cinema",
+   "title_en": "AI-Generated Fake Scenes Flood the Internet Following Avengers: Doomsday",
+   "title_bn": "অ্যাভেঞ্জার্স: ডুমসডে মুক্তির পর কৃত্রিম বুদ্ধিমত্তার তৈরি ভুয়ো দৃশ্যের ছড়াছড়ি",
+   "source": "IGN",
+   "date": "Dec 22, 2026",
+   "time": "7:47 AM",
+   "url": "https://www.ign.com/articles/avengers-doomsday-is-getting-all-kinds-of-fan-made-deleted-scenes-thanks-to-ai-slop-videos",
+   "image": "https://assets-prd.ignimgs.com/2026/11/23/avengers-doomsday-mask-poster-1795452633173.png",
+   "publishedAt": 1797904057000,
+   "en": [
+    "Fans are sharing AI-generated fake deleted scenes from Avengers: Doomsday across social media platforms.",
+    "These fabricated clips include extended Spider-Man sequences and alternate storylines for Thor.",
+    "The movie's two-and-a-half-hour runtime left viewers feeling that several scenes were trimmed in editing.",
+    "Marvel has not officially released any deleted scenes from the movie.",
+    "Actress Letitia Wright did confirm that some of her fight scenes were removed from the final cut."
+   ],
+   "bn": [
+    "সোশ্যাল মিডিয়ায় ভক্তরা Avengers: Doomsday সিনেমার কৃত্রিম বুদ্ধিমত্তা দিয়ে তৈরি ভুয়ো দৃশ্য ছড়াচ্ছে।",
+    "এই কৃত্রিম ভিডিওগুলোর মধ্যে স্পাইডার-ম্যানের দীর্ঘায়িত দৃশ্য এবং থরের বিকল্প কাহিনী অন্তর্ভুক্ত রয়েছে।",
+    "আড়াই ঘণ্টার এই সিনেমাটি দেখে অনেকের মনে হয়েছে সম্পাদনার সময় বেশ কিছু গুরুত্বপূর্ণ দৃশ্য বাদ দেওয়া হয়েছে।",
+    "মার্ভেল আনুষ্ঠানিকভাবে ছবিটির বাদ পড়া কোনো দৃশ্য এখনও প্রকাশ করেনি।",
+    "তবে অভিনেত্রী লেটিশিয়া রাইট নিশ্চিত করেছেন যে সিনেমার চূড়ান্ত সংস্করণ থেকে তার কিছু লড়াইয়ের দৃশ্য বাদ দেওয়া হয়েছিল।"
+   ],
+   "addedAt": 1797922940957
+  },
   {
    "id": "n1slruvr",
    "category": "AI & Tech",
@@ -1120,454 +1568,6 @@
     "সংগৃহীত তথ্য চাঁদ ও Mars অভিমুখে যাত্রা করা মহাকাশযানগুলোতে জ্বালানি ভরার জন্য কক্ষপথীয় ডিপো তৈরিতে সহায়তা করবে।"
    ],
    "addedAt": 1797745264578
-  },
-  {
-   "id": "n1syjm2s",
-   "category": "AI & Tech",
-   "fallbackKind": "tech",
-   "title_en": "How to Read Secret Wars on Apple Devices",
-   "title_bn": "অ্যাপল ডিভাইসে যেভাবে পড়া যাবে Secret Wars",
-   "source": "9to5Mac",
-   "date": "Dec 19, 2026",
-   "time": "10:00 AM",
-   "url": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad/",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/marvel-comics-doctor-doom-ipad.webp?w=1568",
-   "publishedAt": 1797652800000,
-   "en": [
-    "Marvel's 2015 Secret Wars comic series can be read on iPhone and iPad devices.",
-    "Users can borrow the full nine-issue collection for free using a participating library card on the Hoopla app.",
-    "Hoopla offers an ActionView feature on iPhone that allows readers to view the comic panel by panel.",
-    "The collection is also available for purchase through Apple Books and Amazon.",
-    "Readers can also access comics through the new Marvel Comics app, which offers monthly and yearly subscriptions."
-   ],
-   "bn": [
-    "মার্ভেলের ২০১৫ সালের Secret Wars কমিক সিরিজটি iPhone এবং iPad ডিভাইসে পড়া যায়।",
-    "ব্যবহারকারীরা Hoopla অ্যাপে উপযুক্ত লাইব্রেরি কার্ড ব্যবহারের মাধ্যমে পুরো নয়টি সংখ্যার সংকলন বিনামূল্যে ধার নিতে পারেন।",
-    "iPhone-এ Hoopla-এর ActionView নামের একটি সুবিধা রয়েছে, যা পাঠকদের প্রতি প্যানেল ধরে কমিক পড়তে দেয়।",
-    "এই সংকলনটি Apple Books এবং Amazon-এর মাধ্যমেও কিনে নেওয়া সম্ভব।",
-    "পাঠকেরা নতুন Marvel Comics অ্যাপের মাধ্যমেও কমিক পড়তে পারেন, যা মাসিক ও বাৎসরিক সাবস্ক্রিপশন সুবিধা দেয়।"
-   ],
-   "addedAt": 1797658650871
-  },
-  {
-   "id": "n1fsgc4q",
-   "category": "AI & Tech",
-   "fallbackKind": "tech",
-   "title_en": "Apple Moves to Dismiss OpenAI Counterclaims",
-   "title_bn": "ওপেনএআই-এর পাল্টা দাবি খারিজ করতে চায় অ্যাপল",
-   "source": "9to5Mac",
-   "date": "Dec 19, 2026",
-   "time": "7:54 AM",
-   "url": "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-02.jpg?quality=82&strip=all&w=1600",
-   "publishedAt": 1797645277000,
-   "en": [
-    "Apple has filed a motion to dismiss 12 counterclaims brought by OpenAI regarding trade secret theft and unfair competition.",
-    "The legal fight began in July when Apple sued OpenAI and others over the alleged theft of confidential hardware technology.",
-    "OpenAI later countersued Apple, accusing it of stealing trade secrets, interfering with suppliers, and violating worker privacy.",
-    "In its latest filing, Apple uses arguments that OpenAI previously used to defend itself against a lawsuit from xAI.",
-    "Apple also argued that a former employee had no reasonable expectation of privacy on a company-issued MacBook."
-   ],
-   "bn": [
-    "অ্যাপল ট্রেড সিক্রেট চুরি ও অন্যায্য প্রতিযোগিতার অভিযোগে ওপেনএআই-এর করা ১২টি পাল্টা দাবি খারিজের আবেদন করেছে।",
-    "এই আইনি লড়াই শুরু হয় জুলাই মাসে, যখন অ্যাপল অপ্রকাশিত হার্ডওয়্যার প্রযুক্তি চুরির অভিযোগে ওপেনএআই ও অন্যদের বিরুদ্ধে মামলা করে।",
-    "পরবর্তীতে ওপেনএআই অ্যাপলের বিরুদ্ধে পাল্টা মামলা করে ট্রেড সিক্রেট চুরি, সরবরাহকারীদের ওপর চাপ সৃষ্টি এবং গোপনীয়তা লঙ্ঘনের অভিযোগ আনে।",
-    "নিজেদের সাম্প্রতিক নথিতে অ্যাপল ওপেনএআই-এর সেই যুক্তিগুলোই ব্যবহার করেছে, যা প্রতিষ্ঠানটি আগে xAI-এর মামলার বিরুদ্ধে আত্মরক্ষায় দিয়েছিল।",
-    "অ্যাপল আরও যুক্তি দেয় যে প্রতিষ্ঠানের দেওয়া ম্যাকবুকে সাবেক এক কর্মীর কোনো ব্যক্তিগত গোপনীয়তার অধিকার ছিল না।"
-   ],
-   "addedAt": 1797658650871
-  },
-  {
-   "id": "n10lr9hh",
-   "category": "AI & Tech",
-   "fallbackKind": "tech",
-   "title_en": "Googlebooks Gain Linux App Support",
-   "title_bn": "গুগলবুকসে যুক্ত হলো লিনাক্স অ্যাপের সুবিধা",
-   "source": "The Verge",
-   "date": "Dec 19, 2026",
-   "time": "5:47 AM",
-   "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "publishedAt": 1797637662000,
-   "en": [
-    "Google launched Apps Lab to bring full desktop browsers and Linux applications to Googlebooks.",
-    "Users can install the desktop version of Chrome by moving its .deb file into the Apps Lab section.",
-    "Desktop versions of Slack and Discord can also be installed directly from the built-in app catalog.",
-    "Applications installed through Apps Lab appear in the app launcher alongside Android apps and can display notifications.",
-    "However, browsers like Firefox crashed when opening new tabs, and the game platform Steam failed to launch during testing."
-   ],
-   "bn": [
-    "গুগলবুকসে পূর্ণাঙ্গ ডেস্কটপ ব্রাউজার ও লিনাক্স অ্যাপ যুক্ত করতে গুগল Apps Lab চালু করেছে।",
-    "ব্যবহারকারীরা Apps Lab সেকশনে .deb ফাইল যুক্ত করে ক্রোম ব্রাউজারের ডেস্কটপ সংস্করণ ইনস্টল করতে পারেন।",
-    "Slack এবং Discord-এর ডেস্কটপ সংস্করণগুলোও এর বিল্ট-ইন অ্যাপ ক্যাটালগ থেকে সরাসরি ইনস্টল করা যায়।",
-    "Apps Lab-এর মাধ্যমে ইনস্টল করা অ্যাপগুলো অ্যান্ড্রয়েড অ্যাপের পাশাপাশি অ্যাপ লঞ্চারে প্রদর্শিত হয় এবং নোটিফিকেশন পাঠাতে পারে।",
-    "তবে পরীক্ষায় দেখা গেছে, Firefox-এর মতো ব্রাউজারে নতুন ট্যাব খুলতেই ক্র্যাশ করেছে এবং গেম প্ল্যাটফর্ম Steam চালু হতে ব্যর্থ হয়েছে।"
-   ],
-   "addedAt": 1797658650871
-  },
-  {
-   "id": "n8dj1k8",
-   "category": "AI & Tech",
-   "fallbackKind": "tech",
-   "title_en": "Martin Casado on AI and Cybersecurity",
-   "title_bn": "এআই ও সাইবার নিরাপত্তা নিয়ে মার্টিন কাসাডোর বক্তব্য",
-   "source": "TechCrunch",
-   "date": "Dec 19, 2026",
-   "time": "5:43 AM",
-   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
-   "publishedAt": 1797637407000,
-   "en": [
-    "Venture capitalist Martin Casado stated that cybersecurity is a low risk despite the rise of AI-powered hacking.",
-    "He explained that while AI allows anyone to become an effective hacker, it also enables anyone to be an effective defender.",
-    "Before becoming an investor at Andreessen Horowitz, Casado worked on cybersecurity and distributed computing systems for the DoD.",
-    "He compared the current surge in AI attacks to the Y2K era, viewing them as temporary growing pains while systems get patched.",
-    "Casado also noted that he is not an expert on other potential risks, such as AI-powered bioweapons."
-   ],
-   "bn": [
-    "ভেঞ্চার ক্যাপিটালিস্ট মার্টিন কাসাডো জানিয়েছেন যে এআই-চালিত হ্যাকিং বাড়লেও সাইবার নিরাপত্তা নিয়ে ঝুঁকি তুলনামূলকভাবে কম।",
-    "তিনি ব্যাখ্যা করেন, এআই যেমন যে কাউকে বড় হ্যাকার বানাতে পারে, তেমনই যে কাউকে দক্ষ রক্ষক হওয়ার সক্ষমতাও দেয়।",
-    "আন্দ্রেসেন হোরোভিটসে বিনিয়োগকারী হওয়ার আগে কাসাডো প্রতিরক্ষা দপ্তরের হয়ে সাইবার নিরাপত্তা ও ডিস্ট্রিবিউটেড কম্পিউটিং নিয়ে কাজ করেছিলেন।",
-    "তিনি বর্তমান এআই আক্রমণগুলোকে Y2K সময়ের সাথে তুলনা করে বলেন যে সিস্টেম সংশোধনের সময় এগুলো সাময়িক সমস্যা মাত্র।",
-    "কাসাডো আরও উল্লেখ করেন যে এআই-চালিত জৈবাস্ত্রের মতো অন্যান্য ঝুঁকির বিষয়ে তিনি বিশেষজ্ঞ নন।"
-   ],
-   "addedAt": 1797658650871
-  },
-  {
-   "id": "n1je6bf4",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Webb Telescope Detects Possible Signs of Earliest Stars",
-   "title_bn": "ওয়েব টেলিস্কোপে মহাবিশ্বের প্রাচীনতম তারার সম্ভাব্য সন্ধান",
-   "source": "PetaPixel",
-   "date": "Dec 19, 2026",
-   "time": "5:00 AM",
-   "url": "https://petapixel.com/2026/12/18/webb-offers-a-possible-first-look-at-the-universes-oldest-most-massive-stars/",
-   "image": "https://petapixel.com/assets/uploads/2026/12/pristine-stars-featured.jpg",
-   "publishedAt": 1797634802000,
-   "en": [
-    "NASA's James Webb Space Telescope has provided what scientists believe is the first look at some of the universe's oldest stars.",
-    "These early stars, known as Population III stars, lack chemical elements heavier than hydrogen and helium.",
-    "The telescope observed Hebe, a primordial galaxy that existed when the universe was only 440 million years old.",
-    "Early analyses suggest that stars in Hebe may average more than 100 times the mass of the Sun.",
-    "Researchers also identified two star clusters in Hebe where at least half of the stars appear to be Population III stars."
-   ],
-   "bn": [
-    "নাসার জেমস ওয়েব স্পেস টেলিস্কোপ মহাবিশ্বের অন্যতম প্রাচীন কিছু তারার সম্ভাব্য প্রথম দৃশ্য ধারণ করেছে।",
-    "পপুলেশন থ্রি নামে পরিচিত এই প্রাথমিক তারাগুলোতে হাইড্রোজেন ও হিলিয়ামের চেয়ে ভারী কোনো রাসায়নিক উপাদান নেই।",
-    "টেলিস্কোপটি হেব নামের একটি আদিম গ্যালাক্সির দিকে তাক করা হয়েছিল, যার অস্তিত্ব ছিল মহাবিশ্বের বয়স যখন মাত্র ৪৪০ মিলিয়ন বছর।",
-    "প্রাথমিক বিশ্লেষণ অনুসারে, হেবের তারাগুলোর ভর গড়ে সূর্যের ভরের চেয়েও ১০০ গুণের বেশি হতে পারে।",
-    "গবেষকরা হেবেতে দুটি তারাগুচ্ছও শনাক্ত করেছেন, যেখানে অন্তত অর্ধেক তারা পপুলেশন থ্রি গোত্রের বলে মনে করা হচ্ছে।"
-   ],
-   "addedAt": 1797658695691
-  },
-  {
-   "id": "n181me42",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Historic Album with Earliest Harriet Tubman Photo Sold at Auction",
-   "title_bn": "হ্যারিয়েট টাবম্যানের প্রাচীনতম ছবিসহ ঐতিহাসিক অ্যালবাম নিলামে বিক্রি",
-   "source": "Fstoppers",
-   "date": "Dec 19, 2026",
-   "time": "4:03 AM",
-   "url": "https://fstoppers.com/historical/quaker-teachers-album-holding-earliest-known-photo-harriet-tubman-sold-161000-905364?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/11/harriet-tubman-earliest-photo-howland-lead.jpg.webp?itok=URHscC7H",
-   "publishedAt": 1797631381000,
-   "en": [
-    "A small carte de visite portrait of Harriet Tubman was sold in an album for 161,000 dollars.",
-    "The Library of Congress and the Smithsonian's National Museum of African American History and Culture jointly purchased the album.",
-    "The portrait was taken by photographer Benjamin F. Powelson at his studio in Auburn, New York.",
-    "The Library of Congress dates the image to 1868 or 1869, identifying it as the earliest known portrait of Tubman.",
-    "The photograph shows Tubman in her 40s dressed in fashionable clothing and seated beside a wooden chair."
-   ],
-   "bn": [
-    "হ্যারিয়েট টাবম্যানের একটি ছোট কার্ত দ্য ভিসিট প্রতিকৃতি অ্যালবামসহ ১ লাখ ৬১ হাজার ডলারে বিক্রি হয়েছে।",
-    "লাইব্রেরি অব কংগ্রেস এবং স্মিথসোনিয়ানের ন্যাশনাল মিউজিয়াম অব আফ্রিকান আমেরিকান হিস্ট্রি অ্যান্ড কালচার যৌথভাবে এই অ্যালবামটি কিনেছে।",
-    "নিউ ইয়র্কের অবার্নে অবস্থিত নিজের স্টুডিওতে আলোকচিত্রী বেঞ্জামিন এফ পাওয়েলসন এই ছবিটি তুলেছিলেন।",
-    "লাইব্রেরি অব কংগ্রেস এই ছবিটিকে ১৮৬৮ বা ১৮৬৯ সালের বলে নির্ধারণ করেছে এবং এটিকে টাবম্যানের সবচেয়ে প্রাচীন পরিচিত প্রতিকৃতি হিসেবে চিহ্নিত করেছে।",
-    "ছবিটিতে চল্লিশের কোঠায় থাকা টাবম্যানকে একটি কাঠের চেয়ারের পাশে আধুনিক পোশাকে বসে থাকতে দেখা যায়।"
-   ],
-   "addedAt": 1797658695691
-  },
-  {
-   "id": "nt7r6an",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Adobe Adds Single Setting to Turn Off Generative AI",
-   "title_bn": "জেনারেটিভ এআই বন্ধ করার একক সুবিধা যোগ করল অ্যাডোবি",
-   "source": "Fstoppers",
-   "date": "Dec 19, 2026",
-   "time": "3:38 AM",
-   "url": "https://fstoppers.com/artificial-intelligence/adobe-lets-photographers-turn-generative-ai-photoshop-and-lightroom-906054?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumb-13-adobe-pulled-the-plug.jpg.webp?itok=QewnQgId",
-   "publishedAt": 1797629903000,
-   "en": [
-    "Adobe introduced a new setting allowing users to disable all generative AI tools across Photoshop and Lightroom with a single checkbox.",
-    "The setting became available after updates to Photoshop 28.1, Lightroom 10.1, and Lightroom Classic 16.1.",
-    "When turned off, the disabled features appear grayed out in Photoshop and mostly vanish from Lightroom's interface.",
-    "Unchecking the box disables tools like Generative Fill and Generative Expand, alongside features such as AI Denoise and AI Sharpen in Photoshop.",
-    "The setting does not remove any existing AI metadata tags from previously edited image files."
-   ],
-   "bn": [
-    "অ্যাডোবি একটি নতুন সেটিং চালু করেছে যার মাধ্যমে ফটোশপ ও লাইটরুমে একটিমাত্র চেকবক্স দিয়ে সব জেনারেটিভ এআই টুল বন্ধ করা যাবে।",
-    "ফটোশপ ২৮.১, লাইটরুম ১০.১ এবং লাইটরুম ক্লাসিক ১৬.১ আপডেটের মাধ্যমে এই সেটিংটি যুক্ত করা হয়েছে।",
-    "এটি বন্ধ করা হলে নিষ্ক্রিয় টুলগুলো ফটোশপে ধূসর দেখায় এবং লাইটরুমের ইন্টারফেস থেকে বেশিরভাগই অদৃশ্য হয়ে যায়।",
-    "এই চেকবক্সটি আনচেক করলে ফটোশপে জেনারেটিভ ফিল ও জেনারেটিভ এক্সপান্ডের পাশাপাশি এআই ডিনয়েজ ও এআই শার্পেনের মতো সুবিধাগুলো বন্ধ হয়ে যায়।",
-    "এই সেটিংটি আগে সম্পাদনা করা ছবিগুলোর ফাইল থেকে পূর্বে যুক্ত হওয়া কোনো এআই মেটাড্যাটা ট্যাগ মুছে ফেলে না।"
-   ],
-   "addedAt": 1797658695691
-  },
-  {
-   "id": "noe1rtf",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "SmallRig Introduces Convertible Camera Strap",
-   "title_bn": "রূপান্তরযোগ্য নতুন ক্যামেরা স্ট্র্যাপ আনল স্মলরিগ",
-   "source": "PetaPixel",
-   "date": "Dec 19, 2026",
-   "time": "3:30 AM",
-   "url": "https://petapixel.com/2026/12/18/smallrig-says-its-new-2-in-1-camera-strap-holds-198-pounds/",
-   "image": "https://petapixel.com/assets/uploads/2026/12/SmallRig-2n1-Camera-Strap-PetaPixel-Cover.jpg",
-   "publishedAt": 1797629452000,
-   "en": [
-    "SmallRig has launched a 40-dollar camera strap that converts between a shoulder strap and a wrist strap.",
-    "The strap includes an open-ended metal connector and an adjustment buckle that allows length changes using one hand.",
-    "Its adjustable length extends from 36.2 inches to 57.1 inches to suit different carrying preferences.",
-    "According to SmallRig, the quick-release buckles can support a maximum load of 198.4 pounds.",
-    "The kit includes an Arca-type quick-release plate that enables photographers to mount the camera directly onto compatible tripods."
-   ],
-   "bn": [
-    "স্মলরিগ ৪০ ডলার মূল্যের একটি ক্যামেরা স্ট্র্যাপ বাজারে এনেছে যা শোল্ডার স্ট্র্যাপ থেকে রিস্ট স্ট্র্যাপে রূপান্তর করা যায়।",
-    "স্ট্র্যাপটিতে একটি উন্মুক্ত প্রান্তের মেটাল সংযোগকারী এবং একটি অ্যাডজাস্টমেন্ট বাকল রয়েছে যা এক হাতে দৈর্ঘ্য পরিবর্তন করতে দেয়।",
-    "বিভিন্নভাবে ব্যবহারের সুবিধার জন্য এর দৈর্ঘ্য ৩৬.২ ইঞ্চি থেকে ৫৭.১ ইঞ্চি পর্যন্ত বাড়ানো বা কমানো যায়।",
-    "স্মলরিগের তথ্যানুযায়ী, এর কুইক-রিলিজ বাকলগুলো সর্বোচ্চ ১৯৮.৪ পাউন্ড ওজন বহন করতে সক্ষম।",
-    "কিটটিতে একটি আরকা-টাইপ কুইক-রিলিজ প্লেট রয়েছে যা আলোকচিত্রীদের সরাসরি ক্যামেরাটিকে উপযুক্ত ট্রাইপডে বসাতে সহায়তা করে।"
-   ],
-   "addedAt": 1797658695691
-  },
-  {
-   "id": "njjira7",
-   "category": "Music & Guitars",
-   "fallbackKind": "guitar",
-   "title_en": "Rolling Stones Celebrate Keith Richards' Birthday with New Video",
-   "title_bn": "নতুন ভিডিও প্রকাশের মাধ্যমে কিথ রিচার্ডসের জন্মদিন উদযাপন করল রোলিং স্টোনস",
-   "source": "Rolling Stone",
-   "date": "Dec 19, 2026",
-   "time": "11:05 AM",
-   "url": "https://www.rollingstone.com/music/music-news/rolling-stones-celebrate-keith-richards-birthday-mick-jagger-1235680081/",
-   "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/Mick-Jagger-keith-richards-rolling-stones.jpg?w=1600&h=900&crop=1",
-   "publishedAt": 1797656740000,
-   "en": [
-    "Keith Richards celebrated his 83rd birthday on Friday.",
-    "To mark the occasion, the Rolling Stones released a video of Richards and Mick Jagger performing Chuck Berry’s “Beautiful Delilah.”",
-    "The video shows the pair playing acoustic guitars in a studio alongside historical black-and-white footage of their friendship.",
-    "Jagger and Richards first met in 1950 as children and later reconnected at a railway station in 1961 over rhythm and blues records.",
-    "In July, the Rolling Stones released their 25th album, Foreign Tongues."
-   ],
-   "bn": [
-    "কিথ রিচার্ডস শুক্রবার তাঁর ৮৩তম জন্মদিন উদযাপন করেছেন।",
-    "এই উপলক্ষ উদ্‌যাপন করতে রোলিং স্টোনস চাক বেরির “Beautiful Delilah” গানে রিচার্ডস ও মিক জ্যাগার-এর পারফর্ম করার একটি ভিডিও প্রকাশ করেছে।",
-    "ভিডিওটিতে তাঁদের স্টুডিওতে অ্যাকোস্টিক গিটার বাজাতে দেখা যায়, যার পাশাপাশি তাঁদের বন্ধুত্বের ঐতিহাসিক সাদা-কালো ফুটেজ যুক্ত করা হয়েছে।",
-    "জ্যাগার ও রিচার্ডস ১৯৫০ সালে শৈশবে প্রথম পরিচিত হন এবং পরে ১৯৬১ সালে একটি রেলওয়ে স্টেশনে রিদম অ্যান্ড ব্লুজ রেকর্ডের সূত্রে পুনরায় মিলিত হন।",
-    "গত জুলাই মাসে রোলিং স্টোনস তাদের ২৫তম অ্যালবাম Foreign Tongues প্রকাশ করেছে।"
-   ],
-   "addedAt": 1797658779202
-  },
-  {
-   "id": "n7b2v4b",
-   "category": "Music & Guitars",
-   "fallbackKind": "guitar",
-   "title_en": "Beyoncé Surprises Fans with Rare Vinyl Records in Collector’s Boxes",
-   "title_bn": "কালেক্টরস বক্সে বিরল ভিনাইল দিয়ে ভক্তদের চমকে দিলেন বিয়ন্স",
-   "source": "Billboard",
-   "date": "Dec 19, 2026",
-   "time": "7:56 AM",
-   "url": "https://www.billboard.com/music/pop/beyonce-surprises-fans-rare-vinyls-collectors-boxes-1236410619/",
-   "image": "https://www.billboard.com/wp-content/uploads/2026/08/P10783DB-e1785772703344.jpg?w=237&h=147&crop=1",
-   "publishedAt": 1797645404000,
-   "en": [
-    "Fans who purchased Beyoncé’s $948.01 Bee Keeper Collector’s Box received unexpected rare vinyl records.",
-    "The limited-edition wooden boxes were originally advertised as not containing any vinyl albums.",
-    "Only 500 units were produced in Los Angeles using solid pine and green velvet lining to celebrate the 20th anniversary of B’Day.",
-    "The surprise packages included records such as I Am… Sasha Fierce, 4, and Everything Is Love, alongside some autographed copies.",
-    "Deliveries began arriving nearly three months after sales opened, following shipping delays announced in October."
-   ],
-   "bn": [
-    "বিয়ন্স-এর ৯৪৮.০১ ডলার মূল্যের Bee Keeper Collector’s Box কেনা ভক্তরা অপ্রত্যাশিতভাবে বিরল ভিনাইল রেকর্ড উপহার পেয়েছেন।",
-    "সীমিত সংস্করণের কাঠের এই বাক্সগুলোতে কোনো ভিনাইল অ্যালবাম থাকবে না বলে প্রাথমিকভাবে বিজ্ঞাপিত করা হয়েছিল।",
-    "B’Day অ্যালবামের ২০তম বার্ষিকী উদযাপনের জন্য লস অ্যাঞ্জেলেসে নিরেট পাইন কাঠ এবং সবুজ ভেলভেটের আস্তরণ ব্যবহার করে মাত্র ৫০০টি বাক্স তৈরি করা হয়েছিল।",
-    "এই চমকপ্রদ প্যাকেজগুলোতে I Am… Sasha Fierce, 4, এবং Everything Is Love-এর মতো রেকর্ডের পাশাপাশি কিছু অটোগ্রাফ করা কপিও অন্তর্ভুক্ত ছিল।",
-    "অক্টোবরে চালানের বিলম্ব ঘোষণার পর, বিক্রি শুরুর প্রায় তিন মাস পরে বাক্সগুলো ক্রেতাদের কাছে পৌঁছাতে শুরু করে।"
-   ],
-   "addedAt": 1797658779202
-  },
-  {
-   "id": "n1mo8bf0",
-   "category": "Music & Guitars",
-   "fallbackKind": "guitar",
-   "title_en": "Niall Horan Cancels Upcoming Spring Tour Dates",
-   "title_bn": "আসন্ন বসন্তের ট্যুর শো বাতিল করলেন নিয়াল হোরান",
-   "source": "Rolling Stone",
-   "date": "Dec 19, 2026",
-   "time": "7:51 AM",
-   "url": "https://www.rollingstone.com/music/music-news/niall-horan-cancels-shows-denver-houston-phoenix-hartford-1235680055/",
-   "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/niall-horan-cancels-shows.jpg?w=1600&h=900&crop=1",
-   "publishedAt": 1797645064000,
-   "en": [
-    "Niall Horan has cancelled his upcoming spring concerts in Denver, Houston, Phoenix, New Orleans, and Hartford.",
-    "The cancellations affect five arena dates scheduled between April 13 and May 20 on Ticketmaster.",
-    "No official reason for the tour cancellations was provided at the time of publication.",
-    "Back in July, Horan and Thomas Rhett had to reschedule a show in Pennsylvania due to severe weather conditions.",
-    "Earlier this year, Horan let fans vote on up to 20 songs to help determine the set list for his Dinner Party tour."
-   ],
-   "bn": [
-    "নিয়াল হোরান ডেনভার, হিউস্টন, ফিনিক্স, নিউ অরলিন্স এবং হার্টফোর্ডে তাঁর আসন্ন বসন্তকালীন কনসার্টগুলো বাতিল করেছেন।",
-    "এই বাতিলের ফলে Ticketmaster-এ ১৩ এপ্রিল থেকে ২০ মে-র মধ্যে নির্ধারিত পাঁচটি অ্যারেনা শো প্রভাবিত হয়েছে।",
-    "সংবাদটি প্রকাশের সময় এই কনসার্টগুলো বাতিলের বিষয়ে কোনো আনুষ্ঠানিক কারণ জানানো হয়নি।",
-    "গত জুলাই মাসে বৈরী আবহাওয়ার কারণে হোরান এবং টমাস রেট পেনসিলভেনিয়ায় একটি শো পুনর্নির্ধারণ করতে বাধ্য হয়েছিলেন।",
-    "এই বছরের শুরুর দিকে হোরান তাঁর Dinner Party ট্যুরের সেট লিস্ট নির্ধারণে ভক্তদের সর্বোচ্চ ২০টি গানে ভোট দেওয়ার সুযোগ দিয়েছিলেন।"
-   ],
-   "addedAt": 1797658779202
-  },
-  {
-   "id": "n1qv0286",
-   "category": "Music & Guitars",
-   "fallbackKind": "guitar",
-   "title_en": "Taylor Swift Leads Canada’s Most-Searched Songs of 2026 on Google",
-   "title_bn": "২০২৬ সালে গুগলে কানাডার সর্বাধিক অনুসন্ধান করা গানের তালিকায় শীর্ষে টেলর সুইফট",
-   "source": "Billboard",
-   "date": "Dec 19, 2026",
-   "time": "7:49 AM",
-   "url": "https://www.billboard.com/pro/taylor-swift-canada-google-2026-song-searches-news/",
-   "image": "https://www.billboard.com/wp-content/uploads/2026/12/P108XBKS-e1797371850878.jpg?crop=0px%2C51px%2C1800px%2C1116px&resize=237%2C147",
-   "publishedAt": 1797644964000,
-   "en": [
-    "Taylor Swift’s song \"Patient Zero\" was the most-searched song on Google in Canada in 2026.",
-    "The track reached number one on the Billboard Canadian Hot 100 chart, where it spent one week at the top.",
-    "Swift secured two other spots in the top 10 search list with \"Cleveland!\" and \"Dorothea.\"",
-    "Bad Bunny followed Swift closely on the Canadian song searches with \"DtMF\" at number two and \"Tití Me Preguntó\" at number three.",
-    "Meanwhile, Avril Lavigne’s 2002 ballad \"I’m With You\" saw a major streaming surge in Canada driven by a viral TikTok trend."
-   ],
-   "bn": [
-    "২০২৬ সালে কানাডায় গুগলে সর্বাধিক অনুসন্ধান করা গান ছিল টেলর সুইফট-এর “Patient Zero”।",
-    "গানটি Billboard Canadian Hot 100 চার্টের শীর্ষস্থানে পৌঁছায় এবং সেখানে এক সপ্তাহ অবস্থান করে।",
-    "সুইফট “Cleveland!” এবং “Dorothea” গানের মাধ্যমে শীর্ষ ১০ অনুসন্ধান তালিকায় আরও দুটি স্থান দখল করেন।",
-    "কানাডার গান অনুসন্ধানের তালিকায় সুইফটের পরেই ব্যাড বানি তাঁর “DtMF” গান নিয়ে দ্বিতীয় এবং “Tití Me Preguntó” নিয়ে তৃতীয় স্থানে রয়েছেন।",
-    "এদিকে একটি ভাইরাল TikTok ট্রেন্ডের কারণে কানাডায় এভ্রিল লাভিন-এর ২০০২ সালের ব্যালাড গান “I’m With You”-এর স্ট্রিমিং উল্লেখযোগ্যভাবে বৃদ্ধি পেয়েছে।"
-   ],
-   "addedAt": 1797658779202
-  },
-  {
-   "id": "n1lnwa5",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "NASA Releases Data on Tilt-Wing Aircraft Test Rig",
-   "title_bn": "টিল্ট-উইং উড়োজাহাজের টেস্ট রিগের তথ্য প্রকাশ করেছে নাসা",
-   "source": "NASA",
-   "date": "Dec 19, 2026",
-   "time": "9:21 AM",
-   "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg?w=1365",
-   "publishedAt": 1797650462000,
-   "en": [
-    "NASA developed the Tilt-Wing Test Rig to provide insight into multi-rotor vertical takeoff and landing aircraft configurations.",
-    "Existing design tools for these aircraft previously lacked sufficient publicly available data for validation.",
-    "The rig's first wind tunnel test entry was conducted in 2025 at NASA Langley Research Center.",
-    "A data report details the test conditions and sample data gathered across six distinct model configurations.",
-    "The report also includes performance findings from isolated propeller testing conducted at the center in 2026."
-   ],
-   "bn": [
-    "মাল্টি-রোটর বিশিষ্ট উল্লম্বভাবে উড্ডয়ন ও অবতরণকারী উড়োজাহাজের নকশা মূল্যায়নের জন্য নাসা টিল্ট-উইং টেস্ট রিগ তৈরি করেছে।",
-    "এসব উড়োজাহাজের বিদ্যমান নকশা যাচাইয়ের জন্য অতীতে পর্যাপ্ত উন্মুক্ত তথ্যের অভাব ছিল।",
-    "এই রিগের প্রথম উইন্ড টানেল পরীক্ষা ২০২৫ সালে নাসা ল্যাংলি রিসার্চ সেন্টারে সম্পন্ন হয়।",
-    "একটি ডেটা রিপোর্টে ছয়টি ভিন্ন কনফিগারেশনে সংগৃহীত পরীক্ষার পরিস্থিতি এবং নমুনা তথ্যের বিস্তারিত বিবরণ দেওয়া হয়েছে।",
-    "এ ছাড়া প্রতিবেদনে ২০২৬ সালে একই কেন্দ্রে পরিচালিত পৃথক প্রপেলার পরীক্ষার কার্যক্ষমতার তথ্যও অন্তর্ভুক্ত করা হয়েছে।"
-   ],
-   "addedAt": 1797658922638
-  },
-  {
-   "id": "n12vtb7d",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "NASA Solicits Early-Stage SmallSat Technology Proposals",
-   "title_bn": "স্মলস্যাট প্রযুক্তির প্রাথমিক গবেষণার প্রস্তাব আহ্বান করেছে নাসা",
-   "source": "NASA",
-   "date": "Dec 19, 2026",
-   "time": "5:22 AM",
-   "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg?w=2048",
-   "publishedAt": 1797636141000,
-   "en": [
-    "NASA Headquarters has released a new research solicitation titled Early Stage Innovations – SmallSat Technology Partnerships.",
-    "The solicitation focuses exclusively on autonomous fault detection, isolation, and recovery for small spacecraft swarms in cislunar space and beyond.",
-    "Only U.S. institutions of higher education are eligible to submit proposals for this opportunity.",
-    "Proposing institutions are required to partner with a NASA Center or the Jet Propulsion Laboratory.",
-    "Mandatory preliminary proposals are due on January 19, 2027, and NASA plans to issue approximately three awards."
-   ],
-   "bn": [
-    "নাসা হেডকোয়ার্টার্স আর্লি স্টেজ ইনোভেশনস – স্মলস্যাট টেকনোলজি পার্টনারশিপস শীর্ষক একটি নতুন গবেষণা আহ্বান প্রকাশ করেছে।",
-    "এই আহ্বানে মূলত সিসলুনার মহাকাশ ও তার বাইরে ছোট মহাকাশযানগুলোর স্বায়ত্তশাসিত ত্রুটি শনাক্তকরণ, পৃথকীকরণ এবং পুনরুদ্ধারের ওপর গুরুত্ব দেওয়া হয়েছে।",
-    "শুধুমাত্র মার্কিন যুক্তরাষ্ট্রের উচ্চশিক্ষা প্রতিষ্ঠানগুলো এই সুযোগের জন্য প্রস্তাব জমা দেওয়ার যোগ্য।",
-    "আবেদনকারী প্রতিষ্ঠানগুলোকে অবশ্যই একটি নাসা সেন্টার বা জেট প্রপালশন ল্যাবরেটরির সাথে অংশীদারিত্ব করতে হবে।",
-    "বাধ্যতামূলক প্রাথমিক প্রস্তাব জমা দেওয়ার শেষ সময় ১৯ জানুয়ারি ২০২৭ এবং নাসা প্রায় তিনটি অনুদান প্রদানের পরিকল্পনা করেছে।"
-   ],
-   "addedAt": 1797658922638
-  },
-  {
-   "id": "n13crqzw",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "Key Changes Between Dune: Part Three and the Novel",
-   "title_bn": "ডুন: পার্ট থ্রি সিনেমা ও মূল উপন্যাসের মধ্যকার প্রধান পরিবর্তন",
-   "source": "Space.com",
-   "date": "Dec 19, 2026",
-   "time": "4:00 AM",
-   "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
-   "image": "https://cdn.mos.cms.futurecdn.net/52TQpSLVoNhamVPoepwvJ-1920-80.jpg",
-   "publishedAt": 1797631200000,
-   "en": [
-    "Denis Villeneuve's film Dune: Part Three concludes his trilogy centered on the character Paul Atreides.",
-    "The movie introduces substantial deviations from the storyline and character arcs in the book Dune Messiah.",
-    "Director Denis Villeneuve and writer Brian K. Vaughan made five major changes when crafting the script.",
-    "The film opens by showing a brutal Holy War invasion sequence that was not directly depicted in the novel.",
-    "The storyline involving the conspiracy to steal a sandworm was also expanded to streamline the film's pacing."
-   ],
-   "bn": [
-    "দ্যনি ভিলনোভের চলচ্চিত্র 'ডুন: পার্ট থ্রি' পল অ্যাট্রিডিজ চরিত্রটিকে কেন্দ্র করে নির্মিত ট্রিলজির সমাপ্তি ঘটিয়েছে।",
-    "সিনেমাটিতে 'ডুন মেসায়াহ' বইটির মূল কাহিনী এবং চরিত্রের রূপরেখা থেকে বেশ কিছু উল্লেখযোগ্য পরিবর্তন আনা হয়েছে।",
-    "চিত্রনাট্য তৈরির সময় পরিচালক দ্যনি ভিলনোভ এবং লেখক ব্রায়ান কে. ভন পাঁচটি প্রধান পরিবর্তন করেছিলেন।",
-    "চলচ্চিত্রে একটি নৃশংস আগ্রাসনের দৃশ্য দিয়ে যুদ্ধ দেখানো হয়েছে, যা মূল উপন্যাসে সরাসরি দেখানো হয়নি।",
-    "সিনেমার গতি বাড়াতে এতে বালির কৃমি বা স্যান্ডওয়ার্ম চুরির ষড়যন্ত্রমূলক দৃশ্যটিকে আরও বড় পরিসরে তুলে ধরা হয়েছে।"
-   ],
-   "addedAt": 1797658922638
-  },
-  {
-   "id": "n1ssrkfi",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "NASA Retires Flagship Terra Earth-Observing Satellite",
-   "title_bn": "টেরা আর্থ-অবজারভিং স্যাটেলাইটের ইতি টানল নাসা",
-   "source": "Space.com",
-   "date": "Dec 19, 2026",
-   "time": "3:02 AM",
-   "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
-   "image": "https://cdn.mos.cms.futurecdn.net/Esat5sKEjuLrt6V3vmMfGX-1920-80.jpg",
-   "publishedAt": 1797627754000,
-   "en": [
-    "NASA launched its flagship Terra satellite on December 18, 1999, to study Earth's changing climate.",
-    "The spacecraft carried five international instruments provided by the United States, Canada, and Japan.",
-    "Although originally designed for a six-year mission, the satellite successfully collected science data for 27 years.",
-    "In late 2026, the aging satellite experienced orbital drifting and ongoing power supply challenges.",
-    "Terra ended its science observation campaign on December 1, 2026, as the mission team began decommissioning the spacecraft."
-   ],
-   "bn": [
-    "পৃথিবীর পরিবর্তনশীল জলবায়ু পর্যবেক্ষণের জন্য নাসা ১৯৯৯ সালের ১৮ ডিসেম্বর তাদের ফ্ল্যাগশিপ টেরা স্যাটেলাইট উৎক্ষেপণ করে।",
-    "মহাকাশযানটিতে মার্কিন যুক্তরাষ্ট্র, কানাডা এবং জাপানের সরবরাহ করা পাঁচটি আন্তর্জাতিক বৈজ্ঞানিক যন্ত্রপাতি ছিল।",
-    "মূলত ছয় বছরের অভিযানের জন্য নির্মিত হলেও স্যাটেলাইটটি টানা ২৭ বছর ধরে সফলভাবে বৈজ্ঞানিক তথ্য সংগ্রহ করেছে।",
-    "২০২৬ সালের শেষের দিকে পুরনো হয়ে পড়া স্যাটেলাইটটি কক্ষপথ থেকে বিচ্যুত হতে শুরু করে এবং বিদ্যুৎ সরবরাহের সমস্যায় পড়ে।",
-    "অবশেষে ২০২৬ সালের ১ ডিসেম্বর টেরা তার বৈজ্ঞানিক পর্যবেক্ষণ সমাপ্ত করে এবং মিশন দল মহাকাশযানটি নিষ্ক্রিয় করার কাজ শুরু করে।"
-   ],
-   "addedAt": 1797658922638
   }
  ]
 }
