@@ -1,6 +1,230 @@
 {
- "updated": "2026-12-22T07:12:43.591Z",
+ "updated": "2026-12-23T06:50:51.504Z",
  "stories": [
+  {
+   "id": "nc918vc",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "Snowy Mac App Adds New Winter Features",
+   "title_bn": "ম্যাক অ্যাপ স্নোয়ি-তে এলো নতুন শীতকালীন ফিচার",
+   "source": "9to5Mac",
+   "date": "Dec 23, 2026",
+   "time": "9:34 AM",
+   "url": "https://9to5mac.com/2026/12/22/snowy-for-mac-christmas-sweaters/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/snowy-mac-liquid-glass-winterscape.webp?w=1600",
+   "publishedAt": 1797996867000,
+   "en": [
+    "Snowy for Mac is a free application that now allows users to fling snow around their desktop.",
+    "The app includes a Cozy mode that lets users highlight active windows or style apps with sweater patterns.",
+    "Users can turn on snow accumulation on the Dock and window tops, and moving windows rapidly causes snow to fly off.",
+    "The update adds customizable Christmas lights with nine bulb styles and the ability to stream visuals via AirPlay.",
+    "The app remains free on the Mac App Store, while the newest Cozy mode version is available directly from Pingie."
+   ],
+   "bn": [
+    "ম্যাকের জন্য স্নোয়ি একটি বিনামূল্যের অ্যাপ্লিকেশন যা এখন ব্যবহারকারীদের ডেস্কটপে তুষার ছিটানোর সুযোগ দেয়।",
+    "অ্যাপটিতে একটি কোজি মোড রয়েছে যা ব্যবহারকারীদের সক্রিয় উইন্ডো চিহ্নিত করতে বা অ্যাপগুলোকে সোয়েটার প্যাটার্নে সাজাতে দেয়।",
+    "ব্যবহারকারীরা ডক এবং উইন্ডোর শীর্ষে তুষার জমার ফিচার চালু করতে পারেন এবং দ্রুত উইন্ডো সরালে তুষার উড়ে যায়।",
+    "এই আপডেটে নয়টি বাল্ব স্টাইলের পরিবর্তনযোগ্য ক্রিসমাস লাইট এবং এয়ারপ্লে-র মাধ্যমে ভিজ্যুয়াল পাঠানোর সুবিধা যোগ করা হয়েছে।",
+    "অ্যাপটি ম্যাক অ্যাপ স্টোরে বিনামূল্যে পাওয়া যাচ্ছে এবং নতুন কোজি মোড সংস্করণটি সরাসরি পিঙ্গি থেকে সংগ্রহ করা যাবে।"
+   ],
+   "addedAt": 1798007358288
+  },
+  {
+   "id": "noyy82t",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "Apple Plans OLED iPad Air for 2027",
+   "title_bn": "২০২৭ সালে ওলেড আইপ্যাড এয়ার আনার পরিকল্পনা অ্যাপলের",
+   "source": "9to5Mac",
+   "date": "Dec 23, 2026",
+   "time": "8:08 AM",
+   "url": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/03/ipad-air-m4.jpg?quality=82&strip=all&w=1600",
+   "publishedAt": 1797991738000,
+   "en": [
+    "Apple plans to introduce 11-inch and 13-inch OLED iPad Air models in the first half of 2027.",
+    "The move is expected to bridge a 500-dollar pricing gap between the OLED iPad mini and the iPad Pro.",
+    "Apple reportedly rejected BOE's proposal to use a newer production line due to low yields and unstable production.",
+    "Samsung Display is expected to supply both screen sizes, including all panels for the 13-inch model.",
+    "The upcoming OLED iPad Air models are expected to retain a 60Hz refresh rate rather than getting 120Hz ProMotion."
+   ],
+   "bn": [
+    "অ্যাপল ২০২৭ সালের প্রথমার্ধে ১১ ইঞ্চি এবং ১৩ ইঞ্চির ওলেড আইপ্যাড এয়ার মডেল বাজারে আনার পরিকল্পনা করছে।",
+    "এই পদক্ষেপের মাধ্যমে ওলেড আইপ্যাড মিনি এবং আইপ্যাড প্রো-এর মধ্যবর্তী ৫০০ ডলারের মূল্যের ব্যবধান কমবে বলে আশা করা হচ্ছে।",
+    "কম উৎপাদন সক্ষমতা এবং অস্থির উৎপাদনের কারণে অ্যাপল বিওই-এর নতুন প্রোডাকশন লাইন ব্যবহারের প্রস্তাব প্রত্যাখ্যান করেছে বলে জানা গেছে।",
+    "স্যামসাং ডিসপ্লে উভয় আকারের প্যানেল সরবরাহ করবে বলে ধারণা করা হচ্ছে, যার মধ্যে ১৩ ইঞ্চি মডেলের সব প্যানেল অন্তর্ভুক্ত।",
+    "আসন্ন ওলেড আইপ্যাড এয়ার মডেলগুলোতে ১২০ হার্টজের প্রোমোশনের পরিবর্তে ৬০ হার্টজ রিফ্রেশ রেট বজায় রাখা হতে পারে।"
+   ],
+   "addedAt": 1798007358288
+  },
+  {
+   "id": "n13md171",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "NASA Plans Spacewalks to Repair ISS Cooling Loop",
+   "title_bn": "আইএসএস-এর কুলিং লুপ মেরামতে নাসার স্পেসওয়াকের পরিকল্পনা",
+   "source": "Ars Technica",
+   "date": "Dec 23, 2026",
+   "time": "5:14 AM",
+   "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
+   "publishedAt": 1797981284000,
+   "en": [
+    "Astronauts on the International Space Station will conduct two or three emergency spacewalks to repair a cooling loop.",
+    "Loop B unexpectedly stopped functioning on Monday, which regulates the facility's temperature.",
+    "NASA stated that the astronauts are safe and the station remains operational because Loop A is functioning normally.",
+    "The station could theoretically operate in this current state for weeks or months if the remaining loop continues to work.",
+    "Without heat removal, electrical distribution equipment could overheat and cause cascading power failures."
+   ],
+   "bn": [
+    "আন্তর্জাতিক মহাকাশ স্টেশনের নভোচারীরা একটি কুলিং লুপ মেরামতের জন্য দুই বা তিনটি জরুরি স্পেসওয়াক পরিচালনা করবেন।",
+    "স্টেশনের তাপমাত্রা নিয়ন্ত্রণকারী লুপ বি সোমবার অপ্রত্যাশিতভাবে কাজ করা বন্ধ করে দেয়।",
+    "নাসা জানিয়েছে যে নভোচারীরা নিরাপদে আছেন এবং লুপ এ স্বাভাবিকভাবে চলায় স্টেশনটি কার্যকর রয়েছে।",
+    "তাত্ত্বিকভাবে স্টেশনটি বর্তমান অবস্থায় কয়েক সপ্তাহ বা মাস চলতে পারে যদি অবশিষ্ট লুপটি কাজ করতে থাকে।",
+    "তাপ অপসারণ করতে না পারলে বিদ্যুৎ বিতরণ সরঞ্জাম অতিরিক্ত উত্তপ্ত হয়ে ধাপে ধাপে বিদ্যুৎ বিভ্রাট ঘটাতে পারে।"
+   ],
+   "addedAt": 1798007358288
+  },
+  {
+   "id": "npqxvoq",
+   "category": "AI & Tech",
+   "fallbackKind": "tech",
+   "title_en": "Superhuman Settles Lawsuit Over AI Expert Review Feature",
+   "title_bn": "এআই বিশেষজ্ঞ রিভিউ ফিচার নিয়ে মামলার নিষ্পত্তি করল সুপারহিউম্যান",
+   "source": "The Verge",
+   "date": "Dec 23, 2026",
+   "time": "4:54 AM",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "publishedAt": 1797980075000,
+   "en": [
+    "Superhuman has agreed to pay between $3 million and $3.5 million to settle a lawsuit over its Expert Review feature.",
+    "The lawsuit alleged that Superhuman used the names of experts without permission to present AI-generated writing advice.",
+    "Grammarly disabled the feature in March following reporting by The Verge and prior to the lawsuit being filed.",
+    "The settlement amount is reportedly more than 4.5 times the revenue Superhuman earned from the feature.",
+    "Superhuman must obtain consent and provide compensation before using experts' names for similar commercial features in the future."
+   ],
+   "bn": [
+    "সুপারহিউম্যান তাদের এক্সপার্ট রিভিউ ফিচার সংক্রান্ত মামলার নিষ্পত্তির জন্য ৩০ থেকে ৩৫ লাখ ডলার দিতে সম্মত হয়েছে।",
+    "মামলায় অভিযোগ করা হয় যে সুপারহিউম্যান অনুমতি ছাড়াই বিশেষজ্ঞদের নাম ব্যবহার করে এআই-নির্মিত লেখার পরামর্শ প্রদর্শন করেছে।",
+    "দ্য ভার্জ-এর প্রতিবেদন প্রকাশের পর এবং মামলা দায়েরের আগেই মার্চ মাসে গ্রামারলি ফিচারটি বন্ধ করে দেয়।",
+    "নিষ্পত্তির এই অর্থ ফিচারটি থেকে সুপারহিউম্যানের অর্জিত আয়ের ৪.৫ গুণেরও বেশি বলে জানা গেছে।",
+    "ভবিষ্যতে একই ধরণের বাণিজ্যিক ফিচারে বিশেষজ্ঞদের নাম ব্যবহারের আগে সুপারহিউম্যানকে সম্মতি ও পারিশ্রমিক নিশ্চিত করতে হবে।"
+   ],
+   "addedAt": 1798007358288
+  },
+  {
+   "id": "n1neafug",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "Developers Create Custom Autofocus Fix for Fujifilm X-S20",
+   "title_bn": "ফুজিফিল্ম এক্স-এস২০-এর জন্য অটোফোকাস সমাধান তৈরি করলেন ডেভেলপাররা",
+   "source": "Fstoppers",
+   "date": "Dec 23, 2026",
+   "time": "8:37 AM",
+   "url": "https://fstoppers.com/gear/modders-claim-theyve-fixed-fujifilm-autofocus-906143?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/fujifilm-xs20-mod-cable-focus-lead.jpg.webp?itok=avle_-I-",
+   "publishedAt": 1797993461000,
+   "en": [
+    "A developer working with YouTuber Edvard has created a modification to address video autofocus lag on the Fujifilm X-S20.",
+    "The fix targets two software issues, including how early the camera commands the lens and how it discards focus measurements.",
+    "In 24p video tests, the mod increased focus measurements from 15.9 to 24.0 per second.",
+    "The custom modification is loaded from an SD card and begins working about 30 seconds after powering on the camera.",
+    "The video also showcases additional community projects, including new focus curves and subject detection tweaks."
+   ],
+   "bn": [
+    "ইউটিউবার এডভার্ডের সাথে কাজ করা একজন ডেভেলপার ফুজিফিল্ম এক্স-এস২০-এর ভিডিও অটোফোকাসের ধীরগতি দূর করতে একটি মোড তৈরি করেছেন।",
+    "এই সমাধানটি ক্যামেরার সফটওয়্যার সম্পর্কিত দুটি সমস্যা সমাধান করে, যার মধ্যে লেন্সকে কমান্ড পাঠানো এবং পরিমাপ বাতিল করার বিষয় রয়েছে।",
+    "২৪পি ভিডিও পরীক্ষায় এই মোডটি ফোকাস পরিমাপ প্রতি সেকেন্ডে ১৫.৯ থেকে বাড়িয়ে ২৪.০-তে উন্নীত করেছে।",
+    "কাস্টম মোডটি এসডি কার্ড থেকে লোড করা হয় এবং ক্যামেরা চালু করার প্রায় ৩০ সেকেন্ড পর কার্যকর হতে শুরু করে।",
+    "ভিডিওটিতে নতুন ফোকাস কার্ভ এবং সাবজেক্ট ডিটেকশন পরিবর্তনের মতো আরও কিছু কমিউনিটি প্রকল্পও তুলে ধরা হয়েছে।"
+   ],
+   "addedAt": 1798007621895
+  },
+  {
+   "id": "n1k11qvg",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "December Supermoon Reaches Closest Distance to Earth Since 2018",
+   "title_bn": "২০১৮ সালের পর পৃথিবীর সবচেয়ে কাছে আসছে ডিসেম্বরের সুপারমুন",
+   "source": "Fstoppers",
+   "date": "Dec 23, 2026",
+   "time": "4:12 AM",
+   "url": "https://fstoppers.com/astrophotography/wednesdays-supermoon-closest-full-moon-january-2018-906135?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/grand-canyon-supermoon-2024-lead.jpg.webp?itok=MkGYOpjz",
+   "publishedAt": 1797977570000,
+   "en": [
+    "The full moon on Wednesday, December 23, will be roughly 221,667 miles from Earth.",
+    "This distance makes it the closest full moon to Earth since January 2018.",
+    "In cities like New York, Chicago, Denver, and Los Angeles, the moon will rise 20 to 35 minutes before sunset.",
+    "Compared to 2026's farthest full moon, this supermoon is about 14% wider and reflects approximately 30% more light.",
+    "Calculations from NASA JPL's ephemeris indicate that another full moon will not come closer until February 2028."
+   ],
+   "bn": [
+    "বুধবার, ২৩ ডিসেম্বরের পূর্ণিমাটি পৃথিবী থেকে প্রায় ২,২১,৬৬৭ মাইল দূরে অবস্থান করবে।",
+    "এই দূরত্বের কারণে এটি ২০১৮ সালের জানুয়ারির পর থেকে পৃথিবীর সবচেয়ে কাছের পূর্ণিমা হতে চলেছে।",
+    "নিউ ইয়র্ক, শিকাগো, ডেনভার এবং লস অ্যাঞ্জেলেসের মতো শহরগুলোতে চাঁদটি সূর্যাস্তের ২০ থেকে ৩৫ মিনিট আগে উঠবে।",
+    "২০২৬ সালের সবচেয়ে দূরের পূর্ণিমার তুলনায় এই সুপারমুনটি প্রায় ১৪% প্রশস্ত এবং প্রায় ৩০% বেশি আলো দেবে।",
+    "নাসা জেপিএল-এর গণনা অনুযায়ী, ২০২৮ সালের ফেব্রুয়ারির আগে অন্য কোনো পূর্ণিমা এর চেয়ে কাছে আসবে না।"
+   ],
+   "addedAt": 1798007621895
+  },
+  {
+   "id": "n12vxf9d",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "Fujifilm Launches X-T6 and New Lenses for 2026",
+   "title_bn": "২০২৬ সালের জন্য নতুন এক্স-টি৬ ক্যামেরা এবং লেন্স উন্মোচন করল ফুজিফিল্ম",
+   "source": "PetaPixel",
+   "date": "Dec 23, 2026",
+   "time": "3:00 AM",
+   "url": "https://petapixel.com/2026/12/22/fujifilm-in-2026-fujifilms-next-chapter-is-off-to-a-great-start/",
+   "image": "https://petapixel.com/assets/uploads/2026/12/fujifilm-2026-recap-featured-1600x840.jpg",
+   "publishedAt": 1797973228000,
+   "en": [
+    "Fujifilm unveiled the X-T6 camera featuring a 40.2-megapixel sensor and an upgraded X-Processor 6.",
+    "The camera includes white phase-detect autofocus pixels aimed at significantly improving autofocus performance.",
+    "Reviewer Chris Niccolls rated the camera 9 out of 10, praising its design, autofocus, and display brightness.",
+    "Alongside the camera, Fujifilm launched the Fujinon XF 400mm f/4.5 R LM OIS WR super-telephoto prime lens.",
+    "The company also introduced the lighter, shorter XF 50-140mm f/2.8 R LM OIS WR II zoom lens."
+   ],
+   "bn": [
+    "ফুজিফিল্ম ৪০.২-মেগাপিক্সেল সেন্সর এবং উন্নত এক্স-প্রসেসর ৬ সহ নতুন এক্স-টি৬ ক্যামেরা উন্মোচন করেছে।",
+    "অটোফোকাস পারফরম্যান্স লক্ষণীয়ভাবে উন্নত করার লক্ষ্যে এই ক্যামেরায় সাদা ফেজ-ডিটেক্ট অটোফোকাস পিক্সেল যুক্ত করা হয়েছে।",
+    "পর্যালোচক ক্রিস নিকোলস ক্যামেরাটির নকশা, অটোফোকাস ও ডিসপ্লের উজ্জ্বলতার প্রশংসা করে একে ১০-এ ৯ নম্বর দিয়েছেন।",
+    "ক্যামেরাটির পাশাপাশি ফুজিফিল্ম নতুন ফুজিনন এক্সএফ ৪০০মিমি এফ/৪.৫ সুপার-টেলিফটো প্রাইম লেন্স উন্মোচন করেছে।",
+    "প্রতিষ্ঠানটি আকারে আরও ছোট এবং ওজনে হালকা এক্সএফ ৫০-১৪০মিমি এফ/২.৮ ২ জুম লেন্সও বাজারে এনেছে।"
+   ],
+   "addedAt": 1798007621895
+  },
+  {
+   "id": "ntln9j3",
+   "category": "Cameras & Gear",
+   "fallbackKind": "camera",
+   "title_en": "DJI Releases 1.7x Teleconverter for Osmo Pocket 4P",
+   "title_bn": "ওসমো পকেট ৪পি-এর জন্য ১.৭ গুণ টেলি-কনভার্টার আনল ডিজেআই",
+   "source": "PetaPixel",
+   "date": "Dec 23, 2026",
+   "time": "2:00 AM",
+   "url": "https://petapixel.com/2026/12/22/djis-1-7x-teleconverter-pushes-osmo-pocket-4p-reach-to-30x/",
+   "image": "https://petapixel.com/assets/uploads/2026/12/DJI-Osmo-Tele-PetaPixel-Cover.jpg",
+   "publishedAt": 1797969631000,
+   "en": [
+    "DJI has released a 1.7x teleconverter designed specifically for the Osmo Pocket 4P's telephoto lens.",
+    "Weighing 11.7 grams, the clip-on accessory extends the camera's equivalent focal length from 60mm to about 102mm.",
+    "With digital zoom enabled, the camera can achieve up to 30x magnification using firmware version 01.03.25.54 or later.",
+    "The design keeps the wide-angle camera unobstructed, allowing horizontal 16:9 shooting without removing the accessory.",
+    "When shooting vertically in 9:16 or square 1:1, the camera applies a 1.4x crop to keep the converter out of frame."
+   ],
+   "bn": [
+    "ডিজেআই তাদের ওসমো পকেট ৪পি-এর টেলিফটো লেন্সের জন্য বিশেষভাবে তৈরি ১.৭ গুণ টেলি-কনভার্টার প্রকাশ করেছে।",
+    "১১.৭ গ্রাম ওজনের এই ক্লিপ-অন অনুষঙ্গটি ক্যামেরার ফোকাল লেন্থ ৬০ মিমি থেকে বাড়িয়ে প্রায় ১০২ মিমি করে।",
+    "ডিজিটাল জুম চালু থাকলে এবং নির্দিষ্ট ফার্মওয়্যার সংস্করণে ক্যামেরাটি সর্বোচ্চ ৩০ গুণ পর্যন্ত ম্যাগনিফিকেশন দিতে পারে।",
+    "এর নকশার কারণে ওয়াইড-অ্যাঙ্গেল লেন্সটি ঢাকা পড়ে না, ফলে কনভার্টার না খুলেই ১৬:৯ অনুপাতে অনুভূমিক শুটিং করা যায়।",
+    "তবে ৯:১৬ উল্লম্ব বা ১:১ অনুপাতে শুটিং করার সময় অনুষঙ্গটি দৃশ্যপটের বাইরে রাখতে ক্যামেরা স্বয়ংক্রিয়ভাবে ১.৪ গুণ ক্রপ করে।"
+   ],
+   "addedAt": 1798007621895
+  },
   {
    "id": "n1826xvp",
    "category": "AI & Tech",
@@ -1008,566 +1232,6 @@
     "এই অভিযানে পৃথিবীর নিম্ন কক্ষপথে ২৪টি পরবর্তী প্রজন্মের স্টারলিঙ্ক ভি৩ ইন্টারনেট উপগ্রহ স্থাপনেরও কথা রয়েছে।"
    ],
    "addedAt": 1797833644973
-  },
-  {
-   "id": "n1dtq6h5",
-   "category": "AI & Tech",
-   "fallbackKind": "tech",
-   "title_en": "Apple Develops Next-Generation On-Device Siri AI Agents",
-   "title_bn": "ডিভাইসে চলার উপযোগী পরবর্তী প্রজন্মের সিরি এআই এজেন্ট বানাচ্ছে অ্যাপল",
-   "source": "9to5Mac",
-   "date": "Dec 20, 2026",
-   "time": "4:11 AM",
-   "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/Seeing-Siri-AI-in-action-has-me-excited-for-the-future.jpg?quality=82&strip=all&w=1600",
-   "publishedAt": 1797718261000,
-   "en": [
-    "Apple is hiring a Machine Learning Research Engineer for its Siri Agent Modeling team in Cupertino.",
-    "The company stated that it is building the next generation of AI agents to deploy at massive customer scale.",
-    "The role focuses on helping AI models reason through requests and complete tasks for one billion users.",
-    "It involves training large language models to ensure they run quickly and efficiently on devices like the iPhone.",
-    "Other recent job listings suggest Apple is exploring AI agents that can browse the web, write code, and control applications."
-   ],
-   "bn": [
-    "অ্যাপল কিউপারটিনোতে তাদের সিরি এজেন্ট মডেলিং দলের জন্য একজন মেশিন লার্নিং রিসার্চ ইঞ্জিনিয়ার নিয়োগ করছে।",
-    "প্রতিষ্ঠানটি জানিয়েছে যে তারা বিপুল সংখ্যক গ্রাহকের কাছে পৌঁছে দেওয়ার জন্য পরবর্তী প্রজন্মের এআই এজেন্ট তৈরি করছে।",
-    "এই পদের মূল লক্ষ্য হলো একশো কোটি ব্যবহারকারীর অনুরোধ বিশ্লেষণ এবং বিভিন্ন কাজ সম্পন্ন করতে এআই মডেলকে সহায়তা করা।",
-    "এতে বৃহৎ লার্জ ল্যাঙ্গুয়েজ মডেল প্রশিক্ষণ অন্তর্ভুক্ত, যাতে সেগুলি আইফোনের মতো ডিভাইসে দ্রুত ও দক্ষতার সাথে চলতে পারে।",
-    "সাম্প্রতিক অন্যান্য চাকরির বিজ্ঞপ্তি থেকে জানা যায় যে অ্যাপল এমন এআই এজেন্ট নিয়ে কাজ করছে যা ওয়েব ব্রাউজ, কোড লেখা এবং অ্যাপ নিয়ন্ত্রণ করতে পারে।"
-   ],
-   "addedAt": 1797744829742
-  },
-  {
-   "id": "n6ghm0h",
-   "category": "AI & Tech",
-   "fallbackKind": "tech",
-   "title_en": "Review Analyzes Denis Villeneuve's Adaptation for Dune Part III",
-   "title_bn": "ডুন পার্ট থ্রি চলচ্চিত্রে ডেনিস ভিলেনিউভের নির্মাণশৈলী নিয়ে পর্যালোচনা",
-   "source": "Ars Technica",
-   "date": "Dec 20, 2026",
-   "time": "3:46 AM",
-   "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
-   "publishedAt": 1797716790000,
-   "en": [
-    "Director Denis Villeneuve first read Frank Herbert's novel Dune at the age of 14.",
-    "He previously adapted the story into two critically acclaimed films that earned Oscar nominations.",
-    "Villeneuve believed the story of Paul Atreides would remain incomplete without adapting the novel Dune: Messiah.",
-    "Because Messiah is a dense and slowly paced book, Villeneuve chose not to create a completely faithful adaptation.",
-    "The review notes that drawing only occasionally from the source material makes Dune: Part Three a better movie."
-   ],
-   "bn": [
-    "পরিচালক ডেনিস ভিলেনিউভ ১৪ বছর বয়সে ফ্র্যাঙ্ক হারবার্টের ডুন উপন্যাসটি প্রথম পড়েছিলেন।",
-    "তিনি পূর্বে এই গল্পটিকে দুটি প্রশংসিত চলচ্চিত্রে রূপ দিয়েছিলেন, যা অস্কারের মনোনয়নও লাভ করেছিল।",
-    "ভিলেনিউভ মনে করেছিলেন যে ডুন: মেসায়া উপন্যাসটি রূপান্তর না করলে পল অ্যাট্রিডিসের গল্পটি অসম্পূর্ণ থেকে যাবে।",
-    "মেসায়া উপন্যাসটি বেশ জটিল এবং ধীরগতির হওয়ায় ভিলেনিউভ পুরোপুরি বিশ্বস্তভাবে এটি রূপান্তর না করার সিদ্ধান্ত নেন।",
-    "পর্যালোচনায় বলা হয়েছে যে মূল বই থেকে কেবল কিছু অংশ গ্রহণ করার ফলেই ডুন: পার্ট থ্রি একটি উন্নত মানের চলচ্চিত্র হয়ে উঠেছে।"
-   ],
-   "addedAt": 1797744829743
-  },
-  {
-   "id": "n1x95xjx",
-   "category": "AI & Tech",
-   "fallbackKind": "tech",
-   "title_en": "Anker Releases Rechargeable SmartTrack Card E40 Wallet Tracker",
-   "title_bn": "ওয়ালেটের জন্য রিচার্জেবল স্মার্টট্র্যাক কার্ড ই৪০ এনেছে অ্যাঙ্কার",
-   "source": "9to5Mac",
-   "date": "Dec 20, 2026",
-   "time": "2:55 AM",
-   "url": "https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on/",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04573-2-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
-   "publishedAt": 1797713720000,
-   "en": [
-    "The Anker eufy SmartTrack Card E40 is a 1.7-millimeter-thick tracking device designed for wallets.",
-    "It can be wirelessly recharged with any Qi wireless charger, avoiding the need to replace dead cards.",
-    "The device features an 80-decibel speaker and offers roughly five months of battery life per charge.",
-    "It is compatible with both Apple Find My and Android FindHub tracking networks.",
-    "While it does not support Precision Finding, the card is currently available on Amazon for $29.99."
-   ],
-   "bn": [
-    "অ্যাঙ্কার ইউফি স্মার্টট্র্যাক কার্ড ই৪০ হলো ওয়ালেটের জন্য তৈরি ১.৭ মিলিমিটার পাতলা একটি ট্র্যাকিং ডিভাইস।",
-    "এটি যেকোনো কিউআই ওয়্যারলেস চার্জারের মাধ্যমে রিচার্জ করা যায়, ফলে ব্যাটারির মেয়াদ শেষ হলেও কার্ড ফেলে দিতে হয় না।",
-    "এই ডিভাইসে একটি ৮০-ডেসিবেল স্পিকার রয়েছে এবং প্রতি চার্জে এর ব্যাটারি প্রায় পাঁচ মাস স্থায়ী হয়।",
-    "এটি অ্যাপল ফাইন্ড মাই এবং অ্যান্ড্রয়েড ফাইন্ডহাব উভয় ট্র্যাকিং নেটওয়ার্কের সাথেই কাজ করে।",
-    "প্রিসিশন ফাইন্ডিং সুবিধা না থাকলেও কার্ডটি বর্তমানে অ্যামাজনে ২৯.৯৯ ডলারে পাওয়া যাচ্ছে।"
-   ],
-   "addedAt": 1797744829743
-  },
-  {
-   "id": "nnhqxvh",
-   "category": "AI & Tech",
-   "fallbackKind": "tech",
-   "title_en": "Whistleblower Warns FAA AI Rollout Causes Confusion for Controllers",
-   "title_bn": "এফএএ-র এআই সিস্টেম কন্ট্রোলারদের বিভ্রান্ত করছে বলে হুইসেলব্লোয়ারের সতর্কতা",
-   "source": "TechCrunch",
-   "date": "Dec 20, 2026",
-   "time": "2:43 AM",
-   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
-   "publishedAt": 1797713008000,
-   "en": [
-    "Federal Aviation Administration air traffic controller Michael Rejent submitted a whistleblower disclosure to Congress.",
-    "He stated that the hasty rollout of an AI tool called the SMART system has left controllers confused and frustrated.",
-    "The disclosure cited incidents where the system's recommendations contradicted guidance from local experts.",
-    "Rejent's lawyers argued that the resulting confusion and extra work increase risks for the flying public.",
-    "Meanwhile, FAA Administrator Bryan Bedford has advocated for using AI to oversee aircraft at high altitudes."
-   ],
-   "bn": [
-    "ফেডারেল এভিয়েশন অ্যাডমিনিস্ট্রেশনের এয়ার ট্রাফিক কন্ট্রোলার মাইকেল রেজেন্ট কংগ্রেসে একটি হুইসেলব্লোয়ার অভিযোগ দায়ের করেছেন।",
-    "তিনি জানিয়েছেন যে স্মার্ট সিস্টেম নামের একটি এআই টুলের দ্রুত প্রয়োগ কন্ট্রোলারদের বিভ্রান্ত ও হতাশ করে তুলেছে।",
-    "অভিযোগে এমন কিছু ঘটনার উল্লেখ রয়েছে যেখানে সিস্টেমটির সুপারিশ স্থানীয় বিশেষজ্ঞদের মতামতের বিপরীত ছিল।",
-    "রেজেন্টের আইনজীবীরা দাবি করেছেন যে এর ফলে তৈরি হওয়া বিভ্রান্তি এবং অতিরিক্ত কাজের চাপ সাধারণ যাত্রীদের ঝুঁকি বাড়িয়ে দিচ্ছে।",
-    "এদিকে এফএএ প্রশাসক ব্রায়ান বেডফোর্ড উচ্চ আকাশে বিমান পর্যবেক্ষণে এআই ব্যবহারের পক্ষে অবস্থান নিয়েছেন।"
-   ],
-   "addedAt": 1797744829743
-  },
-  {
-   "id": "n12c6k58",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Buying Refurbished Camera Gear Safely and Wisely",
-   "title_bn": "সাশ্রয়ী ও নিরাপদে refurbished ক্যামেরা সরঞ্জাম কেনার নিয়ম",
-   "source": "Fstoppers",
-   "date": "Dec 20, 2026",
-   "time": "4:03 AM",
-   "url": "https://fstoppers.com/gear/refurbished-camera-gear-7-rules-buying-it-safely-and-cheaply-905358?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/11/refurbished-camera-gear-7-rules-lead.jpg.webp?itok=WxlB-3Bb",
-   "publishedAt": 1797717782000,
-   "en": [
-    "On Nov. 2, a refurbished Nikon NIKKOR Z 14-24mm f/2.8 S cost $1,919.95 from its maker, which was $23 more than a new one at B&H during a sale.",
-    "Prices for in-stock refurbished camera gear on that day ranged from 19.2% cheaper to 1.2% more expensive than new equipment.",
-    "Manufacturer refurbished gear is returned to the original company to be inspected, tested, and restored before repackaging.",
-    "Third-party labels like \"Seller refurbished\" mean an item was restored to working order without guaranteed adherence to maker standards.",
-    "Warranties on refurbished gear differ significantly, ranging from 90 days to a full year depending on the brand."
-   ],
-   "bn": [
-    "২ নভেম্বর প্রস্তুতকারকের নিজস্ব অনলাইন স্টোরে একটি refurbished Nikon NIKKOR Z 14-24mm f/2.8 S লেন্সের দাম ছিল $১,৯১৯.৯৫, যা B&H-এর নতুন বিক্রয়মূল্যের চেয়ে $২৩ বেশি ছিল।",
-    "সেদিন স্টকে থাকা refurbished ক্যামেরার যন্ত্রাংশের দাম নতুনের তুলনায় ১৯.২% কম থেকে শুরু করে ১.২% পর্যন্ত বেশি ছিল।",
-    "প্রস্তুতকারকের refurbished পণ্যগুলো মূল কোম্পানিতে ফেরত নেওয়া হয় এবং পুনরায় প্যাকিংয়ের আগে পরীক্ষা ও মেরামত করা হয়।",
-    "\"Seller refurbished\" লেবেলযুক্ত পণ্যগুলো প্রস্তুতকারকের মান নিশ্চিত না করেই বিক্রেতা বা তৃতীয় পক্ষ দ্বারা সচল করা হতে পারে।",
-    "Refurbished যন্ত্রাংশের ক্ষেত্রে ওয়ারেন্টির মেয়াদ বিভিন্ন ব্র্যান্ডভেদে ৯০ দিন থেকে এক বছর পর্যন্ত হয়ে থাকে।"
-   ],
-   "addedAt": 1797744901400
-  },
-  {
-   "id": "ndk6aps",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Hasselblad Introduces the XCD 65mm f/1.7 E Lens",
-   "title_bn": "বাজারে এলো Hasselblad XCD 65mm f/1.7 E লেন্স",
-   "source": "Fstoppers",
-   "date": "Dec 20, 2026",
-   "time": "2:03 AM",
-   "url": "https://fstoppers.com/gear/review-hasselblad-xcd-65mm-f17-e-brightest-xcd-lens-yet-906072?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/hasselblad-xcd-65e-review-lead-lens.jpg.webp?itok=xVcQfr35",
-   "publishedAt": 1797710582000,
-   "en": [
-    "The Hasselblad XCD 1,7/65E is a 65mm f/1.7 lens that frames like a 50mm lens on a full-frame camera.",
-    "It is the first prime lens in the company's Exclusive (E) series and uses a voice coil motor for focusing.",
-    "Together with the X2D II 100C body, the entire kit weighs 1,618 g, making it relatively lightweight for medium format.",
-    "Internal focusing keeps the lens barrel at a constant 120 mm length while shooting.",
-    "The autofocus system proved fast and reliable, accurately tracking eyes even at the wide f/1.7 aperture."
-   ],
-   "bn": [
-    "Hasselblad XCD 1,7/65E হলো একটি ৬৫ মিমি f/১.৭ লেন্স, যা ফুল-ফ্রেমে ৫০ মিমি লেন্সের মতো ফ্রেম তৈরি করে।",
-    "এটি কোম্পানির Exclusive (E) সিরিজের প্রথম প্রাইম লেন্স এবং এতে ফোকাস করার জন্য ভয়েস কয়েল মোটর ব্যবহার করা হয়েছে।",
-    "X2D II 100C বডির সাথে যুক্ত করলে এই পুরো কিটের ওজন হয় ১,৬১৮ গ্রাম, যা মিডিয়াম ফরম্যাটের জন্য বেশ হালকা।",
-    "ইন্টারনাল ফোকাসিং সুবিধার কারণে শুটিংয়ের সময় লেন্স ব্যারেলের দৈর্ঘ্য ১২০ মিমি অপরিবর্তিত থাকে।",
-    "লেন্সটির অটোফোকাস অত্যন্ত দ্রুত ও নির্ভরযোগ্য প্রমাণিত হয়েছে, যা f/১.৭ অ্যাপারচারেও নিখুঁতভাবে চোখ শনাক্ত করতে পারে।"
-   ],
-   "addedAt": 1797744901401
-  },
-  {
-   "id": "n1vg7ave",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Testing Autofocus on the Fujifilm X-T6 in Boost Mode",
-   "title_bn": "Boost মোডে Fujifilm X-T6 ক্যামেরার অটোফোকাস পরীক্ষা",
-   "source": "PetaPixel",
-   "date": "Dec 19, 2026",
-   "time": "9:00 PM",
-   "url": "https://petapixel.com/2026/12/19/we-retested-the-fujifilm-x-t6-autofocus-performance-with-boost-mode-on-and-off/",
-   "image": "https://petapixel.com/assets/uploads/2026/12/We-Retested-the-Fujifilm-X-T6-Autofocus-Performance-with-Boost-Mode-On-and-Off-1600x840.jpg",
-   "publishedAt": 1797692450000,
-   "en": [
-    "The autofocus performance of the Fujifilm X-T6 was retested to compare results with Boost mode turned on and off.",
-    "Recent Fujifilm cameras offer Economy, Normal, and Boost power management modes, with Normal enabled by default.",
-    "Boost mode unlocks peak performance, improving EVF resolution, refresh rates, and autofocus tracking.",
-    "Enabling Boost mode reduces battery longevity by roughly 10% compared to standard operation.",
-    "Testing with the Fujifilm XF 50-140mm f/2.8 II lens showed the X-T6 achieved a high focus hit rate during rapid movement."
-   ],
-   "bn": [
-    "Boost মোড চালু ও বন্ধ রেখে Fujifilm X-T6 ক্যামেরার অটোফোকাস সক্ষমতা পুনরায় পরীক্ষা করা হয়েছে।",
-    "সাম্প্রতিক Fujifilm ক্যামেরাগুলোতে Economy, Normal এবং Boost নামের তিনটি পাওয়ার মোড রয়েছে, যার মধ্যে Normal মোডটি আগে থেকেই চালু থাকে।",
-    "Boost মোড ক্যামেরার সর্বোচ্চ কর্মক্ষমতা নিশ্চিত করে, যা EVF রেজোলিউশন, রিফ্রেশ রেট এবং অটোফোকাস ট্র্যাকিং উন্নত করে।",
-    "এই Boost মোড ব্যবহার করলে ব্যাটারির স্থায়িত্ব স্বাভাবিকের চেয়ে প্রায় ১০% কমে যায়।",
-    "দ্রুত চলমান বিষয়ে Fujifilm XF 50-140mm f/2.8 II লেন্স দিয়ে পরীক্ষায় X-T6 ক্যামেরাটি অত্যন্ত নিখুঁত ফোকাস ফলাফল দেখিয়েছে।"
-   ],
-   "addedAt": 1797744901401
-  },
-  {
-   "id": "n136yo0x",
-   "category": "Cameras & Gear",
-   "fallbackKind": "camera",
-   "title_en": "Digitizing 19th-Century Glass Plate Astrophotography",
-   "title_bn": "উনবিংশ শতাব্দীর মহাকাশচিত্রের কাচের প্লেট ডিজিটাইজেশন",
-   "source": "PetaPixel",
-   "date": "Dec 19, 2026",
-   "time": "7:30 PM",
-   "url": "https://petapixel.com/2026/12/19/a-three-year-journey-to-digitize-a-19th-century-astrophotography-glass-plate-collection/",
-   "image": "https://petapixel.com/assets/uploads/2026/12/rutherford-plates-astronomy-columbia-featured.jpg",
-   "publishedAt": 1797687004000,
-   "en": [
-    "Columbia University PhD student Anaelle Nadia Roc spent three years digitizing 19th-century astrophotography glass plates.",
-    "The collection was created by Lewis Morris Rutherfurd, a lawyer who built an observatory in Lower Manhattan to photograph space.",
-    "Rutherfurd donated the glass plates to Columbia University shortly before passing away in 1892.",
-    "After being stored in a closet, the historic plates were rediscovered during the 1980s.",
-    "Roc cleaned the plates, deciphered 19th-century handwritten notes, and used Photoshop to clarify faint astronomical records."
-   ],
-   "bn": [
-    "কলম্বিয়া বিশ্ববিদ্যালয়ের পিএইচডি শিক্ষার্থী Anaelle Nadia Roc উনবিংশ শতাব্দীর মহাকাশচিত্রের কাচের প্লেট ডিজিটাইজ করতে তিন বছর সময় ব্যয় করেছেন।",
-    "এই সংগ্রহটি Lewis Morris Rutherfurd তৈরি করেছিলেন, যিনি মহাকাশের ছবি তোলার জন্য লোয়ার ম্যানহাটনে একটি মানমন্দির নির্মাণ করেছিলেন।",
-    "Rutherfurd ১৮৯২ সালে মৃত্যুর ঠিক আগে কাচের প্লেটগুলো কলম্বিয়া বিশ্ববিদ্যালয়কে দান করেছিলেন।",
-    "একটি আলমারিতে দীর্ঘদিন সংরক্ষিত থাকার পর ১৯৮০-এর দশকে এই ঐতিহাসিক প্লেটগুলো পুনরায় উদ্ধার করা হয়।",
-    "Roc প্লেটগুলো পরিষ্কার করেন, উনবিংশ শতাব্দীর হাতে লেখা নোট উদ্ধার করেন এবং অস্পষ্ট অংশ স্পষ্ট করতে Photoshop ব্যবহার করেন।"
-   ],
-   "addedAt": 1797744901401
-  },
-  {
-   "id": "n1298i00",
-   "category": "Music & Guitars",
-   "fallbackKind": "guitar",
-   "title_en": "Timothée Chalamet and Charli xcx Appear on SNL's Christmas Episode",
-   "title_bn": "এসএনএল-এর ক্রিসমাস পর্বে হাজির হচ্ছেন টিমোথি শ্যালামে এবং চার্লি এক্সসিএক্স",
-   "source": "Billboard",
-   "date": "Dec 20, 2026",
-   "time": "8:30 AM",
-   "url": "https://www.billboard.com/culture/product-recommendations/watch-snl-2026-timothee-chalamet-charli-xcx-live-online-free-1236410215/",
-   "image": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&h=512&crop=1",
-   "publishedAt": 1797733800000,
-   "en": [
-    "Saturday Night Live is broadcasting the ninth episode of season 52 live on December 19 as its final new show before the Christmas break.",
-    "The episode is hosted by actor Timothée Chalamet, marking his fourth time in the role.",
-    "English singer-songwriter Charli xcx is also serving as the musical guest for her fourth time.",
-    "The sketch comedy show airs on NBC at 11:30 p.m. ET/PT and can also be livestreamed on Peacock.",
-    "Viewers without cable can stream the broadcast through services like DirecTV, Fubo, and Hulu + Live TV."
-   ],
-   "bn": [
-    "শনিবার রাতে 'স্যাটারডে নাইট লাইভ' তাদের ৫২তম সিজনের নবম পর্বটি ক্রিসমাসের ছুটির আগের শেষ নতুন পর্ব হিসেবে সরাসরি সম্প্রচার করছে।",
-    "অভিনেতা টিমোথি শ্যালামে এই পর্বটি সঞ্চালনা করছেন, যা সঞ্চালক হিসেবে তার চতুর্থ উপস্থিতি।",
-    "ইংরেজ সঙ্গীতশিল্পী-গীতিকার চার্লি এক্সসিএক্স-ও সঙ্গীত অতিথি হিসেবে চতুর্থবারের মতো এতে অংশ নিচ্ছেন।",
-    "স্কেচ কমেডি অনুষ্ঠানটি এনবিসিতে রাত ১১টা ৩০ মিনিটে (ইটি/পিটি) প্রচারিত হচ্ছে এবং পিককে সরাসরি স্ট্রিম করা যাচ্ছে।",
-    "কেবল সংযোগ ছাড়া দর্শকরা ডিরেক্টটিভি, ফুবো এবং হুলু প্লাস লাইভ টিভির মতো সেবার মাধ্যমে এটি দেখতে পারছেন।"
-   ],
-   "addedAt": 1797744944842
-  },
-  {
-   "id": "n1gupjrh",
-   "category": "Music & Guitars",
-   "fallbackKind": "guitar",
-   "title_en": "Alex Isley Receives First Solo Grammy Nomination",
-   "title_bn": "প্রথম একক গ্র্যামি মনোনয়ন পেলেন অ্যালেক্স ইসলে",
-   "source": "Billboard",
-   "date": "Dec 20, 2026",
-   "time": "3:46 AM",
-   "url": "https://www.billboard.com/music/rb-hip-hop/alex-isley-family-legacy-grammy-nomination-interview-1236410845/",
-   "image": "https://www.billboard.com/wp-content/uploads/2026/12/2310218241.jpg?w=1024",
-   "publishedAt": 1797716790000,
-   "en": [
-    "Alex Isley received a Grammy nomination for best R&B album for her release When the City Sleeps.",
-    "This nomination marks Isley's first solo Grammy nod, following two previous nominations in 2024.",
-    "Released last March, the 15-track project represents her major label album debut through Free Lunch Records and Warner Records.",
-    "Isley, whose father is Ernie Isley of the Isley Brothers, has spent 15 years on her musical journey.",
-    "Ahead of the holidays, she released a remix of her song 'Westside' featuring Snoop Dogg as well as a cover of 'My Favorite Things.'"
-   ],
-   "bn": [
-    "অ্যালেক্স ইসলে তার অ্যালবাম 'হোয়েন দ্য সিটি স্লিপস'-এর জন্য সেরা আরঅ্যান্ডবি অ্যালবাম বিভাগে গ্র্যামি মনোনয়ন পেয়েছেন।",
-    "২০২৪ সালে পাওয়া দুটি মনোনয়নের পর এই স্বীকৃতিটি একক শিল্পী হিসেবে ইসলের প্রথম গ্র্যামি মনোনয়ন।",
-    "গত মার্চে প্রকাশিত ১৫টি গানের এই প্রজেক্টটি ফ্রি লাঞ্চ রেকর্ডস এবং ওয়ার্নার রেকর্ডসের মাধ্যমে তার প্রথম বড় লেবেল অ্যালবাম।",
-    "ইসলে ব্রাদার্সের আর্নি ইসলের কন্যা অ্যালেক্স ইসলে তার সঙ্গীতযাত্রায় ১৫ বছর পার করেছেন।",
-    "আসন্ন ছুটির মরসুমের আগে তিনি স্নুপ ডগের সাথে তার 'ওয়েস্টসাইড' গানের রিমিক্স এবং 'মাই ফেভারিট থিংস'-এর একটি কভার প্রকাশ করেছেন।"
-   ],
-   "addedAt": 1797744944842
-  },
-  {
-   "id": "n7mmeev",
-   "category": "Music & Guitars",
-   "fallbackKind": "guitar",
-   "title_en": "Gracie Abrams Performs Surprise Songs in Los Angeles",
-   "title_bn": "লস অ্যাঞ্জেলেসে চমকপ্রদ গান পরিবেশন করলেন গ্রেসি আব্রামস",
-   "source": "Rolling Stone",
-   "date": "Dec 20, 2026",
-   "time": "12:02 AM",
-   "url": "https://www.rollingstone.com/music/music-news/gracie-abrams-performs-surprise-brush-fire-feels-like-l-a-1235680114/",
-   "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/GracieAbramsTour-1.jpg?w=1600&h=900&crop=1",
-   "publishedAt": 1797703322000,
-   "en": [
-    "Gracie Abrams performed two surprise songs, 'Brush Fire' and 'Feels Like,' at the Kia Forum in Los Angeles.",
-    "The show was the second night of a four-night hometown concert run on her Look at My Life Tour.",
-    "She played the 2020 ballad 'Brush Fire' solo on a keyboard set up on a B stage.",
-    "Her band joined her on the stage to perform 'Feels Like' from her 2021 EP This Is What It Feels Like.",
-    "Abrams told the audience that her idea to change surprise songs each night was inspired by Taylor Swift."
-   ],
-   "bn": [
-    "গ্রেসি আব্রামস লস অ্যাঞ্জেলেসের কিয়া ফোরামে তার কনসার্টে 'ব্রাশ ফায়ার' এবং 'ফিলস লাইক' নামের দুটি চমকপ্রদ গান পরিবেশন করেছেন।",
-    "এই পরিবেশনাটি তার 'লুক অ্যাট মাই লাইফ ট্যুর'-এর অংশ হিসেবে নিজ শহরে চার রাতের কনসার্টের দ্বিতীয় রাতের আয়োজন ছিল।",
-    "তিনি একটি বি মঞ্চে কিবোর্ডে এককভাবে ২০২০ সালের ব্যালাড 'ব্রাশ ফায়ার' পরিবেশন করেন।",
-    "তার ২০২১ সালের ইপি 'দিস ইজ হোয়াট ইট ফিলস লাইক'-এর 'ফিলস লাইক' গানে তার সাথে মঞ্চে তার ব্যান্ড যোগ দেয়।",
-    "আব্রামস দর্শকদের জানান যে প্রতি রাতে চমকপ্রদ গান পরিবর্তন করার ধারণাটি টেলর সুইফটের কাছ থেকে অনুপ্রাণিত।"
-   ],
-   "addedAt": 1797744944842
-  },
-  {
-   "id": "n1nrr5iv",
-   "category": "Music & Guitars",
-   "fallbackKind": "guitar",
-   "title_en": "The Legacy of Metallica Bassist Cliff Burton",
-   "title_bn": "মেটালিকার বেস বাদক ক্লিফ বার্টনের সঙ্গীত ঐতিহ্য",
-   "source": "Guitar World",
-   "date": "Dec 20, 2026",
-   "time": "12:00 AM",
-   "url": "https://www.guitarworld.com/artists/bassists/cliff-burton-quiz",
-   "image": "https://cdn.mos.cms.futurecdn.net/woWPgnipRfZH7ed5dDKsDY-1920-80.jpg",
-   "publishedAt": 1797703200000,
-   "en": [
-    "Bassist Cliff Burton made his recording debut with Metallica on the 1983 album Kill ’Em All.",
-    "He subsequently contributed to the band's albums Ride the Lightning and Master of Puppets.",
-    "Burton was killed in a tour bus crash on September 26, 1986, after spending four years with the group.",
-    "In a video for the book Back to the Front, James Hetfield recalled their very first living room jam with Burton.",
-    "Current Metallica bassist Robert Trujillo praised Burton's physical stage presence and musical approach to heavy metal."
-   ],
-   "bn": [
-    "বেস বাদক ক্লিফ বার্টন ১৯৮৩ সালের 'কিল ’এম অল' অ্যালবামের মাধ্যমে মেটালিকার সাথে তার রেকর্ডিং জীবন শুরু করেছিলেন।",
-    "এরপর তিনি দলটির 'রাইড দ্য লাইটনিং' এবং 'মাস্টার অব পাপেটস' অ্যালবামে কাজ করেছিলেন।",
-    "মেটালিকার সাথে চার বছর কাটানোর পর ১৯৮৬ সালের ২৬ সেপ্টেম্বর একটি ট্যুর বাস দুর্ঘটনায় বার্টন নিহত হন।",
-    "’ব্যাক টু দ্য ফ্রন্ট’ বইয়ের একটি ভিডিওতে জেমস হেটফিল্ড বার্টনের সাথে তাদের প্রথম ড্রয়িংরুম জ্যামের স্মৃতিচারণ করেন।",
-    "মেটালিকার বর্তমান বেস বাদক রবার্ট ট্রুহিলো হেভি মেটালে বার্টনের শারীরিক মঞ্চ উপস্থিতি এবং সঙ্গীতধর্মী দৃষ্টিভঙ্গির প্রশংসা করেন।"
-   ],
-   "addedAt": 1797744944842
-  },
-  {
-   "id": "nax677g",
-   "category": "Cinema & Gaming",
-   "fallbackKind": "cinema",
-   "title_en": "Timothée Chalamet Hosts SNL With Special Cameos",
-   "title_bn": "বিশেষ অতিথিদের সাথে নিয়ে SNL সঞ্চালনা করলেন টিমোথি শালামে",
-   "source": "Variety",
-   "date": "Dec 20, 2026",
-   "time": "11:12 AM",
-   "url": "https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/",
-   "image": "https://variety.com/wp-content/uploads/2026/12/SNL-Timothee-Chalamet.jpg",
-   "publishedAt": 1797743572000,
-   "en": [
-    "Timothée Chalamet hosted the final episode of SNL of 2026 to promote Dune: Part Three.",
-    "During his opening monologue, he reflected on his year, including his Best Actor loss at the Academy Awards for Marty Supreme.",
-    "Actor Michael B. Jordan, who won the award over Chalamet, made a cameo appearance via FaceTime.",
-    "The monologue also included appearances in the audience by Tina Fey and Chalamet's Dune co-star Jason Momoa.",
-    "Chalamet also noted that he became the youngest actor since Marlon Brando to earn three Best Actor Oscar nominations."
-   ],
-   "bn": [
-    "টিমোথি শালামে Dune: Part Three ছবির প্রচারের জন্য ২০২৬ সালের SNL-এর শেষ পর্বটি সঞ্চালনা করেন।",
-    "তার উদ্বোধনী মনোলোগে তিনি Marty Supreme ছবির জন্য একাডেমি অ্যাওয়ার্ডসে সেরা অভিনেতার পুরস্কার না পাওয়ার ঘটনাসহ পুরো বছরের স্মৃতি তুলে ধরেন।",
-    "শালামেকে হারিয়ে ওই পুরস্কার জেতা অভিনেতা মাইকেল বি. জর্ডান সেখানে FaceTime-এর মাধ্যমে উপস্থিত হন।",
-    "মনোলোগের সময় দর্শকদের মাঝে টিনা ফে এবং শালামের Dune সহ-অভিনেতা জেসন মোমোয়ার উপস্থিতি দেখা যায়।",
-    "শালামে আরও উল্লেখ করেন যে তিনি মার্লন ব্র্যান্ডোর পর সবচেয়ে কম বয়সে তিনবার সেরা অভিনেতা হিসেবে অস্কার মনোনয়ন পাওয়া ব্যক্তি হয়েছেন।"
-   ],
-   "addedAt": 1797745047937
-  },
-  {
-   "id": "n1h1vaxx",
-   "category": "Cinema & Gaming",
-   "fallbackKind": "cinema",
-   "title_en": "Dan Da Dan Announces Movie and Season 3 Release Dates",
-   "title_bn": "Dan Da Dan-এর চলচ্চিত্র এবং সিজন ৩ মুক্তির তারিখ ঘোষণা",
-   "source": "Variety",
-   "date": "Dec 20, 2026",
-   "time": "10:40 AM",
-   "url": "https://variety.com/2026/film/news/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027-1236979000/",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Dan-Da-Dan-movie-poster.jpg",
-   "publishedAt": 1797741600000,
-   "en": [
-    "The occult anime Dan Da Dan is receiving its first standalone feature film, scheduled for theatrical release in 2028.",
-    "The film will adapt the manga's \"Zuma Arc\" and will be directed by Yamashiro Fuga.",
-    "Television viewers will also see Season 3 begin airing in July 2027 under director Wakano Tetsuya.",
-    "Animation studio Science Saru will continue producing the franchise for both projects, which were announced at Jump Festa 2027.",
-    "The upcoming season will add Kohara Konomi as the voice of Vamola and Kobayashi Yu as Kashima Reiko."
-   ],
-   "bn": [
-    "অতিপ্রাকৃতিক অ্যানিমে Dan Da Dan-এর প্রথম স্বতন্ত্র পূর্ণদৈর্ঘ্য চলচ্চিত্র ২০২৮ সালে প্রেক্ষাগৃহে মুক্তির জন্য প্রস্তুত হচ্ছে।",
-    "চলচ্চিত্রটি মাঙ্গার \"Zuma Arc\" অবলম্বনে তৈরি হবে এবং এটি পরিচালনা করবেন ইয়ামাশিরো ফুগা।",
-    "টেলিভিশন দর্শকরা ২০২৭ সালের জুলাই মাসে পরিচালক ওয়াকানো তেতসুয়ার অধীনে সিজন ৩-এর সম্প্রচার শুরু হতে দেখতে পাবেন।",
-    "অ্যানিমেশন স্টুডিও Science Saru উভয় প্রকল্পের জন্য ফ্র্যাঞ্চাইজিটি তৈরির কাজ চালিয়ে যাবে, যা Jump Festa 2027-এ ঘোষণা করা হয়েছিল।",
-    "আসন্ন সিজনে কোহারা কোনোমি ভামোলা চরিত্রে এবং কোবায়াশি ইউ কাশিমা রেইকো চরিত্রে কণ্ঠ দেবেন।"
-   ],
-   "addedAt": 1797745047938
-  },
-  {
-   "id": "nau25m1",
-   "category": "Cinema & Gaming",
-   "fallbackKind": "cinema",
-   "title_en": "Kat Dennings Recalls Studio Body Critiques on Past Film",
-   "title_bn": "পুরোনো সিনেমার ট্রায়ালে স্টুডিওর শারীরিক সমালোচনার কথা জানালেন ক্যাট ডেনিংস",
-   "source": "The Hollywood Reporter",
-   "date": "Dec 20, 2026",
-   "time": "8:42 AM",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/kat-dennings-nick-norahs-infinite-playlist-studio-upper-arms-1236780815/",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MCDNIAN_EC056-e1797733846753.jpg?w=1440&h=810&crop=1",
-   "publishedAt": 1797734545000,
-   "en": [
-    "Kat Dennings revealed on TikTok that a studio executive critiqued her body during a fitting for Nick and Norah’s Infinite Playlist.",
-    "Dennings stated that the executive was instructed to ensure the actress did not look too fat on screen.",
-    "According to Dennings, the studio specifically demanded that her upper arms remain covered in the movie.",
-    "Her character's final outfit was selected because a long duster sweater covered her arms and provided a slimming look.",
-    "Dennings noted that this experience had been bothering her for approximately 15 years."
-   ],
-   "bn": [
-    "ক্যাট ডেনিংস টিকটকে প্রকাশ করেছেন যে Nick and Norah’s Infinite Playlist-এর পোশাকের ট্রায়ালের সময় স্টুডিওর এক নির্বাহী তার শরীরের সমালোচনা করেছিলেন।",
-    "ডেনিংস জানান যে পর্দায় তিনি যেন বেশি মোটা না দেখান, তা নিশ্চিত করার নির্দেশ ওই নির্বাহীকে দেওয়া হয়েছিল।",
-    "ডেনিংসের মতে, স্টুডিও বিশেষভাবে দাবি করেছিল যেন চলচ্চিত্রে তার হাতের ওপরের অংশ ঢেকে রাখা হয়।",
-    "তার চরিত্রের চূড়ান্ত পোশাকটি এমনভাবে বেছে নেওয়া হয়েছিল যাতে একটি লম্বা ডাস্টার সোয়েটার তার হাত ঢেকে রাখে এবং তাকে কিছুটা রোগা দেখায়।",
-    "ডেনিংস উল্লেখ করেন যে এই ঘটনাটি প্রায় ১৫ বছর ধরে তাকে অস্বস্তিতে ফেলে রেখেছিল।"
-   ],
-   "addedAt": 1797745047938
-  },
-  {
-   "id": "n7fkte2",
-   "category": "Cinema & Gaming",
-   "fallbackKind": "cinema",
-   "title_en": "Aaron Taylor-Johnson Shares Extreme Preparation for Werwulf",
-   "title_bn": "Werwulf সিনেমার জন্য কঠোর প্রস্তুতির অভিজ্ঞতা জানালেন অ্যারন টেলর-জনসন",
-   "source": "The Hollywood Reporter",
-   "date": "Dec 20, 2026",
-   "time": "7:31 AM",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/aaron-taylor-johnson-werwulf-preparation-diet-silence-1236780760/",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/4251_D053_00356_R-H-2026.jpg?w=1296&h=730&crop=1",
-   "publishedAt": 1797730268000,
-   "en": [
-    "Aaron Taylor-Johnson discussed his physical and mental preparation for Robert Eggers' horror film Werwulf.",
-    "The actor stars as Man, a mute 14th-century peasant who is secretly cursed with lycanthropy.",
-    "To achieve a malnourished look, Taylor-Johnson reduced his food intake to 500 calories a day for a lengthy period.",
-    "Because the character is mute, he maintained a strict vow of silence for six weeks and worked with a selective mutism specialist.",
-    "He also spent six months training to run on all fours and visited a sanctuary to observe wolves."
-   ],
-   "bn": [
-    "অ্যারন টেলর-জনসন রবার্ট এগার্সের হরর চলচ্চিত্র Werwulf-এর জন্য তার শারীরিক ও মানসিক প্রস্তুতির কথা তুলে ধরেছেন।",
-    "অভিনেতা এতে ম্যান চরিত্রে অভিনয় করেছেন, যিনি চতুর্দশ শতাব্দীর এক বোবা কৃষক এবং গোপনে নেকড়ে-মানব হওয়ার অভিশাপে আক্রান্ত।",
-    "অপুষ্টিতে ভোগা চেহারার জন্য টেলর-জনসন দীর্ঘ সময় ধরে প্রতিদিন তার খাদ্য গ্রহণ কমিয়ে ৫০০ ক্যালোরিতে নামিয়ে আনেন।",
-    "চরিত্রটি বোবা হওয়ায় তিনি ছয় সপ্তাহ ধরে সম্পূর্ণ নীরবতা বজায় রেখেছিলেন এবং কথা না বলার সমস্যার এক বিশেষজ্ঞের সাথে কাজ করেছিলেন।",
-    "এছাড়া তিনি চার পায়ে চলার প্রশিক্ষণে ছয় মাস সময় ব্যয় করেন এবং নেকড়েদের পর্যবেক্ষণ করতে একটি অভয়ারণ্য পরিদর্শন করেন।"
-   ],
-   "addedAt": 1797745047938
-  },
-  {
-   "id": "nw3iyo6",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "SpaceX Fuels Starship Booster in Florida",
-   "title_bn": "Florida-তে Starship বুস্টারে জ্বালানি ভরেছে SpaceX",
-   "source": "Space.com",
-   "date": "Dec 20, 2026",
-   "time": "11:00 AM",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
-   "image": "https://cdn.mos.cms.futurecdn.net/yr5KUWqabunti4AkZ9LVB8-1920-80.jpg",
-   "publishedAt": 1797742800000,
-   "en": [
-    "SpaceX fueled a Starship Super Heavy booster on Pad 39A at NASA's Kennedy Space Center in Florida.",
-    "The test involved pumping supercold liquid oxygen and liquid methane into the booster's tanks.",
-    "This operation prepares for the inaugural Starship launch from the center, which is expected in January.",
-    "The booster will return to the Gigabay in Florida for engine installations ahead of a planned static fire.",
-    "SpaceX is expanding beyond South Texas by preparing three launch pads in Florida and planning Starbase Louisiana."
-   ],
-   "bn": [
-    "Florida-তে NASA-র Kennedy Space Center-এর Pad 39A-তে একটি Starship Super Heavy বুস্টারে জ্বালানি ভরেছে SpaceX।",
-    "এই পরীক্ষায় বুস্টারের ট্যাঙ্কে অতিশীতল তরল অক্সিজেন এবং তরল মিথেন প্রবেশ করানো হয়।",
-    "এই কার্যক্রমটি কেন্দ্রটি থেকে জানুয়ারিতে প্রত্যাশিত প্রথম Starship উৎক্ষেপণের প্রস্তুতি হিসেবে পরিচালিত হয়েছে।",
-    "একটি পরিকল্পিত স্ট্যাটিক ফায়ারের আগে ইঞ্জিন স্থাপনের জন্য বুস্টারটি Florida-র Gigabay-তে ফিরে যাবে।",
-    "Florida-তে তিনটি উৎক্ষেপণ প্যাড প্রস্তুত করে এবং Starbase Louisiana-র পরিকল্পনা করে দক্ষিণ Texas-এর বাইরে কার্যক্রম বিস্তার করছে SpaceX।"
-   ],
-   "addedAt": 1797745264577
-  },
-  {
-   "id": "n1pi7tky",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "SpaceX Stacks Starship for Flight 16 Test",
-   "title_bn": "Flight 16 পরীক্ষার জন্য Starship সংযোজন করেছে SpaceX",
-   "source": "Space.com",
-   "date": "Dec 19, 2026",
-   "time": "11:45 PM",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
-   "image": "https://cdn.mos.cms.futurecdn.net/2hihnnfyjmCoWG2jhDxGz6-1920-80.jpg",
-   "publishedAt": 1797702309000,
-   "en": [
-    "SpaceX stacked the 408-foot-tall Starship megarocket at Pad 2 at its Starbase site in South Texas.",
-    "The launch tower's chopstick arms placed the Ship upper stage atop the Super Heavy booster.",
-    "The Flight 16 test flight is scheduled during a 75-minute window opening at 4 p.m. EST.",
-    "SpaceX aims to catch the Super Heavy booster with the chopsticks about 6.5 minutes after launch.",
-    "The Ship upper stage will deploy 24 Starlink V3 satellites in low Earth orbit before returning for its own catch."
-   ],
-   "bn": [
-    "দক্ষিণ Texas-এ নিজেদের Starbase সাইটের Pad 2-তে ৪০৮ ফুট উঁচু Starship মেগারকেট সংযোজন করেছে SpaceX।",
-    "উৎক্ষেপণ টাওয়ারের চপস্টিক বাহুগুলো Super Heavy বুস্টারের ওপরে Ship-এর উপরের স্তরটি স্থাপন করেছে।",
-    "Flight 16 নামের এই পরীক্ষামূলক উড্ডয়নটি ৪ p.m. EST-তে শুরু হওয়া একটি ৭৫ মিনিটের উইন্ডোর মধ্যে নির্ধারিত রয়েছে।",
-    "উৎক্ষেপণের প্রায় ৬.৫ মিনিট পর চপস্টিক দিয়ে Super Heavy বুস্টারটি ধরে ফেলার লক্ষ্য নির্ধারণ করেছে SpaceX।",
-    "Ship-এর উপরের স্তরটি নিজস্ব চপস্টিক ক্যাচের জন্য ফিরে আসার আগে নিম্ন পৃথিবী কক্ষপথে ২৪টি Starlink V3 উপগ্রহ মোতায়েন করবে।"
-   ],
-   "addedAt": 1797745264578
-  },
-  {
-   "id": "n1lwr0v5",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "Solargraph Captures Year-Long Path of the Sun",
-   "title_bn": "এক বছর ধরে সূর্যের গতিপথ ধারণ করেছে সোলারগ্রাফ",
-   "source": "NASA",
-   "date": "Dec 19, 2026",
-   "time": "11:05 AM",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=4397&h=4397&fit=clip",
-   "publishedAt": 1797656700000,
-   "en": [
-    "A fisheye solargraph captured the annual drift of the Sun's daily arc across the sky over Saint Petersburg, Russia.",
-    "The image compresses 354 days of the Sun's journey above the horizon into a single frame.",
-    "A metal can divided into four pinhole sections projecting onto photographic paper was used for the continuous exposure.",
-    "This exposure ran continuously from February 2, 2025, through January 22, 2026.",
-    "In the image, the solar track closest to the zenith marks the northern summer solstice, while the lowest track represents the winter solstice."
-   ],
-   "bn": [
-    "রাশিয়ার Saint Petersburg-এর আকাশের ওপর দিয়ে সূর্যের দৈনিক চাপের বার্ষিক প্রবাহ একটি ফিশআই সোলারগ্রাফে ধারণ করা হয়েছে।",
-    "এই ছবিটি দিগন্তের ওপরে সূর্যের ৩৫৪ দিনের যাত্রাপথকে একটি মাত্র ফ্রেমে সংকুচিত করেছে।",
-    "একটানা এই এক্সপোজারের জন্য ফটোগ্রাফিক কাগজের ওপর ছবি ফেলতে পিনহোলযুক্ত চারটি ভাগে বিভক্ত একটি ধাতব ক্যান ব্যবহার করা হয়েছিল।",
-    "এই দীর্ঘ এক্সপোজারটি ২ ফেব্রুয়ারি, ২০২৫ থেকে ২২ জানুয়ারি, ২০২৬ পর্যন্ত একটানা চলেছে।",
-    "ছবিতে জেনিথের সবচেয়ে কাছের সৌররেখাটি উত্তর গোলার্ধের গ্রীষ্মকালীন অয়নান্ত এবং সর্বনিম্ন রেখাটি শীতকালীন অয়নান্তকে নির্দেশ করে।"
-   ],
-   "addedAt": 1797745264578
-  },
-  {
-   "id": "n1k6hbem",
-   "category": "Space & Travel",
-   "fallbackKind": "space",
-   "title_en": "NASA-Supported LOXSAT Mission to Test Cryogenic Tech",
-   "title_bn": "ক্রায়োজেনিক প্রযুক্তি পরীক্ষার প্রস্তুতি নিচ্ছে NASA-সমর্থিত LOXSAT মিশন",
-   "source": "NASA",
-   "date": "Dec 19, 2026",
-   "time": "2:21 AM",
-   "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048",
-   "publishedAt": 1797625309000,
-   "en": [
-    "An upcoming launch from New Zealand will carry a NASA-supported payload called LOXSAT to advance deep space propulsion technologies.",
-    "Developed by Eta Space and NASA, the payload will test cryogenic fluid management in low Earth orbit over nine months.",
-    "The demonstration will observe how liquid oxygen behaves in microgravity and test methods to reduce boiloff.",
-    "The LOXSAT payload is integrated with a Rocket Lab Photon satellite bus for launch aboard an Electron rocket.",
-    "The gathered data will assist in developing orbital propellant depots to refuel exploration spacecraft traveling to the Moon and Mars."
-   ],
-   "bn": [
-    "গভীর মহাকাশ অভিযানের প্রপালশন প্রযুক্তি এগিয়ে নিতে New Zealand থেকে NASA-সমর্থিত LOXSAT নামের একটি পেলোড উৎক্ষেপণ করা হবে।",
-    "Eta Space এবং NASA-র যৌথ উদ্যোগে তৈরি এই পেলোডটি নিম্ন পৃথিবী কক্ষপথে নয় মাস ধরে ক্রায়োজেনিক তরল ব্যবস্থাপনা পরীক্ষা করবে।",
-    "এই প্রদর্শনীর মাধ্যমে তরল অক্সিজেন মাইক্রোগ্র্যাভিটিতে কীভাবে আচরণ করে এবং এর বাষ্পীভবন কমানোর পদ্ধতিগুলো পর্যবেক্ষণ করা হবে।",
-    "একটি Electron রকেটে উৎক্ষেপণের জন্য LOXSAT পেলোডটিকে Rocket Lab-এর একটি Photon স্যাটেলাইট বাসের সাথে যুক্ত করা হয়েছে।",
-    "সংগৃহীত তথ্য চাঁদ ও Mars অভিমুখে যাত্রা করা মহাকাশযানগুলোতে জ্বালানি ভরার জন্য কক্ষপথীয় ডিপো তৈরিতে সহায়তা করবে।"
-   ],
-   "addedAt": 1797745264578
   }
  ]
 }
